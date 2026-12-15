@@ -1,0 +1,70 @@
+[
+  {
+    "date": "2026-12-15",
+    "updated_at": "2026-12-15T12:21:23Z",
+    "is_baseline": false,
+    "status_changes": [],
+    "new_incidents": [
+      {
+        "id": "huggingface::https://status.huggingface.co/incident/1071500#638fc5492d7cf35a406ffde98b25c827e94094d711fa73eaee79af906e0c35b0",
+        "provider": "Hugging Face",
+        "title": "Slower downloads in the Asia-Pacific region",
+        "impact": "major"
+      },
+      {
+        "id": "huggingface::https://status.huggingface.co/incident/1071500#850704e5e04f5c9ec0b9b45b4df29ad805705bce4605f35784afdc2facdeeeba",
+        "provider": "Hugging Face",
+        "title": "Slower downloads in the Asia-Pacific region",
+        "impact": "major"
+      },
+      {
+        "id": "huggingface::https://status.huggingface.co/incident/1071500#e471a5187c63b7e5907a8870f7ed9e061a99e71a32132773299f582b2a575a9b",
+        "provider": "Hugging Face",
+        "title": "Slower downloads in the Asia-Pacific region",
+        "impact": "major"
+      },
+      {
+        "id": "huggingface::https://status.huggingface.co/incident/1073772#060a1e61b1efce922f88267950a5284cbd2f97bc4177d7f16d60c13d3434b07f",
+        "provider": "Hugging Face",
+        "title": "Some GPU Jobs and Spaces failing to start",
+        "impact": "minor"
+      },
+      {
+        "id": "huggingface::https://status.huggingface.co/incident/1073772#68c94b5c2e835997ef73779205147ccd9c8001b6fa842999c18f21f51ff06b1a",
+        "provider": "Hugging Face",
+        "title": "Some GPU Jobs and Spaces failing to start",
+        "impact": "minor"
+      },
+      {
+        "id": "huggingface::https://status.huggingface.co/incident/1083838#49869702f56628d788eccbde90569110acbf03de96dd8f1318d76793fa5e6856",
+        "provider": "Hugging Face",
+        "title": "Maintenance: Scheduled maintenance: Inference Endpoints (H200)",
+        "impact": "maintenance"
+      },
+      {
+        "id": "huggingface::https://status.huggingface.co/incident/1083838#9559706030ac79bc030d5ba37c205a2538935dd36dbd48b27a5d485dc1870c99",
+        "provider": "Hugging Face",
+        "title": "Maintenance: Scheduled maintenance: Inference Endpoints (H200)",
+        "impact": "maintenance"
+      },
+      {
+        "id": "huggingface::https://status.huggingface.co/incident/1124142#02e68ab04f7bdf74cdec16b691253fcc3705a8888c81b03eb80a26de3cce1e76",
+        "provider": "Hugging Face",
+        "title": "Degraded performance - AWS CDN (Singapore)",
+        "impact": "minor"
+      },
+      {
+        "id": "huggingface::https://status.huggingface.co/incident/1124142#e44877adce5ca9d528ba72616a164186da5ffda9dabd2c49f126ff3040f9d7d1",
+        "provider": "Hugging Face",
+        "title": "Degraded performance - AWS CDN (Singapore)",
+        "impact": "minor"
+      }
+    ],
+    "resolved_incidents": [],
+    "stats": {
+      "status_changes_count": 0,
+      "new_incidents_count": 9,
+      "resolved_incidents_count": 0
+    }
+  }
+]

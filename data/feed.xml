@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI Cloud Status &amp; Uptime Radar</title>
+    <link>https://jdombriz.github.io/ai-status-radar/</link>
+    <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
+    <lastBuildDate>2026-12-15T12:21:23Z</lastBuildDate>
+    <item>
+      <title>[MINOR] OpenAI: Elevated errors with Responses API background mode</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01M9WHGEF3X6GW7EP189WBZ7A3</guid>
+      <description>Status: monitoring | Created: 2026-12-15T09:46:00Z | Duration: 155 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] OpenAI: Elevated error rates across ChatGPT, Codex</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01M9VJT5YX934SDTK57YZT3N62</guid>
+      <description>Status: resolved | Created: 2026-12-15T00:49:33Z | Duration: 54 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] OpenAI: Delays opening and sharing files in ChatGPT</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01M9VE1PE09RNXST33PT0ZTXPT</guid>
+      <description>Status: monitoring | Created: 2026-12-14T23:26:17Z | Duration: 775 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] OpenAI: Elevated error rates for GPT-5.4 Scale Tier API requests in the US region</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01M9VARJQ2DT0ARA9MM5PCSP4H</guid>
+      <description>Status: resolved | Created: 2026-12-14T22:28:52Z | Duration: 1 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Supabase: Logs and Metrics Issues</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01M9TNB6NXYAF37YS7R6DZXHSQ</guid>
+      <description>Status: resolved | Created: 2026-12-14T16:14:34Z | Duration: 77 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Network Performance Issues in Luoyang Beijiao, China</title>
+      <link>https://www.cloudflarestatus.com/incidents/7ylz2503s1lg</link>
+      <guid isPermaLink="false">cloudflare::7ylz2503s1lg</guid>
+      <description>Status: resolved | Created: 2026-12-14T08:15:41Z | Duration: 34 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] OpenAI: Elevated error rates in ChatGPT, Codex</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01M9RNR3B60NGC52DM88NQ673R</guid>
+      <description>Status: resolved | Created: 2026-12-13T21:43:07Z | Duration: 1184 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] GitHub: Incident with Webhooks</title>
+      <link>https://stspg.io/33nzwkgs8tkx</link>
+      <guid isPermaLink="false">github::3frb6d8ttxj6</guid>
+      <description>Status: resolved | Created: 2026-12-13T19:13:26Z | Duration: 107 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Network Performance Issues in Paris, France</title>
+      <link>https://www.cloudflarestatus.com/incidents/21nr44vfl9we</link>
+      <guid isPermaLink="false">cloudflare::21nr44vfl9we</guid>
+      <description>Status: resolved | Created: 2026-12-13T11:16:20Z | Duration: 1 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Elevated R2 error rates in Eastern North America region</title>
+      <link>https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm</link>
+      <guid isPermaLink="false">cloudflare::j1mkfnyzehvm</guid>
+      <description>Status: resolved | Created: 2026-12-11T16:15:03Z | Duration: 15 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] OpenAI: Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01M9JGQ2Q4W0YCBJ9Y7MK83G1A</guid>
+      <description>Status: resolved | Created: 2026-12-11T12:19:44Z | Duration: 42 min.</description>
+    </item>
+    <item>
+      <title>[NONE] OpenAI: Elevated errors with Codex and ChatGPT conversations</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01M9HNXJMJS7GX6CTBV93TCCWH</guid>
+      <description>Status: resolved | Created: 2026-12-11T04:31:26Z | Duration: 0 min.</description>
+    </item>
+    <item>
+      <title>[MAJOR] Anthropic: Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode</title>
+      <link>https://stspg.io/pdz23zjf7lbg</link>
+      <guid isPermaLink="false">anthropic::ny2cxjf1b0hr</guid>
+      <description>Status: resolved | Created: 2026-12-11T00:49:32Z | Duration: 27 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Delayed Domain Registration</title>
+      <link>https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3</link>
+      <guid isPermaLink="false">cloudflare::elh0a0nqx1s3</guid>
+      <description>Status: resolved | Created: 2026-12-10T19:39:36Z | Duration: 86 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] GitHub: Incident with Copilot</title>
+      <link>https://stspg.io/1c77lncpsvrs</link>
+      <guid isPermaLink="false">github::t1q0vzcsl87y</guid>
+      <description>Status: resolved | Created: 2026-12-10T18:01:50Z | Duration: 58 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Temporary disruption in logpush delivery</title>
+      <link>https://www.cloudflarestatus.com/incidents/q0xt1rlnok88</link>
+      <guid isPermaLink="false">cloudflare::q0xt1rlnok88</guid>
+      <description>Status: resolved | Created: 2026-12-10T17:22:31Z | Duration: 1 min.</description>
+    </item>
+    <item>
+      <title>[CRITICAL] GitHub: Disruption with some GitHub services</title>
+      <link>https://stspg.io/63dlnl09zxzw</link>
+      <guid isPermaLink="false">github::07jlls0lbzmr</guid>
+      <description>Status: resolved | Created: 2026-12-10T17:16:56Z | Duration: 15 min.</description>
+    </item>
+    <item>
+      <title>[NONE] GitHub: Incident with Multiple GitHub Services</title>
+      <link>https://stspg.io/hq5y3z9g58bs</link>
+      <guid isPermaLink="false">github::b88q5hs9vljn</guid>
+      <description>Status: resolved | Created: 2026-12-10T16:00:00Z | Duration: 0 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Increased HTTP Errors in a few locations in the Middle East and Africa</title>
+      <link>https://www.cloudflarestatus.com/incidents/fcxza02y1yhq</link>
+      <guid isPermaLink="false">cloudflare::fcxza02y1yhq</guid>
+      <description>Status: resolved | Created: 2026-12-10T14:57:27Z | Duration: 608 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: SSL Certificate Provisioning Delays</title>
+      <link>https://www.cloudflarestatus.com/incidents/xgmf2gi54roi</link>
+      <guid isPermaLink="false">cloudflare::xgmf2gi54roi</guid>
+      <description>Status: resolved | Created: 2026-12-10T11:53:04Z | Duration: 280 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] OpenAI: Elevated errors with ChatGPT web and Codex Web</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01M9FMQASSJSZ0Q3SJ4NW2ZMPN</guid>
+      <description>Status: resolved | Created: 2026-12-10T09:32:04Z | Duration: 68 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Temporary Audit logs ingestion issues</title>
+      <link>https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x</link>
+      <guid isPermaLink="false">cloudflare::1nr1elmmgf2x</guid>
+      <description>Status: resolved | Created: 2026-12-09T21:58:34Z | Duration: 1 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Increased errors with Cloudflare Workers and Pages Uploads</title>
+      <link>https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo</link>
+      <guid isPermaLink="false">cloudflare::snoxwzsrkfqo</guid>
+      <description>Status: resolved | Created: 2026-12-09T21:13:19Z | Duration: 16 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Consumer WARP Errors</title>
+      <link>https://www.cloudflarestatus.com/incidents/rrefzjyk20ah</link>
+      <guid isPermaLink="false">cloudflare::rrefzjyk20ah</guid>
+      <description>Status: resolved | Created: 2026-12-09T21:06:25Z | Duration: 9 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Cloudflare Dashboard issues in EU region</title>
+      <link>https://www.cloudflarestatus.com/incidents/g80h2zlfznd0</link>
+      <guid isPermaLink="false">cloudflare::g80h2zlfznd0</guid>
+      <description>Status: resolved | Created: 2026-12-09T19:24:26Z | Duration: 78 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Increased HTTP Errors in Oran, Algeria</title>
+      <link>https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8</link>
+      <guid isPermaLink="false">cloudflare::4x5x2l0xduu8</guid>
+      <description>Status: resolved | Created: 2026-12-09T18:25:09Z | Duration: 1 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Increased HTTP Errors from Los Angeles, USA</title>
+      <link>https://www.cloudflarestatus.com/incidents/t434k4xonhkg</link>
+      <guid isPermaLink="false">cloudflare::t434k4xonhkg</guid>
+      <description>Status: resolved | Created: 2026-12-09T14:44:29Z | Duration: 1 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Increased HTTP Errors from Karachi, Pakistan</title>
+      <link>https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5</link>
+      <guid isPermaLink="false">cloudflare::b5j7tkb3urz5</guid>
+      <description>Status: resolved | Created: 2026-12-09T14:03:26Z | Duration: 1 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Anthropic: Some users unable to make purchases in the Claude iOS app</title>
+      <link>https://stspg.io/w8qh6bxhn3vr</link>
+      <guid isPermaLink="false">anthropic::9hy5kp9hjyd2</guid>
+      <description>Status: resolved | Created: 2026-12-09T01:17:10Z | Duration: 54 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Increased Errors for Durable Objects and Downstream Services in Paris datacenter</title>
+      <link>https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz</link>
+      <guid isPermaLink="false">cloudflare::iobqz9kw2ahz</guid>
+      <description>Status: resolved | Created: 2026-12-09T00:27:26Z | Duration: 21 min.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Cloud Status Radar — Live Uptime &amp; Fallback Planner</title>
+  <meta name="description" content="Automated status, 30-day uptime, incident history, and multi-provider fallback redundancy planner for AI APIs and Cloud infrastructure.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="alternate" type="application/rss+xml" title="AI Cloud Status Radar RSS" href="data/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo.png" alt="AI Cloud Status Radar logo" class="brand-logo" width="40" height="40">
+        <div>
+          <div class="brand-title-row">
+            <h1>AI Cloud Status Radar</h1>
+            <span id="app-version" class="version-pill mono" title="App version">v1.0.0</span>
+            <span id="last-updated-badge" class="status-pill">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span class="status-text">Loading...</span>
+            </span>
+          </div>
+          <p class="subtitle" data-i18n="subtitle">Live status, 30d uptime &amp; multi-provider fallback radar for AI &amp; Cloud</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="guide-open-btn" type="button" class="btn btn-ghost btn-sm">
+          <span aria-hidden="true">?</span>
+          <span data-i18n="guide_btn">Guide</span>
+        </button>
+
+        <details id="data-dropdown" class="dropdown">
+          <summary class="btn btn-secondary btn-sm" data-i18n="open_data">Open Data ▾</summary>
+          <div class="dropdown-menu" role="menu">
+            <a href="data/latest.json" download class="dropdown-item" role="menuitem">latest.json <span>JSON</span></a>
+            <a href="data/incidents.csv" download class="dropdown-item" role="menuitem">incidents.csv <span>CSV</span></a>
+            <a href="data/changelog.json" download class="dropdown-item" role="menuitem">changelog.json <span>JSON</span></a>
+            <a href="data/history.json" download class="dropdown-item" role="menuitem">history.json <span>JSON</span></a>
+            <a href="data/feed.xml" target="_blank" rel="noopener noreferrer" class="dropdown-item" role="menuitem">feed.xml <span>RSS</span></a>
+          </div>
+        </details>
+
+        <a href="https://jdombriz.github.io/llm-pricing-radar/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" data-i18n="pricing_radar_link">Pricing Radar ↗</a>
+        <a href="https://jdombriz.github.io/ai-deprecation-radar/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" data-i18n="deprecation_radar_link">Deprecation Radar ↗</a>
+        <a href="https://github.com/JDombriz/ai-status-radar" target="_blank" rel="noopener noreferrer" class="btn btn-repo btn-sm" data-i18n="github_repo">GitHub Repo ↗</a>
+
+        <div class="lang-segmented" role="group" aria-label="Language">
+          <button id="lang-en" type="button" class="lang-seg-btn active" data-lang="en">EN</button>
+          <button id="lang-es" type="button" class="lang-seg-btn" data-lang="es">ES</button>
+        </div>
+
+        <button id="theme-toggle" type="button" class="btn btn-secondary btn-icon" aria-label="Toggle color theme" title="Toggle color theme">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Global KPI Row -->
+    <section class="kpi-grid" aria-label="Global Status KPIs">
+      <article class="card kpi-card kpi-op">
+        <span class="kpi-label" data-i18n="kpi_operational">Operational</span>
+        <strong id="kpi-operational" class="kpi-value mono">—</strong>
+      </article>
+      <article class="card kpi-card kpi-deg">
+        <span class="kpi-label" data-i18n="kpi_degraded">Degraded / Maint.</span>
+        <strong id="kpi-degraded" class="kpi-value mono">—</strong>
+      </article>
+      <article class="card kpi-card kpi-out">
+        <span class="kpi-label" data-i18n="kpi_outage">Major Outage</span>
+        <strong id="kpi-outage" class="kpi-value mono">—</strong>
+      </article>
+      <article class="card kpi-card">
+        <span class="kpi-label" data-i18n="kpi_incidents_30d">Incidents (30d)</span>
+        <strong id="kpi-incidents-30d" class="kpi-value mono">—</strong>
+      </article>
+      <article class="card kpi-card kpi-op">
+        <span class="kpi-label" data-i18n="kpi_avg_uptime">Avg. 30d Uptime</span>
+        <strong id="kpi-avg-uptime" class="kpi-value mono">—</strong>
+      </article>
+    </section>
+
+    <!-- Live Provider Health Grid -->
+    <section class="card" aria-label="Provider Health Grid">
+      <div class="section-head">
+        <div class="cat-pills" role="group" aria-label="Provider categories">
+          <button type="button" class="pill cat-btn active" data-cat="all" data-i18n="cat_all">All Providers</button>
+          <button type="button" class="pill cat-btn" data-cat="ai_api" data-i18n="cat_ai_api">AI APIs</button>
+          <button type="button" class="pill cat-btn" data-cat="cloud_ai" data-i18n="cat_cloud_ai">Cloud AI</button>
+          <button type="button" class="pill cat-btn" data-cat="dev_infra" data-i18n="cat_dev_infra">Dev Infra</button>
+        </div>
+      </div>
+      <div id="providers-grid" class="providers-grid"></div>
+    </section>
+
+    <!-- Fallback & Redundancy Planner -->
+    <section class="card planner-card" aria-label="Fallback & Redundancy Planner">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="planner_title">Fallback &amp; Redundancy Planner</h2>
+          <p class="section-desc" data-i18n="planner_desc">Simulate theoretical combined availability and check 30-day incident overlap between a primary and fallback provider.</p>
+        </div>
+        <div class="planner-actions">
+          <button id="planner-copy-btn" type="button" class="btn btn-secondary btn-sm" data-i18n="planner_copy_md">Copy Architecture Summary</button>
+          <button id="planner-share-btn" type="button" class="btn btn-repo btn-sm" data-i18n="planner_share">Share Comparison</button>
+        </div>
+      </div>
+
+      <div class="planner-controls">
+        <label class="planner-field">
+          <span data-i18n="planner_primary">Primary Provider</span>
+          <select id="planner-primary"></select>
+        </label>
+        <label class="planner-field">
+          <span data-i18n="planner_fallback">Fallback Provider</span>
+          <select id="planner-fallback"></select>
+        </label>
+      </div>
+
+      <div class="planner-metrics">
+        <div class="planner-stat">
+          <span class="kpi-label" data-i18n="planner_combined">Combined Est. Availability</span>
+          <strong id="planner-combined" class="kpi-value mono">—</strong>
+        </div>
+        <div class="planner-stat">
+          <span class="kpi-label" data-i18n="planner_overlap">Simultaneous Incident Days (30d)</span>
+          <strong id="planner-overlap" class="kpi-value mono">—</strong>
+        </div>
+        <div class="planner-stat">
+          <span class="kpi-label" data-i18n="planner_downtime">Primary vs. Fallback 30d Downtime</span>
+          <strong id="planner-downtime" class="kpi-value mono">—</strong>
+        </div>
+      </div>
+      <p id="planner-rec" class="planner-rec"></p>
+    </section>
+
+    <!-- Recent Incidents Table -->
+    <section class="card table-card" aria-label="Recent Incidents">
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <h2 class="table-title" data-i18n="incidents_title">Recent Incidents (Last 90 Days)</h2>
+        </div>
+        <div class="toolbar-row">
+          <input id="search-input" type="search" data-i18n-placeholder="search_placeholder" placeholder="Search incident title, provider, or component..." aria-label="Search incidents">
+          <select id="provider-filter" aria-label="Filter by provider">
+            <option value="" data-i18n="all_providers">All Providers</option>
+          </select>
+        </div>
+        <div class="toolbar-row toolbar-filters">
+          <div class="imp-pills" role="group" aria-label="Filter by severity">
+            <button type="button" class="pill imp-btn active" data-impact="all" data-i18n="imp_all">All Severities</button>
+            <button type="button" class="pill imp-btn" data-impact="critical" data-i18n="imp_critical">Critical</button>
+            <button type="button" class="pill imp-btn" data-impact="major" data-i18n="imp_major">Major</button>
+            <button type="button" class="pill imp-btn" data-impact="minor" data-i18n="imp_minor">Minor</button>
+            <button type="button" class="pill imp-btn" data-impact="maintenance" data-i18n="imp_maintenance">Maintenance</button>
+          </div>
+          <div class="toolbar-meta">
+            <button id="clear-filters-btn" type="button" class="btn btn-ghost btn-sm" hidden data-i18n="clear_filters">Clear filters</button>
+            <span id="results-count" class="results-count mono">0 incidents</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table id="incidents-table">
+          <colgroup>
+            <col style="width: 14%">
+            <col style="width: 34%">
+            <col style="width: 10%">
+            <col style="width: 11%">
+            <col style="width: 16%">
+            <col style="width: 9%">
+            <col style="width: 6%">
+          </colgroup>
+          <thead>
+            <tr>
+              <th data-sort="provider" class="sortable" data-i18n="col_provider">Provider</th>
+              <th data-sort="title" class="sortable" data-i18n="col_title">Incident</th>
+              <th data-sort="impact" class="sortable" data-i18n="col_impact">Severity</th>
+              <th data-sort="status" class="sortable" data-i18n="col_status">Status</th>
+              <th data-sort="created_at" class="sortable sort-desc" data-i18n="col_created">Started (UTC)</th>
+              <th data-sort="duration_minutes" class="sortable num" data-i18n="col_duration">Duration</th>
+              <th data-i18n="col_link">Details</th>
+            </tr>
+          </thead>
+          <tbody id="incidents-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Collapsible Status Changelog -->
+    <section class="card changelog-card">
+      <button id="changelog-toggle" type="button" class="collapsible-header" aria-expanded="false" aria-controls="changelog-body">
+        <div class="collapsible-title">
+          <h2 data-i18n="changelog_title">Status &amp; Incident Changelog</h2>
+          <span id="changelog-summary-badge" class="badge badge-muted">0 changes</span>
+        </div>
+        <span class="chevron" aria-hidden="true">▾</span>
+      </button>
+      <div id="changelog-body" class="collapsible-body" hidden>
+        <div id="changelog-list" class="changelog-list"></div>
+      </div>
+    </section>
+
+    <!-- Charts -->
+    <section class="charts-grid" aria-label="Status Visualizations">
+      <article class="card chart-card">
+        <div class="chart-head">
+          <h3 data-i18n="chart_activity_title">Incident Activity (Last 30 Days)</h3>
+          <span class="chart-hint" data-i18n="chart_activity_hint">Daily count by severity</span>
+        </div>
+        <div id="activity-chart-wrap" class="svg-wrap"></div>
+      </article>
+      <article class="card chart-card">
+        <div class="chart-head">
+          <h3 data-i18n="chart_uptime_title">Estimated 30d Uptime by Provider</h3>
+          <span class="chart-hint" data-i18n="chart_uptime_hint">Based on reported incident duration</span>
+        </div>
+        <div id="uptime-chart-wrap" class="svg-wrap"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-author">
+        <div class="author-head">
+          <img src="assets/pepe.jpg" alt="Pepe (José Domingo Dombriz)" class="author-photo" width="144" height="144" loading="lazy">
+          <div>
+            <strong>Pepe (José Domingo Dombriz)</strong>
+            <span class="author-role" data-i18n="footer_author_role">Tech Presales · Business Development · AI Transformation</span>
+          </div>
+        </div>
+        <p class="footer-bio" data-i18n="footer_bio">
+          Over 15 years working at the intersection of technology and business: from full-stack development and project leadership to managing software &amp; automation teams, and today in tech presales, business development, and AI-driven digital transformation—bridging architecture, unit economics, and operational governance.
+        </p>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/jos%C3%A9-domingo-dombriz-rodr%C3%ADguez-04b85a170/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn ↗</a>
+          <a href="https://github.com/JDombriz/ai-status-radar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub · ai-status-radar ↗</a>
+          <a href="https://jdombriz.github.io/llm-pricing-radar/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">LLM Pricing Radar ↗</a>
+          <a href="https://jdombriz.github.io/ai-deprecation-radar/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">AI Deprecation Radar ↗</a>
+          <a href="https://jdombriz.github.io/ai-atlas/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">AI Atlas ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-sources">
+        <h3 data-i18n="footer_sources_title">Data Sources &amp; Open Data</h3>
+        <p class="footer-sources-desc" data-i18n="footer_sources_desc">
+          Synced every 2 hours via GitHub Actions from official Statuspage v2 JSON APIs, Google Cloud incidents.json, and AWS/Azure/Hugging Face RSS feeds.
+        </p>
+        <div class="footer-data-pills">
+          <a href="data/latest.json" download class="pill">latest.json</a>
+          <a href="data/incidents.csv" download class="pill">incidents.csv</a>
+          <a href="data/changelog.json" download class="pill">changelog.json</a>
+          <a href="data/history.json" download class="pill">history.json</a>
+          <a href="data/feed.xml" target="_blank" rel="noopener noreferrer" class="pill">feed.xml (RSS)</a>
+        </div>
+        <p class="footer-license" data-i18n="footer_license">MIT License · Built by JDombriz</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="chart-tooltip" class="chart-tooltip" hidden></div>
+
+  <!-- Guide Modal -->
+  <div id="briefing-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="briefing-title">
+    <div class="modal-dialog card brief-dialog">
+      <div class="modal-header">
+        <div class="brief-header-left">
+          <img src="assets/logo.png" alt="AI Cloud Status Radar logo" class="brand-logo" width="38" height="38">
+          <div>
+            <h2 id="briefing-title" data-i18n="brief_title">Welcome to AI Cloud Status Radar</h2>
+            <p class="subtitle" data-i18n="brief_subtitle">Monitor live availability and design resilient multi-provider fallbacks</p>
+          </div>
+        </div>
+        <button id="briefing-close" type="button" class="btn btn-ghost btn-sm" aria-label="Close guide">✕</button>
+      </div>
+      <div class="brief-steps">
+        <div class="brief-step">
+          <span class="brief-step-num mono">1</span>
+          <div>
+            <strong data-i18n="brief_step1_title">Check live health in one glance</strong>
+            <p data-i18n="brief_step1_desc">Review real-time operational status, active incidents, and 30-day uptime across AI APIs, hyperscalers, and dev infrastructure.</p>
+          </div>
+        </div>
+        <div class="brief-step">
+          <span class="brief-step-num mono">2</span>
+          <div>
+            <strong data-i18n="brief_step2_title">Plan primary + fallback redundancy</strong>
+            <p data-i18n="brief_step2_desc">Use the Fallback Planner to estimate combined availability and check how many days both providers had simultaneous incidents.</p>
+          </div>
+        </div>
+        <div class="brief-step">
+          <span class="brief-step-num mono">3</span>
+          <div>
+            <strong data-i18n="brief_step3_title">Inspect incidents &amp; open feeds</strong>
+            <p data-i18n="brief_step3_desc">Click any provider card for component metrics, filter 90-day incidents, or subscribe via RSS (feed.xml) and JSON/CSV open data.</p>
+          </div>
+        </div>
+      </div>
+      <div class="brief-footer">
+        <label class="toggle-check">
+          <input id="briefing-dont-show" type="checkbox">
+          <span data-i18n="brief_dont_show">Don't show again on startup</span>
+        </label>
+        <button id="briefing-start" type="button" class="btn btn-primary btn-sm" data-i18n="brief_start">Start monitoring →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Provider Modal -->
+  <div id="provider-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog card">
+      <div class="modal-header">
+        <div>
+          <span id="modal-provider" class="badge badge-accent"></span>
+          <h2 id="modal-title"></h2>
+        </div>
+        <button id="modal-close" type="button" class="btn btn-ghost btn-sm" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-id-row">
+        <a id="modal-official-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-repo btn-sm" data-i18n="modal_open_page">Open Official Status Page ↗</a>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-audit" class="modal-audit"></div>
+    </div>
+  </div>
+
+  <script src="data/bootstrap.js?v=1"></script>
+  <script src="i18n.js?v=1"></script>
+  <script src="charts.js?v=1"></script>
+  <script src="planner.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>

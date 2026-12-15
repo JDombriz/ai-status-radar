@@ -1,0 +1,106 @@
+[
+  {
+    "name": "OpenAI",
+    "slug": "openai",
+    "category": "ai_api",
+    "adapter": "statuspage_v2",
+    "summary_url": "https://status.openai.com/api/v2/summary.json",
+    "incidents_url": "https://status.openai.com/api/v2/incidents.json",
+    "status_page_url": "https://status.openai.com"
+  },
+  {
+    "name": "Anthropic",
+    "slug": "anthropic",
+    "category": "ai_api",
+    "adapter": "statuspage_v2",
+    "summary_url": "https://status.claude.com/api/v2/summary.json",
+    "incidents_url": "https://status.claude.com/api/v2/incidents.json",
+    "status_page_url": "https://status.claude.com"
+  },
+  {
+    "name": "Groq",
+    "slug": "groq",
+    "category": "ai_api",
+    "adapter": "statuspage_v2",
+    "summary_url": "https://groqstatus.com/api/v2/summary.json",
+    "incidents_url": "https://groqstatus.com/api/v2/incidents.json",
+    "status_page_url": "https://groqstatus.com"
+  },
+  {
+    "name": "Hugging Face",
+    "slug": "huggingface",
+    "category": "ai_api",
+    "adapter": "rss_atom",
+    "feed_url": "https://status.huggingface.co/feed.rss",
+    "status_page_url": "https://status.huggingface.co"
+  },
+  {
+    "name": "Perplexity",
+    "slug": "perplexity",
+    "category": "ai_api",
+    "adapter": "statuspage_v2",
+    "summary_url": "https://status.perplexity.com/api/v2/summary.json",
+    "incidents_url": "https://status.perplexity.com/api/v2/incidents.json",
+    "status_page_url": "https://status.perplexity.com"
+  },
+  {
+    "name": "Google Cloud / Vertex AI",
+    "slug": "google-cloud",
+    "category": "cloud_ai",
+    "adapter": "gcp_json",
+    "incidents_url": "https://status.cloud.google.com/incidents.json",
+    "status_page_url": "https://status.cloud.google.com"
+  },
+  {
+    "name": "AWS Bedrock",
+    "slug": "aws-bedrock",
+    "category": "cloud_ai",
+    "adapter": "rss_atom",
+    "feed_url": "https://status.aws.amazon.com/rss/bedrock-us-east-1.rss",
+    "status_page_url": "https://health.aws.amazon.com/health/status"
+  },
+  {
+    "name": "Azure",
+    "slug": "azure",
+    "category": "cloud_ai",
+    "adapter": "rss_atom",
+    "feed_url": "https://azurestatuscdn.azureedge.net/en-us/status/feed/",
+    "status_page_url": "https://azure.status.microsoft"
+  },
+  {
+    "name": "Vercel",
+    "slug": "vercel",
+    "category": "dev_infra",
+    "adapter": "statuspage_v2",
+    "summary_url": "https://www.vercel-status.com/api/v2/summary.json",
+    "incidents_url": "https://www.vercel-status.com/api/v2/incidents.json",
+    "status_page_url": "https://www.vercel-status.com"
+  },
+  {
+    "name": "Supabase",
+    "slug": "supabase",
+    "category": "dev_infra",
+    "adapter": "statuspage_v2",
+    "summary_url": "https://status.supabase.com/api/v2/summary.json",
+    "incidents_url": "https://status.supabase.com/api/v2/incidents.json",
+    "status_page_url": "https://status.supabase.com"
+  },
+  {
+    "name": "Cloudflare",
+    "slug": "cloudflare",
+    "category": "dev_infra",
+    "adapter": "statuspage_v2",
+    "summary_url": "https://www.cloudflarestatus.com/api/v2/summary.json",
+    "incidents_url": "https://www.cloudflarestatus.com/api/v2/incidents.json",
+    "status_page_url": "https://www.cloudflarestatus.com"
+  },
+  {
+    "name": "GitHub",
+    "slug": "github",
+    "category": "dev_infra",
+    "adapter": "statuspage_v2",
+    "summary_url": "https://www.githubstatus.com/api/v2/summary.json",
+    "incidents_url": "https://www.githubstatus.com/api/v2/incidents.json",
+    "status_page_url": "https://www.githubstatus.com"
+  }
+]
