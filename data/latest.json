@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-15T12:21:23Z",
-    "date": "2026-12-15",
+    "updated_at": "2026-12-16T06:56:40Z",
+    "date": "2026-12-16",
     "total_providers": 12,
     "providers_ok": 12,
     "operational_count": 10,
     "degraded_count": 2,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 2,
-    "incidents_30d_total": 127,
-    "avg_uptime_30d_pct": 95.953
+    "active_incidents_count": 1,
+    "incidents_30d_total": 128,
+    "avg_uptime_30d_pct": 95.615
   },
   "providers": [
     {
@@ -24,14 +24,13 @@
       "status_description": "Partial System Degradation",
       "status_page_url": "https://status.openai.com",
       "components_total": 24,
-      "components_degraded": 3,
-      "active_incidents_count": 2,
+      "components_degraded": 0,
+      "active_incidents_count": 1,
       "incidents_30d": 25,
       "major_incidents_30d": 3,
-      "downtime_minutes_30d": 6677,
-      "uptime_30d_pct": 84.544,
+      "downtime_minutes_30d": 7942,
+      "uptime_30d_pct": 81.616,
       "incident_days_30d": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-23",
         "2026-11-25",
@@ -211,14 +210,15 @@
       "components_total": 59,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 3,
-      "major_incidents_30d": 2,
-      "downtime_minutes_30d": 190,
-      "uptime_30d_pct": 99.56,
+      "incidents_30d": 4,
+      "major_incidents_30d": 3,
+      "downtime_minutes_30d": 320,
+      "uptime_30d_pct": 99.259,
       "incident_days_30d": [
         "2026-11-18",
         "2026-11-24",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-15"
       ]
     },
     {
@@ -259,14 +259,13 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 74,
+      "components_degraded": 70,
       "active_incidents_count": 0,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 6312,
-      "uptime_30d_pct": 85.389,
+      "downtime_minutes_30d": 6667,
+      "uptime_30d_pct": 84.567,
       "incident_days_30d": [
-        "2026-11-28",
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
@@ -281,7 +280,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ]
     },
     {
@@ -320,16 +320,79 @@
   ],
   "incidents": [
     {
+      "id": "openai::01M9XP3AVEKE64AMNNWTR9T4TC",
+      "provider": "OpenAI",
+      "provider_slug": "openai",
+      "category": "ai_api",
+      "title": "Some private plugin skills may not load in ChatGPT",
+      "impact": "minor",
+      "status": "identified",
+      "created_at": "2026-12-15T20:25:28Z",
+      "resolved_at": null,
+      "duration_minutes": 631,
+      "url": "https://status.openai.com",
+      "affected_components": []
+    },
+    {
+      "id": "cloudflare::opouehn312z5",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Cloudflare Workers API Error",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-15T18:34:23Z",
+      "resolved_at": "2026-12-15T18:47:31Z",
+      "duration_minutes": 13,
+      "url": "https://www.cloudflarestatus.com/incidents/opouehn312z5",
+      "affected_components": [
+        "Workers"
+      ]
+    },
+    {
+      "id": "vercel::k7gbhq72cbbr",
+      "provider": "Vercel",
+      "provider_slug": "vercel",
+      "category": "dev_infra",
+      "title": "Errors sending notifications",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-15T17:20:04Z",
+      "resolved_at": "2026-12-15T19:30:15Z",
+      "duration_minutes": 130,
+      "url": "https://stspg.io/zmk08z76blrl",
+      "affected_components": [
+        "Dashboard",
+        "API"
+      ]
+    },
+    {
+      "id": "cloudflare::v7x1svm4k0n6",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "AI Gateway Meta models returning 503 errors",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-15T16:23:22Z",
+      "resolved_at": "2026-12-15T23:22:36Z",
+      "duration_minutes": 419,
+      "url": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6",
+      "affected_components": [
+        "AI Gateway"
+      ]
+    },
+    {
       "id": "openai::01M9WHGEF3X6GW7EP189WBZ7A3",
       "provider": "OpenAI",
       "provider_slug": "openai",
       "category": "ai_api",
       "title": "Elevated errors with Responses API background mode",
       "impact": "minor",
-      "status": "monitoring",
+      "status": "resolved",
       "created_at": "2026-12-15T09:46:00Z",
-      "resolved_at": null,
-      "duration_minutes": 155,
+      "resolved_at": "2026-12-15T13:48:25Z",
+      "duration_minutes": 242,
       "url": "https://status.openai.com",
       "affected_components": []
     },
@@ -354,10 +417,10 @@
       "category": "ai_api",
       "title": "Delays opening and sharing files in ChatGPT",
       "impact": "minor",
-      "status": "monitoring",
+      "status": "resolved",
       "created_at": "2026-12-14T23:26:17Z",
-      "resolved_at": null,
-      "duration_minutes": 775,
+      "resolved_at": "2026-12-16T05:50:02Z",
+      "duration_minutes": 1440,
       "url": "https://status.openai.com",
       "affected_components": []
     },
@@ -1764,36 +1827,6 @@
       ]
     },
     {
-      "id": "cloudflare::l6xx47tc04v3",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Elevated error rates on subset of R2 requests",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-28T22:23:57Z",
-      "resolved_at": "2026-11-28T23:08:07Z",
-      "duration_minutes": 44,
-      "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3",
-      "affected_components": [
-        "R2"
-      ]
-    },
-    {
-      "id": "cloudflare::gi1o8ptw764t",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-28T14:33:43Z",
-      "resolved_at": "2026-11-28T15:07:10Z",
-      "duration_minutes": 33,
-      "url": "https://www.cloudflarestatus.com/incidents/gi1o8ptw764t",
-      "affected_components": []
-    },
-    {
       "id": "anthropic::0x1yvzkfmmxj",
       "provider": "Anthropic",
       "provider_slug": "anthropic",
@@ -2154,20 +2187,6 @@
         "Queues",
         "Workflow"
       ]
-    },
-    {
-      "id": "openai::01M7Q99XRGP8T4DWJN8DSZXA1X",
-      "provider": "OpenAI",
-      "provider_slug": "openai",
-      "category": "ai_api",
-      "title": "Elevated conversation errors for Free and Go users",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-18T12:15:02Z",
-      "resolved_at": "2026-11-18T14:13:46Z",
-      "duration_minutes": 118,
-      "url": "https://status.openai.com",
-      "affected_components": []
     },
     {
       "id": "github::891rm8181xdf",
@@ -3791,58 +3810,9 @@
       "duration_minutes": 0,
       "url": "https://stspg.io/fzs89dpp3ghz",
       "affected_components": []
-    },
-    {
-      "id": "vercel::ttqhd2v8dq3p",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Failures delivering Logs to Drains",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-09-17T05:11:00Z",
-      "resolved_at": "2026-09-17T07:11:00Z",
-      "duration_minutes": 0,
-      "url": "https://stspg.io/167k97c1j9d8",
-      "affected_components": []
-    },
-    {
-      "id": "anthropic::t8fpw9vcshl9",
-      "provider": "Anthropic",
-      "provider_slug": "anthropic",
-      "category": "ai_api",
-      "title": "Issues with Google Play subscriptions",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-09-16T16:18:10Z",
-      "resolved_at": "2026-09-16T16:51:09Z",
-      "duration_minutes": 0,
-      "url": "https://stspg.io/wzwyxh4x9t39",
-      "affected_components": []
-    },
-    {
-      "id": "vercel::w1jqw8bwk6xc",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Missing Web Analytics and Speed Insights data",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-09-16T14:00:00Z",
-      "resolved_at": "2026-09-16T14:00:00Z",
-      "duration_minutes": 1,
-      "url": "https://stspg.io/rm6qtt65w0x2",
-      "affected_components": []
     }
   ],
   "daily_counts_30d": [
-    {
-      "date": "2026-11-16",
-      "critical_major": 1,
-      "minor": 2,
-      "other": 0,
-      "total": 3
-    },
     {
       "date": "2026-11-17",
       "critical_major": 1,
@@ -3853,9 +3823,9 @@
     {
       "date": "2026-11-18",
       "critical_major": 1,
-      "minor": 3,
+      "minor": 2,
       "other": 0,
-      "total": 4
+      "total": 3
     },
     {
       "date": "2026-11-19",
@@ -3923,9 +3893,9 @@
     {
       "date": "2026-11-28",
       "critical_major": 0,
-      "minor": 2,
+      "minor": 0,
       "other": 0,
-      "total": 2
+      "total": 0
     },
     {
       "date": "2026-11-29",
@@ -4041,10 +4011,17 @@
     },
     {
       "date": "2026-12-15",
-      "critical_major": 0,
-      "minor": 2,
+      "critical_major": 1,
+      "minor": 5,
       "other": 0,
-      "total": 2
+      "total": 6
+    },
+    {
+      "date": "2026-12-16",
+      "critical_major": 0,
+      "minor": 0,
+      "other": 0,
+      "total": 0
     }
   ]
 }

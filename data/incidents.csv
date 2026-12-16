@@ -1,7 +1,11 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
-openai::01M9WHGEF3X6GW7EP189WBZ7A3,OpenAI,openai,ai_api,Elevated errors with Responses API background mode,minor,monitoring,2026-12-15T09:46:00Z,,155,,https://status.openai.com
+openai::01M9XP3AVEKE64AMNNWTR9T4TC,OpenAI,openai,ai_api,Some private plugin skills may not load in ChatGPT,minor,identified,2026-12-15T20:25:28Z,,631,,https://status.openai.com
+cloudflare::opouehn312z5,Cloudflare,cloudflare,dev_infra,Cloudflare Workers API Error,minor,resolved,2026-12-15T18:34:23Z,2026-12-15T18:47:31Z,13,Workers,https://www.cloudflarestatus.com/incidents/opouehn312z5
+vercel::k7gbhq72cbbr,Vercel,vercel,dev_infra,Errors sending notifications,major,resolved,2026-12-15T17:20:04Z,2026-12-15T19:30:15Z,130,Dashboard|API,https://stspg.io/zmk08z76blrl
+cloudflare::v7x1svm4k0n6,Cloudflare,cloudflare,dev_infra,AI Gateway Meta models returning 503 errors,minor,resolved,2026-12-15T16:23:22Z,2026-12-15T23:22:36Z,419,AI Gateway,https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6
+openai::01M9WHGEF3X6GW7EP189WBZ7A3,OpenAI,openai,ai_api,Elevated errors with Responses API background mode,minor,resolved,2026-12-15T09:46:00Z,2026-12-15T13:48:25Z,242,,https://status.openai.com
 openai::01M9VJT5YX934SDTK57YZT3N62,OpenAI,openai,ai_api,"Elevated error rates across ChatGPT, Codex",minor,resolved,2026-12-15T00:49:33Z,2026-12-15T01:43:59Z,54,,https://status.openai.com
-openai::01M9VE1PE09RNXST33PT0ZTXPT,OpenAI,openai,ai_api,Delays opening and sharing files in ChatGPT,minor,monitoring,2026-12-14T23:26:17Z,,775,,https://status.openai.com
+openai::01M9VE1PE09RNXST33PT0ZTXPT,OpenAI,openai,ai_api,Delays opening and sharing files in ChatGPT,minor,resolved,2026-12-14T23:26:17Z,2026-12-16T05:50:02Z,1440,,https://status.openai.com
 openai::01M9VARJQ2DT0ARA9MM5PCSP4H,OpenAI,openai,ai_api,Elevated error rates for GPT-5.4 Scale Tier API requests in the US region,minor,resolved,2026-12-14T22:28:52Z,2026-12-14T22:09:51Z,1,,https://status.openai.com
 supabase::01M9TNB6NXYAF37YS7R6DZXHSQ,Supabase,supabase,dev_infra,Logs and Metrics Issues,minor,resolved,2026-12-14T16:14:34Z,2026-12-14T17:31:43Z,77,,https://status.supabase.com
 cloudflare::7ylz2503s1lg,Cloudflare,cloudflare,dev_infra,"Network Performance Issues in Luoyang Beijiao, China",minor,resolved,2026-12-14T08:15:41Z,2026-12-14T08:50:14Z,34,Network,https://www.cloudflarestatus.com/incidents/7ylz2503s1lg
@@ -91,8 +95,6 @@ cloudflare::w4ln07q2sqx0,Cloudflare,cloudflare,dev_infra,R2 elevated 500 errors,
 cloudflare::41yg9vcjbt2a,Cloudflare,cloudflare,dev_infra,R2 elevated 500 errors,minor,resolved,2026-11-30T12:30:21Z,2026-11-30T13:22:10Z,51,R2,https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a
 github::0fj57jwq889s,GitHub,github,dev_infra,Incident with Actions,minor,resolved,2026-11-29T03:22:08Z,2026-11-29T03:48:17Z,26,Actions,https://stspg.io/16fzv2z31r0q
 cloudflare::l5uf6ck9jgpb,Cloudflare,cloudflare,dev_infra,Availability issues affecting Workers AI Deepgram models,minor,resolved,2026-11-29T02:54:01Z,2026-11-29T03:24:47Z,30,Workers AI,https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb
-cloudflare::l6xx47tc04v3,Cloudflare,cloudflare,dev_infra,Elevated error rates on subset of R2 requests,minor,resolved,2026-11-28T22:23:57Z,2026-11-28T23:08:07Z,44,R2,https://www.cloudflarestatus.com/incidents/l6xx47tc04v3
-cloudflare::gi1o8ptw764t,Cloudflare,cloudflare,dev_infra,"Increased HTTP 5xx Errors in Bangkok, Thailand region",minor,resolved,2026-11-28T14:33:43Z,2026-11-28T15:07:10Z,33,,https://www.cloudflarestatus.com/incidents/gi1o8ptw764t
 anthropic::0x1yvzkfmmxj,Anthropic,anthropic,ai_api,Degraded performance for Claude Fable 5.2,major,resolved,2026-11-27T10:34:01Z,2026-11-27T10:49:33Z,15,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/n4l14k7m49zw
 supabase::01M8CAPAKR35CS7HFN1FZH01AY,Supabase,supabase,dev_infra,"Delays and Errors in Project Creation, Upgrades and Management API",none,resolved,2026-11-26T16:23:20Z,2026-11-26T18:49:08Z,0,,https://status.supabase.com
 github::m0wvf9pt3l0l,GitHub,github,dev_infra,LFS degradation for some customers,minor,resolved,2026-11-25T23:06:54Z,2026-11-26T00:43:01Z,96,,https://stspg.io/ywpzwl4yl621
@@ -116,7 +118,6 @@ openai::01M7T8MRF9SDBDNQ62Z6V156ZZ,OpenAI,openai,ai_api,Elevated error rates for
 github::gp7nhc88bwv9,GitHub,github,dev_infra,Degraded availability for GPT-6 Luna in Copilot,minor,resolved,2026-11-19T15:56:02Z,2026-11-19T16:37:00Z,40,Copilot AI Model Providers,https://stspg.io/vv0kzmyd9wqs
 anthropic::c1kmrkmv5f3d,Anthropic,anthropic,ai_api,Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2,major,resolved,2026-11-19T09:10:24Z,2026-11-19T09:33:18Z,22,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/nlb5fptv28h5
 vercel::c83fx5n8008f,Vercel,vercel,dev_infra,Delays in observability data,major,resolved,2026-11-18T20:44:33Z,2026-11-18T23:53:54Z,189,AI Gateway|Observability|Queues|Workflow,https://stspg.io/mskmcg5p67tp
-openai::01M7Q99XRGP8T4DWJN8DSZXA1X,OpenAI,openai,ai_api,Elevated conversation errors for Free and Go users,minor,resolved,2026-11-18T12:15:02Z,2026-11-18T14:13:46Z,118,,https://status.openai.com
 github::891rm8181xdf,GitHub,github,dev_infra,Degraded Availability for MAI Code 2 Flash in Copilot,minor,resolved,2026-11-18T09:00:12Z,2026-11-18T09:34:15Z,34,Copilot AI Model Providers,https://stspg.io/3sbmvyy2ctyx
 anthropic::6prv10gjdpz1,Anthropic,anthropic,ai_api,Elevated errors affecting the Google Docs connector,minor,resolved,2026-11-18T01:13:15Z,2026-11-18T01:44:40Z,31,claude.ai,https://stspg.io/qz7tfhb7sl68
 supabase::01M7NKK4DEZ9Q8WBV1XBGD92NN,Supabase,supabase,dev_infra,Edge Function Issues in ap-northeast-1,minor,resolved,2026-11-17T20:36:21Z,2026-11-17T23:43:21Z,187,,https://status.supabase.com
@@ -218,6 +219,3 @@ anthropic::7g1qpkyz5gxh,Anthropic,anthropic,ai_api,Elevated errors for multiple 
 vercel::5c1lswm68bkg,Vercel,vercel,dev_infra,Deployment stuck in initializing state,minor,resolved,2026-09-18T21:36:09Z,2026-09-18T22:31:22Z,55,Builds,https://stspg.io/fx0fjwcpvdqr
 vercel::bwkmw4hmrgmk,Vercel,vercel,dev_infra,Elevated Errors Triggering Deployments,major,resolved,2026-09-18T20:32:36Z,2026-09-18T21:22:27Z,49,Builds,https://stspg.io/6c79t86c2xrr
 vercel::j6cdljvmf2wf,Vercel,vercel,dev_infra,Elevated Vercel KMS and Connect Errors,none,resolved,2026-09-18T12:00:00Z,2026-09-18T12:00:00Z,0,,https://stspg.io/fzs89dpp3ghz
-vercel::ttqhd2v8dq3p,Vercel,vercel,dev_infra,Failures delivering Logs to Drains,none,resolved,2026-09-17T05:11:00Z,2026-09-17T07:11:00Z,0,,https://stspg.io/167k97c1j9d8
-anthropic::t8fpw9vcshl9,Anthropic,anthropic,ai_api,Issues with Google Play subscriptions,none,resolved,2026-09-16T16:18:10Z,2026-09-16T16:51:09Z,0,,https://stspg.io/wzwyxh4x9t39
-vercel::w1jqw8bwk6xc,Vercel,vercel,dev_infra,Missing Web Analytics and Speed Insights data,minor,resolved,2026-09-16T14:00:00Z,2026-09-16T14:00:00Z,1,,https://stspg.io/rm6qtt65w0x2

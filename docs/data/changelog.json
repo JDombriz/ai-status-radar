@@ -1,5 +1,54 @@
 [
   {
+    "date": "2026-12-16",
+    "updated_at": "2026-12-16T06:56:40Z",
+    "is_baseline": false,
+    "status_changes": [],
+    "new_incidents": [
+      {
+        "id": "cloudflare::opouehn312z5",
+        "provider": "Cloudflare",
+        "title": "Cloudflare Workers API Error",
+        "impact": "minor"
+      },
+      {
+        "id": "cloudflare::v7x1svm4k0n6",
+        "provider": "Cloudflare",
+        "title": "AI Gateway Meta models returning 503 errors",
+        "impact": "minor"
+      },
+      {
+        "id": "openai::01M9XP3AVEKE64AMNNWTR9T4TC",
+        "provider": "OpenAI",
+        "title": "Some private plugin skills may not load in ChatGPT",
+        "impact": "minor"
+      },
+      {
+        "id": "vercel::k7gbhq72cbbr",
+        "provider": "Vercel",
+        "title": "Errors sending notifications",
+        "impact": "major"
+      }
+    ],
+    "resolved_incidents": [
+      {
+        "id": "openai::01M9VE1PE09RNXST33PT0ZTXPT",
+        "provider": "OpenAI",
+        "title": "Delays opening and sharing files in ChatGPT"
+      },
+      {
+        "id": "openai::01M9WHGEF3X6GW7EP189WBZ7A3",
+        "provider": "OpenAI",
+        "title": "Elevated errors with Responses API background mode"
+      }
+    ],
+    "stats": {
+      "status_changes_count": 0,
+      "new_incidents_count": 4,
+      "resolved_incidents_count": 2
+    }
+  },
+  {
     "date": "2026-12-15",
     "updated_at": "2026-12-15T12:21:23Z",
     "is_baseline": false,
