@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-16T06:56:40Z",
+    "updated_at": "2026-12-16T18:49:59Z",
     "date": "2026-12-16",
     "total_providers": 12,
     "providers_ok": 12,
-    "operational_count": 10,
-    "degraded_count": 2,
+    "operational_count": 11,
+    "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
     "active_incidents_count": 1,
-    "incidents_30d_total": 128,
-    "avg_uptime_30d_pct": 95.615
+    "incidents_30d_total": 126,
+    "avg_uptime_30d_pct": 95.92
   },
   "providers": [
     {
@@ -20,16 +20,16 @@
       "adapter": "statuspage_v2",
       "fetch_ok": true,
       "fetch_error": null,
-      "status": "degraded",
-      "status_description": "Partial System Degradation",
+      "status": "operational",
+      "status_description": "All Systems Operational",
       "status_page_url": "https://status.openai.com",
       "components_total": 24,
       "components_degraded": 0,
-      "active_incidents_count": 1,
+      "active_incidents_count": 0,
       "incidents_30d": 25,
       "major_incidents_30d": 3,
-      "downtime_minutes_30d": 7942,
-      "uptime_30d_pct": 81.616,
+      "downtime_minutes_30d": 7943,
+      "uptime_30d_pct": 81.613,
       "incident_days_30d": [
         "2026-11-19",
         "2026-11-23",
@@ -62,12 +62,11 @@
       "components_total": 9,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 14,
-      "major_incidents_30d": 9,
-      "downtime_minutes_30d": 3511,
-      "uptime_30d_pct": 91.873,
+      "incidents_30d": 12,
+      "major_incidents_30d": 8,
+      "downtime_minutes_30d": 1997,
+      "uptime_30d_pct": 95.377,
       "incident_days_30d": [
-        "2026-11-16",
         "2026-11-17",
         "2026-11-18",
         "2026-11-19",
@@ -210,7 +209,7 @@
       "components_total": 59,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 4,
+      "incidents_30d": 5,
       "major_incidents_30d": 3,
       "downtime_minutes_30d": 320,
       "uptime_30d_pct": 99.259,
@@ -218,7 +217,8 @@
         "2026-11-18",
         "2026-11-24",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ]
     },
     {
@@ -259,14 +259,13 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 70,
-      "active_incidents_count": 0,
+      "components_degraded": 74,
+      "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 6667,
-      "uptime_30d_pct": 84.567,
+      "downtime_minutes_30d": 6865,
+      "uptime_30d_pct": 84.109,
       "incident_days_30d": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -281,7 +280,8 @@
         "2026-12-11",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ]
     },
     {
@@ -297,12 +297,11 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 23,
+      "incidents_30d": 22,
       "major_incidents_30d": 7,
-      "downtime_minutes_30d": 1595,
-      "uptime_30d_pct": 96.308,
+      "downtime_minutes_30d": 1329,
+      "uptime_30d_pct": 96.924,
       "incident_days_30d": [
-        "2026-11-16",
         "2026-11-18",
         "2026-11-19",
         "2026-11-24",
@@ -320,16 +319,79 @@
   ],
   "incidents": [
     {
+      "id": "cloudflare::p99730j8ttvg",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Elevated write errors for R2 Object Storage",
+      "impact": "minor",
+      "status": "monitoring",
+      "created_at": "2026-12-16T18:10:34Z",
+      "resolved_at": null,
+      "duration_minutes": 39,
+      "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
+      "affected_components": [
+        "R2"
+      ]
+    },
+    {
+      "id": "cloudflare::228mnyxy3xlo",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Magic Transit packet loss in São Paulo",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-16T16:20:39Z",
+      "resolved_at": "2026-12-16T18:12:19Z",
+      "duration_minutes": 111,
+      "url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo",
+      "affected_components": []
+    },
+    {
+      "id": "vercel::wgsf23nz6xl1",
+      "provider": "Vercel",
+      "provider_slug": "vercel",
+      "category": "dev_infra",
+      "title": "Increased Latency and Errors In Singapore (sin1) Region",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-16T11:29:38Z",
+      "resolved_at": "2026-12-16T12:07:30Z",
+      "duration_minutes": 0,
+      "url": "https://stspg.io/7qcrmfv2ctk3",
+      "affected_components": [
+        "SIN1 - Singapore"
+      ]
+    },
+    {
+      "id": "cloudflare::6owxhywx68cl",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "R2 performance issues in Chicago, Illinois",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-16T08:09:20Z",
+      "resolved_at": "2026-12-16T09:29:30Z",
+      "duration_minutes": 80,
+      "url": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl",
+      "affected_components": [
+        "Chicago, United States - (ORD)",
+        "R2"
+      ]
+    },
+    {
       "id": "openai::01M9XP3AVEKE64AMNNWTR9T4TC",
       "provider": "OpenAI",
       "provider_slug": "openai",
       "category": "ai_api",
       "title": "Some private plugin skills may not load in ChatGPT",
       "impact": "minor",
-      "status": "identified",
+      "status": "resolved",
       "created_at": "2026-12-15T20:25:28Z",
-      "resolved_at": null,
-      "duration_minutes": 631,
+      "resolved_at": "2026-12-16T06:57:32Z",
+      "duration_minutes": 632,
       "url": "https://status.openai.com",
       "affected_components": []
     },
@@ -849,8 +911,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
       "affected_components": [
         "Durable Objects",
-        "AI Search",
         "Artifacts",
+        "AI Search",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1735,20 +1797,6 @@
       "affected_components": []
     },
     {
-      "id": "cloudflare::sq6rtkl7zldz",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Network Performance Issues in Paris, France",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-30T18:04:58Z",
-      "resolved_at": "2026-11-30T10:21:00Z",
-      "duration_minutes": 1,
-      "url": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz",
-      "affected_components": []
-    },
-    {
       "id": "openai::01M8PEZ6ST0071XMVZ4067FTR0",
       "provider": "OpenAI",
       "provider_slug": "openai",
@@ -1761,22 +1809,6 @@
       "duration_minutes": 1,
       "url": "https://status.openai.com",
       "affected_components": []
-    },
-    {
-      "id": "cloudflare::w4ln07q2sqx0",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "R2 elevated 500 errors",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-30T14:08:37Z",
-      "resolved_at": "2026-11-30T12:41:00Z",
-      "duration_minutes": 1,
-      "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0",
-      "affected_components": [
-        "R2"
-      ]
     },
     {
       "id": "cloudflare::41yg9vcjbt2a",
@@ -1808,22 +1840,6 @@
       "url": "https://stspg.io/16fzv2z31r0q",
       "affected_components": [
         "Actions"
-      ]
-    },
-    {
-      "id": "cloudflare::l5uf6ck9jgpb",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Availability issues affecting Workers AI Deepgram models",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-29T02:54:01Z",
-      "resolved_at": "2026-11-29T03:24:47Z",
-      "duration_minutes": 30,
-      "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
-      "affected_components": [
-        "Workers AI"
       ]
     },
     {
@@ -3900,16 +3916,16 @@
     {
       "date": "2026-11-29",
       "critical_major": 0,
-      "minor": 2,
+      "minor": 1,
       "other": 0,
-      "total": 2
+      "total": 1
     },
     {
       "date": "2026-11-30",
       "critical_major": 1,
-      "minor": 5,
+      "minor": 3,
       "other": 0,
-      "total": 6
+      "total": 4
     },
     {
       "date": "2026-12-01",
@@ -4019,9 +4035,9 @@
     {
       "date": "2026-12-16",
       "critical_major": 0,
-      "minor": 0,
-      "other": 0,
-      "total": 0
+      "minor": 3,
+      "other": 1,
+      "total": 4
     }
   ]
 }

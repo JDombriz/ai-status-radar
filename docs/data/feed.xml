@@ -4,12 +4,36 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-16T06:56:40Z</lastBuildDate>
+    <lastBuildDate>2026-12-16T18:49:59Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Cloudflare: Elevated write errors for R2 Object Storage</title>
+      <link>https://www.cloudflarestatus.com/incidents/p99730j8ttvg</link>
+      <guid isPermaLink="false">cloudflare::p99730j8ttvg</guid>
+      <description>Status: monitoring | Created: 2026-12-16T18:10:34Z | Duration: 39 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Magic Transit packet loss in São Paulo</title>
+      <link>https://www.cloudflarestatus.com/incidents/228mnyxy3xlo</link>
+      <guid isPermaLink="false">cloudflare::228mnyxy3xlo</guid>
+      <description>Status: resolved | Created: 2026-12-16T16:20:39Z | Duration: 111 min.</description>
+    </item>
+    <item>
+      <title>[NONE] Vercel: Increased Latency and Errors In Singapore (sin1) Region</title>
+      <link>https://stspg.io/7qcrmfv2ctk3</link>
+      <guid isPermaLink="false">vercel::wgsf23nz6xl1</guid>
+      <description>Status: resolved | Created: 2026-12-16T11:29:38Z | Duration: 0 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: R2 performance issues in Chicago, Illinois</title>
+      <link>https://www.cloudflarestatus.com/incidents/6owxhywx68cl</link>
+      <guid isPermaLink="false">cloudflare::6owxhywx68cl</guid>
+      <description>Status: resolved | Created: 2026-12-16T08:09:20Z | Duration: 80 min.</description>
+    </item>
     <item>
       <title>[MINOR] OpenAI: Some private plugin skills may not load in ChatGPT</title>
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01M9XP3AVEKE64AMNNWTR9T4TC</guid>
-      <description>Status: identified | Created: 2026-12-15T20:25:28Z | Duration: 631 min.</description>
+      <description>Status: resolved | Created: 2026-12-15T20:25:28Z | Duration: 632 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: Cloudflare Workers API Error</title>
@@ -160,30 +184,6 @@
       <link>https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x</link>
       <guid isPermaLink="false">cloudflare::1nr1elmmgf2x</guid>
       <description>Status: resolved | Created: 2026-12-09T21:58:34Z | Duration: 1 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Increased errors with Cloudflare Workers and Pages Uploads</title>
-      <link>https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo</link>
-      <guid isPermaLink="false">cloudflare::snoxwzsrkfqo</guid>
-      <description>Status: resolved | Created: 2026-12-09T21:13:19Z | Duration: 16 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Consumer WARP Errors</title>
-      <link>https://www.cloudflarestatus.com/incidents/rrefzjyk20ah</link>
-      <guid isPermaLink="false">cloudflare::rrefzjyk20ah</guid>
-      <description>Status: resolved | Created: 2026-12-09T21:06:25Z | Duration: 9 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Cloudflare Dashboard issues in EU region</title>
-      <link>https://www.cloudflarestatus.com/incidents/g80h2zlfznd0</link>
-      <guid isPermaLink="false">cloudflare::g80h2zlfznd0</guid>
-      <description>Status: resolved | Created: 2026-12-09T19:24:26Z | Duration: 78 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Increased HTTP Errors in Oran, Algeria</title>
-      <link>https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8</link>
-      <guid isPermaLink="false">cloudflare::4x5x2l0xduu8</guid>
-      <description>Status: resolved | Created: 2026-12-09T18:25:09Z | Duration: 1 min.</description>
     </item>
   </channel>
 </rss>
