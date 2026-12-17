@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-17T08:18:18Z",
+    "updated_at": "2026-12-17T16:26:43Z",
     "date": "2026-12-17",
     "total_providers": 12,
     "providers_ok": 12,
@@ -8,9 +8,9 @@
     "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 0,
-    "incidents_30d_total": 125,
-    "avg_uptime_30d_pct": 95.938
+    "active_incidents_count": 2,
+    "incidents_30d_total": 126,
+    "avg_uptime_30d_pct": 95.845
   },
   "providers": [
     {
@@ -233,11 +233,11 @@
       "status_page_url": "https://status.supabase.com",
       "components_total": 1,
       "components_degraded": 0,
-      "active_incidents_count": 0,
-      "incidents_30d": 8,
-      "major_incidents_30d": 0,
-      "downtime_minutes_30d": 2504,
-      "uptime_30d_pct": 94.204,
+      "active_incidents_count": 1,
+      "incidents_30d": 9,
+      "major_incidents_30d": 1,
+      "downtime_minutes_30d": 2803,
+      "uptime_30d_pct": 93.512,
       "incident_days_30d": [
         "2026-11-17",
         "2026-11-20",
@@ -245,7 +245,8 @@
         "2026-11-26",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-17"
       ]
     },
     {
@@ -259,12 +260,12 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 65,
-      "active_incidents_count": 0,
+      "components_degraded": 64,
+      "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 6921,
-      "uptime_30d_pct": 83.979,
+      "downtime_minutes_30d": 7107,
+      "uptime_30d_pct": 83.549,
       "incident_days_30d": [
         "2026-11-30",
         "2026-12-01",
@@ -281,7 +282,8 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ]
     },
     {
@@ -319,6 +321,36 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare::yjleq6nkou95",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Network Performance Issues in Asia Pacific",
+      "impact": "minor",
+      "status": "monitoring",
+      "created_at": "2026-12-17T12:29:27Z",
+      "resolved_at": null,
+      "duration_minutes": 237,
+      "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
+      "affected_components": [
+        "Network"
+      ]
+    },
+    {
+      "id": "supabase::01MA1W338ZY39240D1MZ6A67RX",
+      "provider": "Supabase",
+      "provider_slug": "supabase",
+      "category": "dev_infra",
+      "title": "Delayed project operations in EU regions",
+      "impact": "major",
+      "status": "monitoring",
+      "created_at": "2026-12-17T11:27:09Z",
+      "resolved_at": null,
+      "duration_minutes": 299,
+      "url": "https://status.supabase.com",
+      "affected_components": []
+    },
     {
       "id": "github::d3qyz0m9fr1n",
       "provider": "GitHub",
@@ -1792,8 +1824,8 @@
       "duration_minutes": 16,
       "url": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1",
       "affected_components": [
-        "Dashboard",
         "Workers",
+        "Dashboard",
         "API"
       ]
     },
@@ -1824,22 +1856,6 @@
       "duration_minutes": 1,
       "url": "https://status.openai.com",
       "affected_components": []
-    },
-    {
-      "id": "cloudflare::41yg9vcjbt2a",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "R2 elevated 500 errors",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-30T12:30:21Z",
-      "resolved_at": "2026-11-30T13:22:10Z",
-      "duration_minutes": 51,
-      "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a",
-      "affected_components": [
-        "R2"
-      ]
     },
     {
       "id": "github::0fj57jwq889s",
@@ -3354,20 +3370,6 @@
       ]
     },
     {
-      "id": "supabase::01M5JCGSKAHFMP1Y4YK2QJMGHH",
-      "provider": "Supabase",
-      "provider_slug": "supabase",
-      "category": "dev_infra",
-      "title": "Log Drain Issues",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-10-22T18:03:37Z",
-      "resolved_at": "2026-10-22T18:50:31Z",
-      "duration_minutes": 46,
-      "url": "https://status.supabase.com",
-      "affected_components": []
-    },
-    {
       "id": "anthropic::wj6r4t6mxq1r",
       "provider": "Anthropic",
       "provider_slug": "anthropic",
@@ -3813,20 +3815,6 @@
       "affected_components": [
         "Builds"
       ]
-    },
-    {
-      "id": "vercel::j6cdljvmf2wf",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Elevated Vercel KMS and Connect Errors",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-09-18T12:00:00Z",
-      "resolved_at": "2026-09-18T12:00:00Z",
-      "duration_minutes": 0,
-      "url": "https://stspg.io/fzs89dpp3ghz",
-      "affected_components": []
     }
   ],
   "daily_counts_30d": [
@@ -3917,9 +3905,9 @@
     {
       "date": "2026-11-30",
       "critical_major": 1,
-      "minor": 3,
+      "minor": 2,
       "other": 0,
-      "total": 4
+      "total": 3
     },
     {
       "date": "2026-12-01",
@@ -4035,10 +4023,10 @@
     },
     {
       "date": "2026-12-17",
-      "critical_major": 0,
-      "minor": 0,
+      "critical_major": 1,
+      "minor": 1,
       "other": 0,
-      "total": 0
+      "total": 2
     }
   ]
 }

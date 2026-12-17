@@ -4,7 +4,19 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-17T08:18:18Z</lastBuildDate>
+    <lastBuildDate>2026-12-17T16:26:43Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Cloudflare: Network Performance Issues in Asia Pacific</title>
+      <link>https://www.cloudflarestatus.com/incidents/yjleq6nkou95</link>
+      <guid isPermaLink="false">cloudflare::yjleq6nkou95</guid>
+      <description>Status: monitoring | Created: 2026-12-17T12:29:27Z | Duration: 237 min.</description>
+    </item>
+    <item>
+      <title>[MAJOR] Supabase: Delayed project operations in EU regions</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01MA1W338ZY39240D1MZ6A67RX</guid>
+      <description>Status: monitoring | Created: 2026-12-17T11:27:09Z | Duration: 299 min.</description>
+    </item>
     <item>
       <title>[MINOR] GitHub: Disruption with some GitHub services due to Docker outage</title>
       <link>https://stspg.io/hg6l0hwynzn8</link>
@@ -172,18 +184,6 @@
       <link>https://www.cloudflarestatus.com/incidents/fcxza02y1yhq</link>
       <guid isPermaLink="false">cloudflare::fcxza02y1yhq</guid>
       <description>Status: resolved | Created: 2026-12-10T14:57:27Z | Duration: 608 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: SSL Certificate Provisioning Delays</title>
-      <link>https://www.cloudflarestatus.com/incidents/xgmf2gi54roi</link>
-      <guid isPermaLink="false">cloudflare::xgmf2gi54roi</guid>
-      <description>Status: resolved | Created: 2026-12-10T11:53:04Z | Duration: 280 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] OpenAI: Elevated errors with ChatGPT web and Codex Web</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01M9FMQASSJSZ0Q3SJ4NW2ZMPN</guid>
-      <description>Status: resolved | Created: 2026-12-10T09:32:04Z | Duration: 68 min.</description>
     </item>
   </channel>
 </rss>

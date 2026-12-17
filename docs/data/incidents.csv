@@ -1,4 +1,6 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
+cloudflare::yjleq6nkou95,Cloudflare,cloudflare,dev_infra,Network Performance Issues in Asia Pacific,minor,monitoring,2026-12-17T12:29:27Z,,237,Network,https://www.cloudflarestatus.com/incidents/yjleq6nkou95
+supabase::01MA1W338ZY39240D1MZ6A67RX,Supabase,supabase,dev_infra,Delayed project operations in EU regions,major,monitoring,2026-12-17T11:27:09Z,,299,,https://status.supabase.com
 github::d3qyz0m9fr1n,GitHub,github,dev_infra,Disruption with some GitHub services due to Docker outage,minor,resolved,2026-12-16T21:05:45Z,2026-12-16T21:48:33Z,42,,https://stspg.io/hg6l0hwynzn8
 cloudflare::p99730j8ttvg,Cloudflare,cloudflare,dev_infra,Elevated write errors for R2 Object Storage,minor,resolved,2026-12-16T18:10:34Z,2026-12-16T19:45:38Z,95,R2,https://www.cloudflarestatus.com/incidents/p99730j8ttvg
 cloudflare::228mnyxy3xlo,Cloudflare,cloudflare,dev_infra,Magic Transit packet loss in São Paulo,minor,resolved,2026-12-16T16:20:39Z,2026-12-16T18:12:19Z,111,,https://www.cloudflarestatus.com/incidents/228mnyxy3xlo
@@ -92,10 +94,9 @@ cloudflare::9j0v2pfm08sk,Cloudflare,cloudflare,dev_infra,Cloudflare Analytics AP
 cloudflare::9lpxs06u3wc2,Cloudflare,cloudflare,dev_infra,Cloudflare Dashboard and API errors,minor,resolved,2026-12-01T13:46:37Z,2026-12-01T14:11:55Z,25,Dashboard|API,https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2
 openai::01M8R1HB3Z8JBC95KCZCD4DBJA,OpenAI,openai,ai_api,Errors viewing API usage,none,resolved,2026-12-01T05:34:13Z,2026-12-01T06:20:11Z,0,,https://status.openai.com
 cloudflare::16xh271yzdvu,Cloudflare,cloudflare,dev_infra,"Network Performance Issues in Seoul, South Korea",minor,resolved,2026-12-01T02:24:51Z,2026-12-01T02:06:00Z,1,"Seoul, South Korea - (ICN)",https://www.cloudflarestatus.com/incidents/16xh271yzdvu
-cloudflare::zjz0mjlrqcm1,Cloudflare,cloudflare,dev_infra,Cloudflare Workers API errors during script uploads,minor,resolved,2026-11-30T23:31:16Z,2026-11-30T23:47:49Z,16,Dashboard|Workers|API,https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1
+cloudflare::zjz0mjlrqcm1,Cloudflare,cloudflare,dev_infra,Cloudflare Workers API errors during script uploads,minor,resolved,2026-11-30T23:31:16Z,2026-11-30T23:47:49Z,16,Workers|Dashboard|API,https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1
 openai::01M8Q3A3E2TK4QGQPWT2TBS7YZ,OpenAI,openai,ai_api,Elevated errors in ChatGPT,major,resolved,2026-11-30T20:45:58Z,2026-11-30T21:37:34Z,51,,https://status.openai.com
 openai::01M8PEZ6ST0071XMVZ4067FTR0,OpenAI,openai,ai_api,Elevated errors when loading or resuming conversations in ChatGPT Work and Codex,minor,resolved,2026-11-30T14:50:30Z,2026-11-30T14:07:00Z,1,,https://status.openai.com
-cloudflare::41yg9vcjbt2a,Cloudflare,cloudflare,dev_infra,R2 elevated 500 errors,minor,resolved,2026-11-30T12:30:21Z,2026-11-30T13:22:10Z,51,R2,https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a
 github::0fj57jwq889s,GitHub,github,dev_infra,Incident with Actions,minor,resolved,2026-11-29T03:22:08Z,2026-11-29T03:48:17Z,26,Actions,https://stspg.io/16fzv2z31r0q
 anthropic::0x1yvzkfmmxj,Anthropic,anthropic,ai_api,Degraded performance for Claude Fable 5.2,major,resolved,2026-11-27T10:34:01Z,2026-11-27T10:49:33Z,15,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/n4l14k7m49zw
 supabase::01M8CAPAKR35CS7HFN1FZH01AY,Supabase,supabase,dev_infra,"Delays and Errors in Project Creation, Upgrades and Management API",none,resolved,2026-11-26T16:23:20Z,2026-11-26T18:49:08Z,0,,https://status.supabase.com
@@ -190,7 +191,6 @@ anthropic::0ns5clsk8p2x,Anthropic,anthropic,ai_api,Elevated errors for Claude Fa
 anthropic::3cqf3pmlnr96,Anthropic,anthropic,ai_api,Elevated errors for Claude Opus 5.5,major,resolved,2026-10-24T00:31:37Z,2026-10-24T00:37:17Z,5,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/dmn3bc440bnb
 anthropic::h101vcmhnfky,Anthropic,anthropic,ai_api,"Elevated errors for Claude Fable 5.1, Sonnet 5.5, and Haiku 5.5",critical,resolved,2026-10-23T23:37:42Z,2026-10-24T00:11:20Z,33,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/gqp288t3qzpt
 vercel::4lgcbsr7l8xn,Vercel,vercel,dev_infra,Delays in Logs and Observability data,minor,resolved,2026-10-23T16:31:02Z,2026-10-23T17:32:46Z,61,Logs|Observability,https://stspg.io/ywxtzgsnw6dn
-supabase::01M5JCGSKAHFMP1Y4YK2QJMGHH,Supabase,supabase,dev_infra,Log Drain Issues,minor,resolved,2026-10-22T18:03:37Z,2026-10-22T18:50:31Z,46,,https://status.supabase.com
 anthropic::wj6r4t6mxq1r,Anthropic,anthropic,ai_api,Elevated errors affecting Connectors,minor,resolved,2026-10-22T03:50:12Z,2026-10-22T08:07:03Z,256,claude.ai|Claude Cowork,https://stspg.io/4dcr8c005yxc
 anthropic::njk29r81v3wg,Anthropic,anthropic,ai_api,Degraded performance for Claude Fable 5,minor,resolved,2026-10-21T19:49:06Z,2026-10-21T20:29:17Z,40,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/cgklr4v2sgkh
 groq::01M4RNBH8R850TCY7FTW0VBJ1T,Groq,groq,ai_api,Model Performance or Availability Issue,major,resolved,2026-10-12T18:17:47Z,2026-10-12T18:36:13Z,18,,https://groqstatus.com
@@ -219,4 +219,3 @@ huggingface::https://status.huggingface.co/incident/1071500#638fc5492d7cf35a406f
 anthropic::7g1qpkyz5gxh,Anthropic,anthropic,ai_api,Elevated errors for multiple models,major,resolved,2026-09-22T00:57:26Z,2026-09-22T02:35:23Z,97,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/90s4l9yywzbk
 vercel::5c1lswm68bkg,Vercel,vercel,dev_infra,Deployment stuck in initializing state,minor,resolved,2026-09-18T21:36:09Z,2026-09-18T22:31:22Z,55,Builds,https://stspg.io/fx0fjwcpvdqr
 vercel::bwkmw4hmrgmk,Vercel,vercel,dev_infra,Elevated Errors Triggering Deployments,major,resolved,2026-09-18T20:32:36Z,2026-09-18T21:22:27Z,49,Builds,https://stspg.io/6c79t86c2xrr
-vercel::j6cdljvmf2wf,Vercel,vercel,dev_infra,Elevated Vercel KMS and Connect Errors,none,resolved,2026-09-18T12:00:00Z,2026-09-18T12:00:00Z,0,,https://stspg.io/fzs89dpp3ghz

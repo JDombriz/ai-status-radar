@@ -1,15 +1,27 @@
 [
   {
     "date": "2026-12-17",
-    "updated_at": "2026-12-17T08:18:18Z",
+    "updated_at": "2026-12-17T16:26:43Z",
     "is_baseline": false,
     "status_changes": [],
     "new_incidents": [
+      {
+        "id": "cloudflare::yjleq6nkou95",
+        "provider": "Cloudflare",
+        "title": "Network Performance Issues in Asia Pacific",
+        "impact": "minor"
+      },
       {
         "id": "github::d3qyz0m9fr1n",
         "provider": "GitHub",
         "title": "Disruption with some GitHub services due to Docker outage",
         "impact": "minor"
+      },
+      {
+        "id": "supabase::01MA1W338ZY39240D1MZ6A67RX",
+        "provider": "Supabase",
+        "title": "Delayed project operations in EU regions",
+        "impact": "major"
       }
     ],
     "resolved_incidents": [
@@ -21,7 +33,7 @@
     ],
     "stats": {
       "status_changes_count": 0,
-      "new_incidents_count": 1,
+      "new_incidents_count": 3,
       "resolved_incidents_count": 1
     }
   },
