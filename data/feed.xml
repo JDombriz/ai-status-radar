@@ -4,18 +4,48 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-17T16:26:43Z</lastBuildDate>
+    <lastBuildDate>2026-12-17T21:57:40Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Supabase: Supavisor degradation in ap-south-1 from 18:10-18:25 UTC on 17 December</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01MA2ZK3KQ2T2N9DRQD9PF7P3T</guid>
+      <description>Status: resolved | Created: 2026-12-17T21:47:34Z | Duration: 1 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Supabase: Intermittent 526 errors when connecting to projects</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01MA2MY02WW2GZ7M24PQFCYJSC</guid>
+      <description>Status: identified | Created: 2026-12-17T18:41:16Z | Duration: 196 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Increased HTTP Response Times</title>
+      <link>https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5</link>
+      <guid isPermaLink="false">cloudflare::kd9clyqk8rp5</guid>
+      <description>Status: investigating | Created: 2026-12-17T17:15:05Z | Duration: 282 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] OpenAI: Elevated errors with ChatGPT conversations</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01MA2FKGW2GF5JCKBP5WPB5PNC</guid>
+      <description>Status: resolved | Created: 2026-12-17T17:08:10Z | Duration: 77 min.</description>
+    </item>
+    <item>
+      <title>[NONE] GitHub: Incident with GitHub Services</title>
+      <link>https://stspg.io/bnq8nqh1cvg9</link>
+      <guid isPermaLink="false">github::0vblkkm11jp4</guid>
+      <description>Status: resolved | Created: 2026-12-17T16:00:00Z | Duration: 0 min.</description>
+    </item>
     <item>
       <title>[MINOR] Cloudflare: Network Performance Issues in Asia Pacific</title>
       <link>https://www.cloudflarestatus.com/incidents/yjleq6nkou95</link>
       <guid isPermaLink="false">cloudflare::yjleq6nkou95</guid>
-      <description>Status: monitoring | Created: 2026-12-17T12:29:27Z | Duration: 237 min.</description>
+      <description>Status: monitoring | Created: 2026-12-17T12:29:27Z | Duration: 568 min.</description>
     </item>
     <item>
       <title>[MAJOR] Supabase: Delayed project operations in EU regions</title>
       <link>https://status.supabase.com</link>
       <guid isPermaLink="false">supabase::01MA1W338ZY39240D1MZ6A67RX</guid>
-      <description>Status: monitoring | Created: 2026-12-17T11:27:09Z | Duration: 299 min.</description>
+      <description>Status: resolved | Created: 2026-12-17T11:27:09Z | Duration: 537 min.</description>
     </item>
     <item>
       <title>[MINOR] GitHub: Disruption with some GitHub services due to Docker outage</title>
@@ -154,36 +184,6 @@
       <link>https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3</link>
       <guid isPermaLink="false">cloudflare::elh0a0nqx1s3</guid>
       <description>Status: resolved | Created: 2026-12-10T19:39:36Z | Duration: 86 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] GitHub: Incident with Copilot</title>
-      <link>https://stspg.io/1c77lncpsvrs</link>
-      <guid isPermaLink="false">github::t1q0vzcsl87y</guid>
-      <description>Status: resolved | Created: 2026-12-10T18:01:50Z | Duration: 58 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Temporary disruption in logpush delivery</title>
-      <link>https://www.cloudflarestatus.com/incidents/q0xt1rlnok88</link>
-      <guid isPermaLink="false">cloudflare::q0xt1rlnok88</guid>
-      <description>Status: resolved | Created: 2026-12-10T17:22:31Z | Duration: 1 min.</description>
-    </item>
-    <item>
-      <title>[CRITICAL] GitHub: Disruption with some GitHub services</title>
-      <link>https://stspg.io/63dlnl09zxzw</link>
-      <guid isPermaLink="false">github::07jlls0lbzmr</guid>
-      <description>Status: resolved | Created: 2026-12-10T17:16:56Z | Duration: 15 min.</description>
-    </item>
-    <item>
-      <title>[NONE] GitHub: Incident with Multiple GitHub Services</title>
-      <link>https://stspg.io/hq5y3z9g58bs</link>
-      <guid isPermaLink="false">github::b88q5hs9vljn</guid>
-      <description>Status: resolved | Created: 2026-12-10T16:00:00Z | Duration: 0 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Increased HTTP Errors in a few locations in the Middle East and Africa</title>
-      <link>https://www.cloudflarestatus.com/incidents/fcxza02y1yhq</link>
-      <guid isPermaLink="false">cloudflare::fcxza02y1yhq</guid>
-      <description>Status: resolved | Created: 2026-12-10T14:57:27Z | Duration: 608 min.</description>
     </item>
   </channel>
 </rss>

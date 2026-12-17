@@ -1,15 +1,34 @@
 [
   {
     "date": "2026-12-17",
-    "updated_at": "2026-12-17T16:26:43Z",
+    "updated_at": "2026-12-17T21:57:40Z",
     "is_baseline": false,
-    "status_changes": [],
+    "status_changes": [
+      {
+        "slug": "supabase",
+        "provider": "Supabase",
+        "old_status": "operational",
+        "new_status": "degraded"
+      }
+    ],
     "new_incidents": [
+      {
+        "id": "cloudflare::kd9clyqk8rp5",
+        "provider": "Cloudflare",
+        "title": "Increased HTTP Response Times",
+        "impact": "minor"
+      },
       {
         "id": "cloudflare::yjleq6nkou95",
         "provider": "Cloudflare",
         "title": "Network Performance Issues in Asia Pacific",
         "impact": "minor"
+      },
+      {
+        "id": "github::0vblkkm11jp4",
+        "provider": "GitHub",
+        "title": "Incident with GitHub Services",
+        "impact": "none"
       },
       {
         "id": "github::d3qyz0m9fr1n",
@@ -18,10 +37,28 @@
         "impact": "minor"
       },
       {
+        "id": "openai::01MA2FKGW2GF5JCKBP5WPB5PNC",
+        "provider": "OpenAI",
+        "title": "Elevated errors with ChatGPT conversations",
+        "impact": "minor"
+      },
+      {
         "id": "supabase::01MA1W338ZY39240D1MZ6A67RX",
         "provider": "Supabase",
         "title": "Delayed project operations in EU regions",
         "impact": "major"
+      },
+      {
+        "id": "supabase::01MA2MY02WW2GZ7M24PQFCYJSC",
+        "provider": "Supabase",
+        "title": "Intermittent 526 errors when connecting to projects",
+        "impact": "minor"
+      },
+      {
+        "id": "supabase::01MA2ZK3KQ2T2N9DRQD9PF7P3T",
+        "provider": "Supabase",
+        "title": "Supavisor degradation in ap-south-1 from 18:10-18:25 UTC on 17 December",
+        "impact": "minor"
       }
     ],
     "resolved_incidents": [
@@ -29,12 +66,17 @@
         "id": "cloudflare::p99730j8ttvg",
         "provider": "Cloudflare",
         "title": "Elevated write errors for R2 Object Storage"
+      },
+      {
+        "id": "supabase::01MA1W338ZY39240D1MZ6A67RX",
+        "provider": "Supabase",
+        "title": "Delayed project operations in EU regions"
       }
     ],
     "stats": {
-      "status_changes_count": 0,
-      "new_incidents_count": 3,
-      "resolved_incidents_count": 1
+      "status_changes_count": 1,
+      "new_incidents_count": 8,
+      "resolved_incidents_count": 2
     }
   },
   {

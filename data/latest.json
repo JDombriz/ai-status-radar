@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-17T16:26:43Z",
+    "updated_at": "2026-12-17T21:57:40Z",
     "date": "2026-12-17",
     "total_providers": 12,
     "providers_ok": 12,
-    "operational_count": 11,
-    "degraded_count": 1,
+    "operational_count": 10,
+    "degraded_count": 2,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 2,
-    "incidents_30d_total": 126,
-    "avg_uptime_30d_pct": 95.845
+    "active_incidents_count": 3,
+    "incidents_30d_total": 127,
+    "avg_uptime_30d_pct": 95.711
   },
   "providers": [
     {
@@ -27,11 +27,10 @@
       "components_degraded": 0,
       "active_incidents_count": 0,
       "incidents_30d": 25,
-      "major_incidents_30d": 3,
-      "downtime_minutes_30d": 7943,
-      "uptime_30d_pct": 81.613,
+      "major_incidents_30d": 2,
+      "downtime_minutes_30d": 7964,
+      "uptime_30d_pct": 81.565,
       "incident_days_30d": [
-        "2026-11-19",
         "2026-11-23",
         "2026-11-25",
         "2026-11-30",
@@ -46,7 +45,8 @@
         "2026-12-11",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-17"
       ]
     },
     {
@@ -62,12 +62,11 @@
       "components_total": 9,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 12,
-      "major_incidents_30d": 8,
-      "downtime_minutes_30d": 1997,
-      "uptime_30d_pct": 95.377,
+      "incidents_30d": 11,
+      "major_incidents_30d": 7,
+      "downtime_minutes_30d": 1822,
+      "uptime_30d_pct": 95.782,
       "incident_days_30d": [
-        "2026-11-17",
         "2026-11-18",
         "2026-11-19",
         "2026-11-23",
@@ -228,18 +227,17 @@
       "adapter": "statuspage_v2",
       "fetch_ok": true,
       "fetch_error": null,
-      "status": "operational",
-      "status_description": "All Systems Operational",
+      "status": "degraded",
+      "status_description": "Partial System Degradation",
       "status_page_url": "https://status.supabase.com",
       "components_total": 1,
-      "components_degraded": 0,
+      "components_degraded": 1,
       "active_incidents_count": 1,
-      "incidents_30d": 9,
+      "incidents_30d": 10,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 2803,
-      "uptime_30d_pct": 93.512,
+      "downtime_minutes_30d": 3051,
+      "uptime_30d_pct": 92.938,
       "incident_days_30d": [
-        "2026-11-17",
         "2026-11-20",
         "2026-11-23",
         "2026-11-26",
@@ -260,14 +258,13 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 64,
-      "active_incidents_count": 1,
+      "components_degraded": 65,
+      "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 7107,
-      "uptime_30d_pct": 83.549,
+      "downtime_minutes_30d": 7704,
+      "uptime_30d_pct": 82.167,
       "incident_days_30d": [
-        "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
@@ -299,7 +296,7 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 23,
+      "incidents_30d": 24,
       "major_incidents_30d": 7,
       "downtime_minutes_30d": 1371,
       "uptime_30d_pct": 96.826,
@@ -316,11 +313,84 @@
         "2026-12-07",
         "2026-12-10",
         "2026-12-13",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ]
     }
   ],
   "incidents": [
+    {
+      "id": "supabase::01MA2ZK3KQ2T2N9DRQD9PF7P3T",
+      "provider": "Supabase",
+      "provider_slug": "supabase",
+      "category": "dev_infra",
+      "title": "Supavisor degradation in ap-south-1 from 18:10-18:25 UTC on 17 December",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-17T21:47:34Z",
+      "resolved_at": "2026-12-17T18:10:00Z",
+      "duration_minutes": 1,
+      "url": "https://status.supabase.com",
+      "affected_components": []
+    },
+    {
+      "id": "supabase::01MA2MY02WW2GZ7M24PQFCYJSC",
+      "provider": "Supabase",
+      "provider_slug": "supabase",
+      "category": "dev_infra",
+      "title": "Intermittent 526 errors when connecting to projects",
+      "impact": "minor",
+      "status": "identified",
+      "created_at": "2026-12-17T18:41:16Z",
+      "resolved_at": null,
+      "duration_minutes": 196,
+      "url": "https://status.supabase.com",
+      "affected_components": []
+    },
+    {
+      "id": "cloudflare::kd9clyqk8rp5",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Increased HTTP Response Times",
+      "impact": "minor",
+      "status": "investigating",
+      "created_at": "2026-12-17T17:15:05Z",
+      "resolved_at": null,
+      "duration_minutes": 282,
+      "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
+      "affected_components": [
+        "CDN/Cache"
+      ]
+    },
+    {
+      "id": "openai::01MA2FKGW2GF5JCKBP5WPB5PNC",
+      "provider": "OpenAI",
+      "provider_slug": "openai",
+      "category": "ai_api",
+      "title": "Elevated errors with ChatGPT conversations",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-17T17:08:10Z",
+      "resolved_at": "2026-12-17T18:25:41Z",
+      "duration_minutes": 77,
+      "url": "https://status.openai.com",
+      "affected_components": []
+    },
+    {
+      "id": "github::0vblkkm11jp4",
+      "provider": "GitHub",
+      "provider_slug": "github",
+      "category": "dev_infra",
+      "title": "Incident with GitHub Services",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-17T16:00:00Z",
+      "resolved_at": "2026-12-17T16:00:00Z",
+      "duration_minutes": 0,
+      "url": "https://stspg.io/bnq8nqh1cvg9",
+      "affected_components": []
+    },
     {
       "id": "cloudflare::yjleq6nkou95",
       "provider": "Cloudflare",
@@ -331,7 +401,7 @@
       "status": "monitoring",
       "created_at": "2026-12-17T12:29:27Z",
       "resolved_at": null,
-      "duration_minutes": 237,
+      "duration_minutes": 568,
       "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
       "affected_components": [
         "Network"
@@ -344,10 +414,10 @@
       "category": "dev_infra",
       "title": "Delayed project operations in EU regions",
       "impact": "major",
-      "status": "monitoring",
+      "status": "resolved",
       "created_at": "2026-12-17T11:27:09Z",
-      "resolved_at": null,
-      "duration_minutes": 299,
+      "resolved_at": "2026-12-17T20:24:19Z",
+      "duration_minutes": 537,
       "url": "https://status.supabase.com",
       "affected_components": []
     },
@@ -958,8 +1028,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
       "affected_components": [
         "Durable Objects",
-        "Artifacts",
         "AI Search",
+        "Artifacts",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1812,24 +1882,6 @@
       ]
     },
     {
-      "id": "cloudflare::zjz0mjlrqcm1",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Cloudflare Workers API errors during script uploads",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-30T23:31:16Z",
-      "resolved_at": "2026-11-30T23:47:49Z",
-      "duration_minutes": 16,
-      "url": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1",
-      "affected_components": [
-        "Workers",
-        "Dashboard",
-        "API"
-      ]
-    },
-    {
       "id": "openai::01M8Q3A3E2TK4QGQPWT2TBS7YZ",
       "provider": "OpenAI",
       "provider_slug": "openai",
@@ -2165,20 +2217,6 @@
       "resolved_at": "2026-11-19T18:17:42Z",
       "duration_minutes": 71,
       "url": "https://stspg.io/pvjz2g01trc7",
-      "affected_components": []
-    },
-    {
-      "id": "openai::01M7T8MRF9SDBDNQ62Z6V156ZZ",
-      "provider": "OpenAI",
-      "provider_slug": "openai",
-      "category": "ai_api",
-      "title": "Elevated error rates for gpt-6 Luna API requests",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-11-19T16:01:12Z",
-      "resolved_at": "2026-11-19T16:58:04Z",
-      "duration_minutes": 56,
-      "url": "https://status.openai.com",
       "affected_components": []
     },
     {
@@ -3126,20 +3164,6 @@
       ]
     },
     {
-      "id": "supabase::01M669N9MKSJ7T7A8ZEFX8XDTT",
-      "provider": "Supabase",
-      "provider_slug": "supabase",
-      "category": "dev_infra",
-      "title": "Logs degraded in multiple regions",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-10-30T11:38:27Z",
-      "resolved_at": "2026-10-30T12:29:43Z",
-      "duration_minutes": 0,
-      "url": "https://status.supabase.com",
-      "affected_components": []
-    },
-    {
       "id": "github::rn76zdy367m2",
       "provider": "GitHub",
       "provider_slug": "github",
@@ -3151,20 +3175,6 @@
       "resolved_at": "2026-10-29T12:49:52Z",
       "duration_minutes": 149,
       "url": "https://stspg.io/22p3vp78z20q",
-      "affected_components": []
-    },
-    {
-      "id": "supabase::01M61N1EA48SQQYHEJ5H8XQA2W",
-      "provider": "Supabase",
-      "provider_slug": "supabase",
-      "category": "dev_infra",
-      "title": "Delayed Log Delivery from 14:10 - 15:30 UTC",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-10-28T16:21:08Z",
-      "resolved_at": "2026-10-28T17:13:56Z",
-      "duration_minutes": 52,
-      "url": "https://status.supabase.com",
       "affected_components": []
     },
     {
@@ -3183,22 +3193,6 @@
         "claude.ai",
         "Claude Code",
         "Claude Cowork"
-      ]
-    },
-    {
-      "id": "github::l7ycmglmykgg",
-      "provider": "GitHub",
-      "provider_slug": "github",
-      "category": "dev_infra",
-      "title": "Disruption with some Copilot services",
-      "impact": "critical",
-      "status": "resolved",
-      "created_at": "2026-10-28T14:12:53Z",
-      "resolved_at": "2026-10-28T15:28:19Z",
-      "duration_minutes": 75,
-      "url": "https://stspg.io/bwcyq078jzms",
-      "affected_components": [
-        "Copilot"
       ]
     },
     {
@@ -3783,38 +3777,6 @@
         "Claude Code",
         "Claude Cowork"
       ]
-    },
-    {
-      "id": "vercel::5c1lswm68bkg",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Deployment stuck in initializing state",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-09-18T21:36:09Z",
-      "resolved_at": "2026-09-18T22:31:22Z",
-      "duration_minutes": 55,
-      "url": "https://stspg.io/fx0fjwcpvdqr",
-      "affected_components": [
-        "Builds"
-      ]
-    },
-    {
-      "id": "vercel::bwkmw4hmrgmk",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Elevated Errors Triggering Deployments",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-09-18T20:32:36Z",
-      "resolved_at": "2026-09-18T21:22:27Z",
-      "duration_minutes": 49,
-      "url": "https://stspg.io/6c79t86c2xrr",
-      "affected_components": [
-        "Builds"
-      ]
     }
   ],
   "daily_counts_30d": [
@@ -3827,10 +3789,10 @@
     },
     {
       "date": "2026-11-19",
-      "critical_major": 2,
+      "critical_major": 1,
       "minor": 2,
       "other": 0,
-      "total": 4
+      "total": 3
     },
     {
       "date": "2026-11-20",
@@ -3905,9 +3867,9 @@
     {
       "date": "2026-11-30",
       "critical_major": 1,
-      "minor": 2,
+      "minor": 1,
       "other": 0,
-      "total": 3
+      "total": 2
     },
     {
       "date": "2026-12-01",
@@ -4024,9 +3986,9 @@
     {
       "date": "2026-12-17",
       "critical_major": 1,
-      "minor": 1,
-      "other": 0,
-      "total": 2
+      "minor": 5,
+      "other": 1,
+      "total": 7
     }
   ]
 }
