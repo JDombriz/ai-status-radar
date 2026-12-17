@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-16T18:49:59Z",
-    "date": "2026-12-16",
+    "updated_at": "2026-12-17T01:22:40Z",
+    "date": "2026-12-17",
     "total_providers": 12,
     "providers_ok": 12,
     "operational_count": 11,
     "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 1,
-    "incidents_30d_total": 126,
-    "avg_uptime_30d_pct": 95.92
+    "active_incidents_count": 0,
+    "incidents_30d_total": 127,
+    "avg_uptime_30d_pct": 95.901
   },
   "providers": [
     {
@@ -259,12 +259,12 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 74,
-      "active_incidents_count": 1,
+      "components_degraded": 66,
+      "active_incidents_count": 0,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 6865,
-      "uptime_30d_pct": 84.109,
+      "downtime_minutes_30d": 6921,
+      "uptime_30d_pct": 83.979,
       "incident_days_30d": [
         "2026-11-30",
         "2026-12-01",
@@ -297,10 +297,10 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 22,
+      "incidents_30d": 23,
       "major_incidents_30d": 7,
-      "downtime_minutes_30d": 1329,
-      "uptime_30d_pct": 96.924,
+      "downtime_minutes_30d": 1371,
+      "uptime_30d_pct": 96.826,
       "incident_days_30d": [
         "2026-11-18",
         "2026-11-19",
@@ -313,11 +313,26 @@
         "2026-12-04",
         "2026-12-07",
         "2026-12-10",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-16"
       ]
     }
   ],
   "incidents": [
+    {
+      "id": "github::d3qyz0m9fr1n",
+      "provider": "GitHub",
+      "provider_slug": "github",
+      "category": "dev_infra",
+      "title": "Disruption with some GitHub services due to Docker outage",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-16T21:05:45Z",
+      "resolved_at": "2026-12-16T21:48:33Z",
+      "duration_minutes": 42,
+      "url": "https://stspg.io/hg6l0hwynzn8",
+      "affected_components": []
+    },
     {
       "id": "cloudflare::p99730j8ttvg",
       "provider": "Cloudflare",
@@ -325,10 +340,10 @@
       "category": "dev_infra",
       "title": "Elevated write errors for R2 Object Storage",
       "impact": "minor",
-      "status": "monitoring",
+      "status": "resolved",
       "created_at": "2026-12-16T18:10:34Z",
-      "resolved_at": null,
-      "duration_minutes": 39,
+      "resolved_at": "2026-12-16T19:45:38Z",
+      "duration_minutes": 95,
       "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
       "affected_components": [
         "R2"
@@ -3227,20 +3242,6 @@
       ]
     },
     {
-      "id": "github::dnslv7xdl4fj",
-      "provider": "GitHub",
-      "provider_slug": "github",
-      "category": "dev_infra",
-      "title": "Elevated 404s for GitHub App s2s tokens in git/API",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-10-27T08:00:00Z",
-      "resolved_at": "2026-10-27T08:00:00Z",
-      "duration_minutes": 0,
-      "url": "https://stspg.io/4z5lmy7gqjk1",
-      "affected_components": []
-    },
-    {
       "id": "anthropic::vx06kp8wfpq2",
       "provider": "Anthropic",
       "provider_slug": "anthropic",
@@ -3830,13 +3831,6 @@
   ],
   "daily_counts_30d": [
     {
-      "date": "2026-11-17",
-      "critical_major": 1,
-      "minor": 2,
-      "other": 1,
-      "total": 4
-    },
-    {
       "date": "2026-11-18",
       "critical_major": 1,
       "minor": 2,
@@ -4035,9 +4029,16 @@
     {
       "date": "2026-12-16",
       "critical_major": 0,
-      "minor": 3,
+      "minor": 4,
       "other": 1,
-      "total": 4
+      "total": 5
+    },
+    {
+      "date": "2026-12-17",
+      "critical_major": 0,
+      "minor": 0,
+      "other": 0,
+      "total": 0
     }
   ]
 }

@@ -4,12 +4,18 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-16T18:49:59Z</lastBuildDate>
+    <lastBuildDate>2026-12-17T01:22:40Z</lastBuildDate>
+    <item>
+      <title>[MINOR] GitHub: Disruption with some GitHub services due to Docker outage</title>
+      <link>https://stspg.io/hg6l0hwynzn8</link>
+      <guid isPermaLink="false">github::d3qyz0m9fr1n</guid>
+      <description>Status: resolved | Created: 2026-12-16T21:05:45Z | Duration: 42 min.</description>
+    </item>
     <item>
       <title>[MINOR] Cloudflare: Elevated write errors for R2 Object Storage</title>
       <link>https://www.cloudflarestatus.com/incidents/p99730j8ttvg</link>
       <guid isPermaLink="false">cloudflare::p99730j8ttvg</guid>
-      <description>Status: monitoring | Created: 2026-12-16T18:10:34Z | Duration: 39 min.</description>
+      <description>Status: resolved | Created: 2026-12-16T18:10:34Z | Duration: 95 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: Magic Transit packet loss in São Paulo</title>
@@ -178,12 +184,6 @@
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01M9FMQASSJSZ0Q3SJ4NW2ZMPN</guid>
       <description>Status: resolved | Created: 2026-12-10T09:32:04Z | Duration: 68 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Temporary Audit logs ingestion issues</title>
-      <link>https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x</link>
-      <guid isPermaLink="false">cloudflare::1nr1elmmgf2x</guid>
-      <description>Status: resolved | Created: 2026-12-09T21:58:34Z | Duration: 1 min.</description>
     </item>
   </channel>
 </rss>
