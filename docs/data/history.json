@@ -26,7 +26,7 @@
     "degraded_count": 1,
     "outage_count": 0,
     "active_incidents_count": 0,
-    "incidents_30d_total": 127,
-    "avg_uptime_30d_pct": 95.901
+    "incidents_30d_total": 125,
+    "avg_uptime_30d_pct": 95.938
   }
 ]
