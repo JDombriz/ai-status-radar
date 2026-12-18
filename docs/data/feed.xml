@@ -4,7 +4,19 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-17T21:57:40Z</lastBuildDate>
+    <lastBuildDate>2026-12-18T01:24:17Z</lastBuildDate>
+    <item>
+      <title>[NONE] OpenAI: Issue creating new support requests</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01MA37A2APHTRAC9CNQQN6MNJP</guid>
+      <description>Status: monitoring | Created: 2026-12-18T00:02:26Z | Duration: 0 min.</description>
+    </item>
+    <item>
+      <title>[MAJOR] Supabase: Some users experiencing issues accessing the dashboard</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01MA32A38W24ZT8BXZY26A9QX0</guid>
+      <description>Status: resolved | Created: 2026-12-17T22:35:04Z | Duration: 92 min.</description>
+    </item>
     <item>
       <title>[MINOR] Supabase: Supavisor degradation in ap-south-1 from 18:10-18:25 UTC on 17 December</title>
       <link>https://status.supabase.com</link>
@@ -15,13 +27,13 @@
       <title>[MINOR] Supabase: Intermittent 526 errors when connecting to projects</title>
       <link>https://status.supabase.com</link>
       <guid isPermaLink="false">supabase::01MA2MY02WW2GZ7M24PQFCYJSC</guid>
-      <description>Status: identified | Created: 2026-12-17T18:41:16Z | Duration: 196 min.</description>
+      <description>Status: identified | Created: 2026-12-17T18:41:16Z | Duration: 403 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: Increased HTTP Response Times</title>
       <link>https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5</link>
       <guid isPermaLink="false">cloudflare::kd9clyqk8rp5</guid>
-      <description>Status: investigating | Created: 2026-12-17T17:15:05Z | Duration: 282 min.</description>
+      <description>Status: investigating | Created: 2026-12-17T17:15:05Z | Duration: 489 min.</description>
     </item>
     <item>
       <title>[MINOR] OpenAI: Elevated errors with ChatGPT conversations</title>
@@ -39,7 +51,7 @@
       <title>[MINOR] Cloudflare: Network Performance Issues in Asia Pacific</title>
       <link>https://www.cloudflarestatus.com/incidents/yjleq6nkou95</link>
       <guid isPermaLink="false">cloudflare::yjleq6nkou95</guid>
-      <description>Status: monitoring | Created: 2026-12-17T12:29:27Z | Duration: 568 min.</description>
+      <description>Status: monitoring | Created: 2026-12-17T12:29:27Z | Duration: 774 min.</description>
     </item>
     <item>
       <title>[MAJOR] Supabase: Delayed project operations in EU regions</title>
@@ -172,18 +184,6 @@
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01M9HNXJMJS7GX6CTBV93TCCWH</guid>
       <description>Status: resolved | Created: 2026-12-11T04:31:26Z | Duration: 0 min.</description>
-    </item>
-    <item>
-      <title>[MAJOR] Anthropic: Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode</title>
-      <link>https://stspg.io/pdz23zjf7lbg</link>
-      <guid isPermaLink="false">anthropic::ny2cxjf1b0hr</guid>
-      <description>Status: resolved | Created: 2026-12-11T00:49:32Z | Duration: 27 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Delayed Domain Registration</title>
-      <link>https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3</link>
-      <guid isPermaLink="false">cloudflare::elh0a0nqx1s3</guid>
-      <description>Status: resolved | Created: 2026-12-10T19:39:36Z | Duration: 86 min.</description>
     </item>
   </channel>
 </rss>

@@ -1,10 +1,12 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
+openai::01MA37A2APHTRAC9CNQQN6MNJP,OpenAI,openai,ai_api,Issue creating new support requests,none,monitoring,2026-12-18T00:02:26Z,,0,,https://status.openai.com
+supabase::01MA32A38W24ZT8BXZY26A9QX0,Supabase,supabase,dev_infra,Some users experiencing issues accessing the dashboard,major,resolved,2026-12-17T22:35:04Z,2026-12-18T00:07:33Z,92,,https://status.supabase.com
 supabase::01MA2ZK3KQ2T2N9DRQD9PF7P3T,Supabase,supabase,dev_infra,Supavisor degradation in ap-south-1 from 18:10-18:25 UTC on 17 December,minor,resolved,2026-12-17T21:47:34Z,2026-12-17T18:10:00Z,1,,https://status.supabase.com
-supabase::01MA2MY02WW2GZ7M24PQFCYJSC,Supabase,supabase,dev_infra,Intermittent 526 errors when connecting to projects,minor,identified,2026-12-17T18:41:16Z,,196,,https://status.supabase.com
-cloudflare::kd9clyqk8rp5,Cloudflare,cloudflare,dev_infra,Increased HTTP Response Times,minor,investigating,2026-12-17T17:15:05Z,,282,CDN/Cache,https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5
+supabase::01MA2MY02WW2GZ7M24PQFCYJSC,Supabase,supabase,dev_infra,Intermittent 526 errors when connecting to projects,minor,identified,2026-12-17T18:41:16Z,,403,,https://status.supabase.com
+cloudflare::kd9clyqk8rp5,Cloudflare,cloudflare,dev_infra,Increased HTTP Response Times,minor,investigating,2026-12-17T17:15:05Z,,489,CDN/Cache,https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5
 openai::01MA2FKGW2GF5JCKBP5WPB5PNC,OpenAI,openai,ai_api,Elevated errors with ChatGPT conversations,minor,resolved,2026-12-17T17:08:10Z,2026-12-17T18:25:41Z,77,,https://status.openai.com
 github::0vblkkm11jp4,GitHub,github,dev_infra,Incident with GitHub Services,none,resolved,2026-12-17T16:00:00Z,2026-12-17T16:00:00Z,0,,https://stspg.io/bnq8nqh1cvg9
-cloudflare::yjleq6nkou95,Cloudflare,cloudflare,dev_infra,Network Performance Issues in Asia Pacific,minor,monitoring,2026-12-17T12:29:27Z,,568,Network,https://www.cloudflarestatus.com/incidents/yjleq6nkou95
+cloudflare::yjleq6nkou95,Cloudflare,cloudflare,dev_infra,Network Performance Issues in Asia Pacific,minor,monitoring,2026-12-17T12:29:27Z,,774,Network,https://www.cloudflarestatus.com/incidents/yjleq6nkou95
 supabase::01MA1W338ZY39240D1MZ6A67RX,Supabase,supabase,dev_infra,Delayed project operations in EU regions,major,resolved,2026-12-17T11:27:09Z,2026-12-17T20:24:19Z,537,,https://status.supabase.com
 github::d3qyz0m9fr1n,GitHub,github,dev_infra,Disruption with some GitHub services due to Docker outage,minor,resolved,2026-12-16T21:05:45Z,2026-12-16T21:48:33Z,42,,https://stspg.io/hg6l0hwynzn8
 cloudflare::p99730j8ttvg,Cloudflare,cloudflare,dev_infra,Elevated write errors for R2 Object Storage,minor,resolved,2026-12-16T18:10:34Z,2026-12-16T19:45:38Z,95,R2,https://www.cloudflarestatus.com/incidents/p99730j8ttvg
@@ -116,7 +118,6 @@ github::d56dzxzzlw0b,GitHub,github,dev_infra,Degraded Availability for MAI Code 
 vercel::l0msz49j1f81,Vercel,vercel,dev_infra,Errors when starting Sandboxes from private Container Registry images,major,resolved,2026-11-24T13:00:00Z,2026-11-24T13:00:00Z,1,,https://stspg.io/txm5qwd8t2p0
 anthropic::3vbyqgnswwxq,Anthropic,anthropic,ai_api,Claude for Microsoft 365 add-in missing for some users,major,resolved,2026-11-24T00:10:40Z,2026-11-30T20:45:25Z,1440,claude.ai,https://stspg.io/ffdq2qfv8frk
 supabase::01M85A4AS1YN8A7ZZEFED974TR,Supabase,supabase,dev_infra,API endpoint degradation observed Nov 13-16,minor,resolved,2026-11-23T22:58:49Z,2026-11-26T09:45:12Z,1440,,https://status.supabase.com
-openai::01M84HKHX73RF7HTVZQ2A9GFXP,OpenAI,openai,ai_api,Elevated errors with GPT-6 conversations on paid ChatGPT plans,minor,resolved,2026-11-23T15:50:14Z,2026-11-23T16:38:46Z,48,,https://status.openai.com
 supabase::01M843CVR1J1RD508Y1PTFYFSJ,Supabase,supabase,dev_infra,Some invoices are not marked as paid after successful payment,none,resolved,2026-11-23T11:41:54Z,2026-11-23T13:55:36Z,0,,https://status.supabase.com
 anthropic::yzs0s90d8fm8,Anthropic,anthropic,ai_api,Elevated errors for multiple models,major,resolved,2026-11-23T09:49:22Z,2026-11-23T11:07:41Z,78,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/q2ptbwdjx31m
 supabase::01M7XA6SG5X8V4AH2PW2SKZ9VB,Supabase,supabase,dev_infra,Gateway availability disruption,minor,resolved,2026-11-20T20:26:14Z,2026-11-20T18:00:00Z,1,,https://status.supabase.com
@@ -176,7 +177,6 @@ github::rxlj89wpk7px,GitHub,github,dev_infra,"Incident with API, Git, and Copilo
 supabase::01M6FW7DHCPTKZK7J5MDGGDHGR,Supabase,supabase,dev_infra,Management API Postgres config updates overwriting previous updates,none,resolved,2026-11-03T04:56:05Z,2026-11-03T07:04:25Z,0,,https://status.supabase.com
 supabase::01M6F2ZNF7YMPS3V144BFQ72BD,Supabase,supabase,dev_infra,Storage uploads failing in us-east-1,minor,resolved,2026-11-02T21:34:57Z,2026-11-02T22:48:45Z,73,,https://status.supabase.com
 github::db4x8hh362t8,GitHub,github,dev_infra,Elevated errors on GPT-5.4 Nano,minor,resolved,2026-11-02T17:46:23Z,2026-11-02T18:24:23Z,38,Copilot AI Model Providers,https://stspg.io/ns6pj9qy9glb
-supabase::01M69S3BGQFBQGFEB6HP2FXEJA,Supabase,supabase,dev_infra,PG15 -> PG17 Upgrade Failures,none,resolved,2026-10-31T20:06:00Z,2026-10-31T21:14:16Z,0,,https://status.supabase.com
 github::lyyfm7j4pkgl,GitHub,github,dev_infra,Incident with Dependabot,minor,resolved,2026-10-30T20:59:14Z,2026-10-30T23:29:06Z,149,,https://stspg.io/5bh6qnzn76tk
 github::pwxsjgnvrk6b,GitHub,github,dev_infra,"Incident with Actions, Pages, and Webhooks",major,resolved,2026-10-30T17:50:54Z,2026-10-30T19:23:40Z,92,Webhooks|Actions|Pages,https://stspg.io/5cd2m4n59spv
 github::nxy2l0ssxm10,GitHub,github,dev_infra,Disruption with GitHub services,critical,resolved,2026-10-30T14:31:16Z,2026-10-30T15:02:51Z,31,Issues|Pages,https://stspg.io/6p81rf34z4nc

@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-17T21:57:40Z",
-    "date": "2026-12-17",
+    "updated_at": "2026-12-18T01:24:17Z",
+    "date": "2026-12-18",
     "total_providers": 12,
     "providers_ok": 12,
     "operational_count": 10,
     "degraded_count": 2,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 3,
+    "active_incidents_count": 4,
     "incidents_30d_total": 127,
-    "avg_uptime_30d_pct": 95.711
+    "avg_uptime_30d_pct": 95.589
   },
   "providers": [
     {
@@ -25,13 +25,12 @@
       "status_page_url": "https://status.openai.com",
       "components_total": 24,
       "components_degraded": 0,
-      "active_incidents_count": 0,
+      "active_incidents_count": 1,
       "incidents_30d": 25,
       "major_incidents_30d": 2,
-      "downtime_minutes_30d": 7964,
-      "uptime_30d_pct": 81.565,
+      "downtime_minutes_30d": 7916,
+      "uptime_30d_pct": 81.676,
       "incident_days_30d": [
-        "2026-11-23",
         "2026-11-25",
         "2026-11-30",
         "2026-12-01",
@@ -46,7 +45,8 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     },
     {
@@ -62,12 +62,11 @@
       "components_total": 9,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 11,
+      "incidents_30d": 10,
       "major_incidents_30d": 7,
-      "downtime_minutes_30d": 1822,
-      "uptime_30d_pct": 95.782,
+      "downtime_minutes_30d": 1791,
+      "uptime_30d_pct": 95.854,
       "incident_days_30d": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-23",
         "2026-11-24",
@@ -233,10 +232,10 @@
       "components_total": 1,
       "components_degraded": 1,
       "active_incidents_count": 1,
-      "incidents_30d": 10,
-      "major_incidents_30d": 1,
-      "downtime_minutes_30d": 3051,
-      "uptime_30d_pct": 92.938,
+      "incidents_30d": 11,
+      "major_incidents_30d": 2,
+      "downtime_minutes_30d": 3350,
+      "uptime_30d_pct": 92.245,
       "incident_days_30d": [
         "2026-11-20",
         "2026-11-23",
@@ -258,12 +257,12 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 65,
+      "components_degraded": 70,
       "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 7704,
-      "uptime_30d_pct": 82.167,
+      "downtime_minutes_30d": 8117,
+      "uptime_30d_pct": 81.211,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -320,6 +319,34 @@
   ],
   "incidents": [
     {
+      "id": "openai::01MA37A2APHTRAC9CNQQN6MNJP",
+      "provider": "OpenAI",
+      "provider_slug": "openai",
+      "category": "ai_api",
+      "title": "Issue creating new support requests",
+      "impact": "none",
+      "status": "monitoring",
+      "created_at": "2026-12-18T00:02:26Z",
+      "resolved_at": null,
+      "duration_minutes": 0,
+      "url": "https://status.openai.com",
+      "affected_components": []
+    },
+    {
+      "id": "supabase::01MA32A38W24ZT8BXZY26A9QX0",
+      "provider": "Supabase",
+      "provider_slug": "supabase",
+      "category": "dev_infra",
+      "title": "Some users experiencing issues accessing the dashboard",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-17T22:35:04Z",
+      "resolved_at": "2026-12-18T00:07:33Z",
+      "duration_minutes": 92,
+      "url": "https://status.supabase.com",
+      "affected_components": []
+    },
+    {
       "id": "supabase::01MA2ZK3KQ2T2N9DRQD9PF7P3T",
       "provider": "Supabase",
       "provider_slug": "supabase",
@@ -343,7 +370,7 @@
       "status": "identified",
       "created_at": "2026-12-17T18:41:16Z",
       "resolved_at": null,
-      "duration_minutes": 196,
+      "duration_minutes": 403,
       "url": "https://status.supabase.com",
       "affected_components": []
     },
@@ -357,7 +384,7 @@
       "status": "investigating",
       "created_at": "2026-12-17T17:15:05Z",
       "resolved_at": null,
-      "duration_minutes": 282,
+      "duration_minutes": 489,
       "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
       "affected_components": [
         "CDN/Cache"
@@ -401,7 +428,7 @@
       "status": "monitoring",
       "created_at": "2026-12-17T12:29:27Z",
       "resolved_at": null,
-      "duration_minutes": 568,
+      "duration_minutes": 774,
       "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
       "affected_components": [
         "Network"
@@ -2145,20 +2172,6 @@
       "affected_components": []
     },
     {
-      "id": "openai::01M84HKHX73RF7HTVZQ2A9GFXP",
-      "provider": "OpenAI",
-      "provider_slug": "openai",
-      "category": "ai_api",
-      "title": "Elevated errors with GPT-6 conversations on paid ChatGPT plans",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-23T15:50:14Z",
-      "resolved_at": "2026-11-23T16:38:46Z",
-      "duration_minutes": 48,
-      "url": "https://status.openai.com",
-      "affected_components": []
-    },
-    {
       "id": "supabase::01M843CVR1J1RD508Y1PTFYFSJ",
       "provider": "Supabase",
       "provider_slug": "supabase",
@@ -3101,20 +3114,6 @@
       ]
     },
     {
-      "id": "supabase::01M69S3BGQFBQGFEB6HP2FXEJA",
-      "provider": "Supabase",
-      "provider_slug": "supabase",
-      "category": "dev_infra",
-      "title": "PG15 -> PG17 Upgrade Failures",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-10-31T20:06:00Z",
-      "resolved_at": "2026-10-31T21:14:16Z",
-      "duration_minutes": 0,
-      "url": "https://status.supabase.com",
-      "affected_components": []
-    },
-    {
       "id": "github::lyyfm7j4pkgl",
       "provider": "GitHub",
       "provider_slug": "github",
@@ -3781,13 +3780,6 @@
   ],
   "daily_counts_30d": [
     {
-      "date": "2026-11-18",
-      "critical_major": 1,
-      "minor": 2,
-      "other": 0,
-      "total": 3
-    },
-    {
       "date": "2026-11-19",
       "critical_major": 1,
       "minor": 2,
@@ -3818,9 +3810,9 @@
     {
       "date": "2026-11-23",
       "critical_major": 1,
-      "minor": 2,
+      "minor": 1,
       "other": 1,
-      "total": 4
+      "total": 3
     },
     {
       "date": "2026-11-24",
@@ -3985,10 +3977,17 @@
     },
     {
       "date": "2026-12-17",
-      "critical_major": 1,
+      "critical_major": 2,
       "minor": 5,
       "other": 1,
-      "total": 7
+      "total": 8
+    },
+    {
+      "date": "2026-12-18",
+      "critical_major": 0,
+      "minor": 0,
+      "other": 1,
+      "total": 1
     }
   ]
 }

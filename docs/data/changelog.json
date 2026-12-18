@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-18",
+    "updated_at": "2026-12-18T01:24:17Z",
+    "is_baseline": false,
+    "status_changes": [],
+    "new_incidents": [
+      {
+        "id": "openai::01MA37A2APHTRAC9CNQQN6MNJP",
+        "provider": "OpenAI",
+        "title": "Issue creating new support requests",
+        "impact": "none"
+      },
+      {
+        "id": "supabase::01MA32A38W24ZT8BXZY26A9QX0",
+        "provider": "Supabase",
+        "title": "Some users experiencing issues accessing the dashboard",
+        "impact": "major"
+      }
+    ],
+    "resolved_incidents": [],
+    "stats": {
+      "status_changes_count": 0,
+      "new_incidents_count": 2,
+      "resolved_incidents_count": 0
+    }
+  },
+  {
     "date": "2026-12-17",
     "updated_at": "2026-12-17T21:57:40Z",
     "is_baseline": false,
