@@ -32,11 +32,11 @@
   {
     "date": "2026-12-18",
     "total_providers": 12,
-    "operational_count": 10,
-    "degraded_count": 2,
+    "operational_count": 11,
+    "degraded_count": 1,
     "outage_count": 0,
-    "active_incidents_count": 4,
+    "active_incidents_count": 3,
     "incidents_30d_total": 127,
-    "avg_uptime_30d_pct": 95.589
+    "avg_uptime_30d_pct": 95.489
   }
 ]

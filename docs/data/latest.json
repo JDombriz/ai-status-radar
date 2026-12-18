@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-18T01:24:17Z",
+    "updated_at": "2026-12-18T07:59:36Z",
     "date": "2026-12-18",
     "total_providers": 12,
     "providers_ok": 12,
-    "operational_count": 10,
-    "degraded_count": 2,
+    "operational_count": 11,
+    "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 4,
+    "active_incidents_count": 3,
     "incidents_30d_total": 127,
-    "avg_uptime_30d_pct": 95.589
+    "avg_uptime_30d_pct": 95.489
   },
   "providers": [
     {
@@ -28,8 +28,8 @@
       "active_incidents_count": 1,
       "incidents_30d": 25,
       "major_incidents_30d": 2,
-      "downtime_minutes_30d": 7916,
-      "uptime_30d_pct": 81.676,
+      "downtime_minutes_30d": 7652,
+      "uptime_30d_pct": 82.287,
       "incident_days_30d": [
         "2026-11-25",
         "2026-11-30",
@@ -226,16 +226,16 @@
       "adapter": "statuspage_v2",
       "fetch_ok": true,
       "fetch_error": null,
-      "status": "degraded",
-      "status_description": "Partial System Degradation",
+      "status": "operational",
+      "status_description": "All Systems Operational",
       "status_page_url": "https://status.supabase.com",
       "components_total": 1,
-      "components_degraded": 1,
-      "active_incidents_count": 1,
+      "components_degraded": 0,
+      "active_incidents_count": 0,
       "incidents_30d": 11,
       "major_incidents_30d": 2,
-      "downtime_minutes_30d": 3350,
-      "uptime_30d_pct": 92.245,
+      "downtime_minutes_30d": 3457,
+      "uptime_30d_pct": 91.998,
       "incident_days_30d": [
         "2026-11-20",
         "2026-11-23",
@@ -257,12 +257,12 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 70,
+      "components_degraded": 63,
       "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 8117,
-      "uptime_30d_pct": 81.211,
+      "downtime_minutes_30d": 8795,
+      "uptime_30d_pct": 79.641,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -279,7 +279,8 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     },
     {
@@ -318,6 +319,53 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare::qknwl1v68721",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Incorrect geo location for some Cloudflare WARP users",
+      "impact": "minor",
+      "status": "investigating",
+      "created_at": "2026-12-18T07:25:49Z",
+      "resolved_at": null,
+      "duration_minutes": 33,
+      "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
+      "affected_components": [
+        "WARP"
+      ]
+    },
+    {
+      "id": "cloudflare::2m7q8p369qhi",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Increased latency and packet loss in Mumbai and New Delhi.",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-18T06:34:29Z",
+      "resolved_at": "2026-12-18T06:54:39Z",
+      "duration_minutes": 20,
+      "url": "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi",
+      "affected_components": [
+        "Mumbai, India - (BOM)",
+        "New Delhi, India - (DEL)"
+      ]
+    },
+    {
+      "id": "openai::01MA3JF2R6SXKN7GE5E1319J6Q",
+      "provider": "OpenAI",
+      "provider_slug": "openai",
+      "category": "ai_api",
+      "title": "Elevated errors with ChatGPT Work conversations",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-18T03:17:25Z",
+      "resolved_at": "2026-12-18T03:28:23Z",
+      "duration_minutes": 0,
+      "url": "https://status.openai.com",
+      "affected_components": []
+    },
     {
       "id": "openai::01MA37A2APHTRAC9CNQQN6MNJP",
       "provider": "OpenAI",
@@ -367,10 +415,10 @@
       "category": "dev_infra",
       "title": "Intermittent 526 errors when connecting to projects",
       "impact": "minor",
-      "status": "identified",
+      "status": "resolved",
       "created_at": "2026-12-17T18:41:16Z",
-      "resolved_at": null,
-      "duration_minutes": 403,
+      "resolved_at": "2026-12-18T03:11:22Z",
+      "duration_minutes": 510,
       "url": "https://status.supabase.com",
       "affected_components": []
     },
@@ -381,10 +429,10 @@
       "category": "dev_infra",
       "title": "Increased HTTP Response Times",
       "impact": "minor",
-      "status": "investigating",
+      "status": "identified",
       "created_at": "2026-12-17T17:15:05Z",
       "resolved_at": null,
-      "duration_minutes": 489,
+      "duration_minutes": 884,
       "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
       "affected_components": [
         "CDN/Cache"
@@ -425,10 +473,10 @@
       "category": "dev_infra",
       "title": "Network Performance Issues in Asia Pacific",
       "impact": "minor",
-      "status": "monitoring",
+      "status": "resolved",
       "created_at": "2026-12-17T12:29:27Z",
-      "resolved_at": null,
-      "duration_minutes": 774,
+      "resolved_at": "2026-12-18T05:26:09Z",
+      "duration_minutes": 1016,
       "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
       "affected_components": [
         "Network"
@@ -1055,8 +1103,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
       "affected_components": [
         "Durable Objects",
-        "AI Search",
         "Artifacts",
+        "AI Search",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1846,22 +1894,6 @@
       "affected_components": []
     },
     {
-      "id": "cloudflare::9j0v2pfm08sk",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Cloudflare Analytics API Increased Latency",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-01T13:52:54Z",
-      "resolved_at": "2026-12-01T14:03:57Z",
-      "duration_minutes": 11,
-      "url": "https://www.cloudflarestatus.com/incidents/9j0v2pfm08sk",
-      "affected_components": [
-        "Analytics"
-      ]
-    },
-    {
       "id": "cloudflare::9lpxs06u3wc2",
       "provider": "Cloudflare",
       "provider_slug": "cloudflare",
@@ -1891,22 +1923,6 @@
       "duration_minutes": 0,
       "url": "https://status.openai.com",
       "affected_components": []
-    },
-    {
-      "id": "cloudflare::16xh271yzdvu",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Network Performance Issues in Seoul, South Korea",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-01T02:24:51Z",
-      "resolved_at": "2026-12-01T02:06:00Z",
-      "duration_minutes": 1,
-      "url": "https://www.cloudflarestatus.com/incidents/16xh271yzdvu",
-      "affected_components": [
-        "Seoul, South Korea - (ICN)"
-      ]
     },
     {
       "id": "openai::01M8Q3A3E2TK4QGQPWT2TBS7YZ",
@@ -2049,20 +2065,6 @@
       "affected_components": [
         "Copilot AI Model Providers"
       ]
-    },
-    {
-      "id": "openai::01M898HVZGXFV2XC4775CG9GF8",
-      "provider": "OpenAI",
-      "provider_slug": "openai",
-      "category": "ai_api",
-      "title": "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-25T11:48:13Z",
-      "resolved_at": "2026-11-25T16:12:21Z",
-      "duration_minutes": 264,
-      "url": "https://status.openai.com",
-      "affected_components": []
     },
     {
       "id": "anthropic::yl30wkjblcm6",
@@ -3824,9 +3826,9 @@
     {
       "date": "2026-11-25",
       "critical_major": 2,
-      "minor": 4,
+      "minor": 3,
       "other": 1,
-      "total": 7
+      "total": 6
     },
     {
       "date": "2026-11-26",
@@ -3866,9 +3868,9 @@
     {
       "date": "2026-12-01",
       "critical_major": 2,
-      "minor": 10,
+      "minor": 8,
       "other": 2,
-      "total": 14
+      "total": 12
     },
     {
       "date": "2026-12-02",
@@ -3985,9 +3987,9 @@
     {
       "date": "2026-12-18",
       "critical_major": 0,
-      "minor": 0,
-      "other": 1,
-      "total": 1
+      "minor": 2,
+      "other": 2,
+      "total": 4
     }
   ]
 }

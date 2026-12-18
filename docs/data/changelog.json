@@ -1,14 +1,39 @@
 [
   {
     "date": "2026-12-18",
-    "updated_at": "2026-12-18T01:24:17Z",
+    "updated_at": "2026-12-18T07:59:36Z",
     "is_baseline": false,
-    "status_changes": [],
+    "status_changes": [
+      {
+        "slug": "supabase",
+        "provider": "Supabase",
+        "old_status": "degraded",
+        "new_status": "operational"
+      }
+    ],
     "new_incidents": [
+      {
+        "id": "cloudflare::2m7q8p369qhi",
+        "provider": "Cloudflare",
+        "title": "Increased latency and packet loss in Mumbai and New Delhi.",
+        "impact": "minor"
+      },
+      {
+        "id": "cloudflare::qknwl1v68721",
+        "provider": "Cloudflare",
+        "title": "Incorrect geo location for some Cloudflare WARP users",
+        "impact": "minor"
+      },
       {
         "id": "openai::01MA37A2APHTRAC9CNQQN6MNJP",
         "provider": "OpenAI",
         "title": "Issue creating new support requests",
+        "impact": "none"
+      },
+      {
+        "id": "openai::01MA3JF2R6SXKN7GE5E1319J6Q",
+        "provider": "OpenAI",
+        "title": "Elevated errors with ChatGPT Work conversations",
         "impact": "none"
       },
       {
@@ -18,11 +43,22 @@
         "impact": "major"
       }
     ],
-    "resolved_incidents": [],
+    "resolved_incidents": [
+      {
+        "id": "cloudflare::yjleq6nkou95",
+        "provider": "Cloudflare",
+        "title": "Network Performance Issues in Asia Pacific"
+      },
+      {
+        "id": "supabase::01MA2MY02WW2GZ7M24PQFCYJSC",
+        "provider": "Supabase",
+        "title": "Intermittent 526 errors when connecting to projects"
+      }
+    ],
     "stats": {
-      "status_changes_count": 0,
-      "new_incidents_count": 2,
-      "resolved_incidents_count": 0
+      "status_changes_count": 1,
+      "new_incidents_count": 5,
+      "resolved_incidents_count": 2
     }
   },
   {

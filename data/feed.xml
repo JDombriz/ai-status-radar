@@ -4,7 +4,25 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-18T01:24:17Z</lastBuildDate>
+    <lastBuildDate>2026-12-18T07:59:36Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Cloudflare: Incorrect geo location for some Cloudflare WARP users</title>
+      <link>https://www.cloudflarestatus.com/incidents/qknwl1v68721</link>
+      <guid isPermaLink="false">cloudflare::qknwl1v68721</guid>
+      <description>Status: investigating | Created: 2026-12-18T07:25:49Z | Duration: 33 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Increased latency and packet loss in Mumbai and New Delhi.</title>
+      <link>https://www.cloudflarestatus.com/incidents/2m7q8p369qhi</link>
+      <guid isPermaLink="false">cloudflare::2m7q8p369qhi</guid>
+      <description>Status: resolved | Created: 2026-12-18T06:34:29Z | Duration: 20 min.</description>
+    </item>
+    <item>
+      <title>[NONE] OpenAI: Elevated errors with ChatGPT Work conversations</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01MA3JF2R6SXKN7GE5E1319J6Q</guid>
+      <description>Status: resolved | Created: 2026-12-18T03:17:25Z | Duration: 0 min.</description>
+    </item>
     <item>
       <title>[NONE] OpenAI: Issue creating new support requests</title>
       <link>https://status.openai.com</link>
@@ -27,13 +45,13 @@
       <title>[MINOR] Supabase: Intermittent 526 errors when connecting to projects</title>
       <link>https://status.supabase.com</link>
       <guid isPermaLink="false">supabase::01MA2MY02WW2GZ7M24PQFCYJSC</guid>
-      <description>Status: identified | Created: 2026-12-17T18:41:16Z | Duration: 403 min.</description>
+      <description>Status: resolved | Created: 2026-12-17T18:41:16Z | Duration: 510 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: Increased HTTP Response Times</title>
       <link>https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5</link>
       <guid isPermaLink="false">cloudflare::kd9clyqk8rp5</guid>
-      <description>Status: investigating | Created: 2026-12-17T17:15:05Z | Duration: 489 min.</description>
+      <description>Status: identified | Created: 2026-12-17T17:15:05Z | Duration: 884 min.</description>
     </item>
     <item>
       <title>[MINOR] OpenAI: Elevated errors with ChatGPT conversations</title>
@@ -51,7 +69,7 @@
       <title>[MINOR] Cloudflare: Network Performance Issues in Asia Pacific</title>
       <link>https://www.cloudflarestatus.com/incidents/yjleq6nkou95</link>
       <guid isPermaLink="false">cloudflare::yjleq6nkou95</guid>
-      <description>Status: monitoring | Created: 2026-12-17T12:29:27Z | Duration: 774 min.</description>
+      <description>Status: resolved | Created: 2026-12-17T12:29:27Z | Duration: 1016 min.</description>
     </item>
     <item>
       <title>[MAJOR] Supabase: Delayed project operations in EU regions</title>
@@ -166,24 +184,6 @@
       <link>https://www.cloudflarestatus.com/incidents/21nr44vfl9we</link>
       <guid isPermaLink="false">cloudflare::21nr44vfl9we</guid>
       <description>Status: resolved | Created: 2026-12-13T11:16:20Z | Duration: 1 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Elevated R2 error rates in Eastern North America region</title>
-      <link>https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm</link>
-      <guid isPermaLink="false">cloudflare::j1mkfnyzehvm</guid>
-      <description>Status: resolved | Created: 2026-12-11T16:15:03Z | Duration: 15 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] OpenAI: Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01M9JGQ2Q4W0YCBJ9Y7MK83G1A</guid>
-      <description>Status: resolved | Created: 2026-12-11T12:19:44Z | Duration: 42 min.</description>
-    </item>
-    <item>
-      <title>[NONE] OpenAI: Elevated errors with Codex and ChatGPT conversations</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01M9HNXJMJS7GX6CTBV93TCCWH</guid>
-      <description>Status: resolved | Created: 2026-12-11T04:31:26Z | Duration: 0 min.</description>
     </item>
   </channel>
 </rss>
