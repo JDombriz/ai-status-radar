@@ -1,9 +1,15 @@
 [
   {
     "date": "2026-12-18",
-    "updated_at": "2026-12-18T14:56:13Z",
+    "updated_at": "2026-12-18T20:27:04Z",
     "is_baseline": false,
     "status_changes": [
+      {
+        "slug": "openai",
+        "provider": "OpenAI",
+        "old_status": "operational",
+        "new_status": "degraded"
+      },
       {
         "slug": "supabase",
         "provider": "Supabase",
@@ -12,6 +18,12 @@
       }
     ],
     "new_incidents": [
+      {
+        "id": "anthropic::2bh29nlrjdcv",
+        "provider": "Anthropic",
+        "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+        "impact": "major"
+      },
       {
         "id": "cloudflare::2m7q8p369qhi",
         "provider": "Cloudflare",
@@ -37,6 +49,18 @@
         "impact": "none"
       },
       {
+        "id": "openai::01MA4ZBEKATQ731FN6HPE08YQ9",
+        "provider": "OpenAI",
+        "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+        "impact": "minor"
+      },
+      {
+        "id": "openai::01MA5BNV2RZZF6BR4WXDGV5ECD",
+        "provider": "OpenAI",
+        "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+        "impact": "minor"
+      },
+      {
         "id": "supabase::01MA32A38W24ZT8BXZY26A9QX0",
         "provider": "Supabase",
         "title": "Some users experiencing issues accessing the dashboard",
@@ -44,6 +68,11 @@
       }
     ],
     "resolved_incidents": [
+      {
+        "id": "cloudflare::kd9clyqk8rp5",
+        "provider": "Cloudflare",
+        "title": "Increased HTTP Response Times"
+      },
       {
         "id": "cloudflare::yjleq6nkou95",
         "provider": "Cloudflare",
@@ -61,9 +90,9 @@
       }
     ],
     "stats": {
-      "status_changes_count": 1,
-      "new_incidents_count": 5,
-      "resolved_incidents_count": 3
+      "status_changes_count": 2,
+      "new_incidents_count": 8,
+      "resolved_incidents_count": 4
     }
   },
   {

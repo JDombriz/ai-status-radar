@@ -4,12 +4,30 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-18T14:56:13Z</lastBuildDate>
+    <lastBuildDate>2026-12-18T20:27:04Z</lastBuildDate>
+    <item>
+      <title>[MINOR] OpenAI: Issues with Codex reviews, ChatGPT Automations, and API webhooks</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01MA5BNV2RZZF6BR4WXDGV5ECD</guid>
+      <description>Status: investigating | Created: 2026-12-18T19:57:15Z | Duration: 29 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] OpenAI: Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01MA4ZBEKATQ731FN6HPE08YQ9</guid>
+      <description>Status: investigating | Created: 2026-12-18T16:21:52Z | Duration: 245 min.</description>
+    </item>
+    <item>
+      <title>[MAJOR] Anthropic: Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2</title>
+      <link>https://stspg.io/k6r9sjm5jcsg</link>
+      <guid isPermaLink="false">anthropic::2bh29nlrjdcv</guid>
+      <description>Status: resolved | Created: 2026-12-18T15:27:46Z | Duration: 31 min.</description>
+    </item>
     <item>
       <title>[MINOR] Cloudflare: Incorrect geo location for some Cloudflare WARP users</title>
       <link>https://www.cloudflarestatus.com/incidents/qknwl1v68721</link>
       <guid isPermaLink="false">cloudflare::qknwl1v68721</guid>
-      <description>Status: investigating | Created: 2026-12-18T07:25:49Z | Duration: 450 min.</description>
+      <description>Status: investigating | Created: 2026-12-18T07:25:49Z | Duration: 781 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: Increased latency and packet loss in Mumbai and New Delhi.</title>
@@ -51,7 +69,7 @@
       <title>[MINOR] Cloudflare: Increased HTTP Response Times</title>
       <link>https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5</link>
       <guid isPermaLink="false">cloudflare::kd9clyqk8rp5</guid>
-      <description>Status: identified | Created: 2026-12-17T17:15:05Z | Duration: 1301 min.</description>
+      <description>Status: resolved | Created: 2026-12-17T17:15:05Z | Duration: 1437 min.</description>
     </item>
     <item>
       <title>[MINOR] OpenAI: Elevated errors with ChatGPT conversations</title>
@@ -166,24 +184,6 @@
       <link>https://www.cloudflarestatus.com/incidents/7ylz2503s1lg</link>
       <guid isPermaLink="false">cloudflare::7ylz2503s1lg</guid>
       <description>Status: resolved | Created: 2026-12-14T08:15:41Z | Duration: 34 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] OpenAI: Elevated error rates in ChatGPT, Codex</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01M9RNR3B60NGC52DM88NQ673R</guid>
-      <description>Status: resolved | Created: 2026-12-13T21:43:07Z | Duration: 1184 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] GitHub: Incident with Webhooks</title>
-      <link>https://stspg.io/33nzwkgs8tkx</link>
-      <guid isPermaLink="false">github::3frb6d8ttxj6</guid>
-      <description>Status: resolved | Created: 2026-12-13T19:13:26Z | Duration: 107 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Network Performance Issues in Paris, France</title>
-      <link>https://www.cloudflarestatus.com/incidents/21nr44vfl9we</link>
-      <guid isPermaLink="false">cloudflare::21nr44vfl9we</guid>
-      <description>Status: resolved | Created: 2026-12-13T11:16:20Z | Duration: 1 min.</description>
     </item>
   </channel>
 </rss>
