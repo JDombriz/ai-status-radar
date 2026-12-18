@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-18",
-    "updated_at": "2026-12-18T07:59:36Z",
+    "updated_at": "2026-12-18T14:56:13Z",
     "is_baseline": false,
     "status_changes": [
       {
@@ -50,6 +50,11 @@
         "title": "Network Performance Issues in Asia Pacific"
       },
       {
+        "id": "openai::01MA37A2APHTRAC9CNQQN6MNJP",
+        "provider": "OpenAI",
+        "title": "Issue creating new support requests"
+      },
+      {
         "id": "supabase::01MA2MY02WW2GZ7M24PQFCYJSC",
         "provider": "Supabase",
         "title": "Intermittent 526 errors when connecting to projects"
@@ -58,7 +63,7 @@
     "stats": {
       "status_changes_count": 1,
       "new_incidents_count": 5,
-      "resolved_incidents_count": 2
+      "resolved_incidents_count": 3
     }
   },
   {

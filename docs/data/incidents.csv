@@ -1,12 +1,12 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
-cloudflare::qknwl1v68721,Cloudflare,cloudflare,dev_infra,Incorrect geo location for some Cloudflare WARP users,minor,investigating,2026-12-18T07:25:49Z,,33,WARP,https://www.cloudflarestatus.com/incidents/qknwl1v68721
+cloudflare::qknwl1v68721,Cloudflare,cloudflare,dev_infra,Incorrect geo location for some Cloudflare WARP users,minor,investigating,2026-12-18T07:25:49Z,,450,WARP,https://www.cloudflarestatus.com/incidents/qknwl1v68721
 cloudflare::2m7q8p369qhi,Cloudflare,cloudflare,dev_infra,Increased latency and packet loss in Mumbai and New Delhi.,minor,resolved,2026-12-18T06:34:29Z,2026-12-18T06:54:39Z,20,"Mumbai, India - (BOM)|New Delhi, India - (DEL)",https://www.cloudflarestatus.com/incidents/2m7q8p369qhi
 openai::01MA3JF2R6SXKN7GE5E1319J6Q,OpenAI,openai,ai_api,Elevated errors with ChatGPT Work conversations,none,resolved,2026-12-18T03:17:25Z,2026-12-18T03:28:23Z,0,,https://status.openai.com
-openai::01MA37A2APHTRAC9CNQQN6MNJP,OpenAI,openai,ai_api,Issue creating new support requests,none,monitoring,2026-12-18T00:02:26Z,,0,,https://status.openai.com
+openai::01MA37A2APHTRAC9CNQQN6MNJP,OpenAI,openai,ai_api,Issue creating new support requests,none,resolved,2026-12-18T00:02:26Z,2026-12-18T11:08:05Z,0,,https://status.openai.com
 supabase::01MA32A38W24ZT8BXZY26A9QX0,Supabase,supabase,dev_infra,Some users experiencing issues accessing the dashboard,major,resolved,2026-12-17T22:35:04Z,2026-12-18T00:07:33Z,92,,https://status.supabase.com
 supabase::01MA2ZK3KQ2T2N9DRQD9PF7P3T,Supabase,supabase,dev_infra,Supavisor degradation in ap-south-1 from 18:10-18:25 UTC on 17 December,minor,resolved,2026-12-17T21:47:34Z,2026-12-17T18:10:00Z,1,,https://status.supabase.com
 supabase::01MA2MY02WW2GZ7M24PQFCYJSC,Supabase,supabase,dev_infra,Intermittent 526 errors when connecting to projects,minor,resolved,2026-12-17T18:41:16Z,2026-12-18T03:11:22Z,510,,https://status.supabase.com
-cloudflare::kd9clyqk8rp5,Cloudflare,cloudflare,dev_infra,Increased HTTP Response Times,minor,identified,2026-12-17T17:15:05Z,,884,CDN/Cache,https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5
+cloudflare::kd9clyqk8rp5,Cloudflare,cloudflare,dev_infra,Increased HTTP Response Times,minor,identified,2026-12-17T17:15:05Z,,1301,CDN/Cache,https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5
 openai::01MA2FKGW2GF5JCKBP5WPB5PNC,OpenAI,openai,ai_api,Elevated errors with ChatGPT conversations,minor,resolved,2026-12-17T17:08:10Z,2026-12-17T18:25:41Z,77,,https://status.openai.com
 github::0vblkkm11jp4,GitHub,github,dev_infra,Incident with GitHub Services,none,resolved,2026-12-17T16:00:00Z,2026-12-17T16:00:00Z,0,,https://stspg.io/bnq8nqh1cvg9
 cloudflare::yjleq6nkou95,Cloudflare,cloudflare,dev_infra,Network Performance Issues in Asia Pacific,minor,resolved,2026-12-17T12:29:27Z,2026-12-18T05:26:09Z,1016,Network,https://www.cloudflarestatus.com/incidents/yjleq6nkou95

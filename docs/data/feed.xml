@@ -4,12 +4,12 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-18T07:59:36Z</lastBuildDate>
+    <lastBuildDate>2026-12-18T14:56:13Z</lastBuildDate>
     <item>
       <title>[MINOR] Cloudflare: Incorrect geo location for some Cloudflare WARP users</title>
       <link>https://www.cloudflarestatus.com/incidents/qknwl1v68721</link>
       <guid isPermaLink="false">cloudflare::qknwl1v68721</guid>
-      <description>Status: investigating | Created: 2026-12-18T07:25:49Z | Duration: 33 min.</description>
+      <description>Status: investigating | Created: 2026-12-18T07:25:49Z | Duration: 450 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: Increased latency and packet loss in Mumbai and New Delhi.</title>
@@ -27,7 +27,7 @@
       <title>[NONE] OpenAI: Issue creating new support requests</title>
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01MA37A2APHTRAC9CNQQN6MNJP</guid>
-      <description>Status: monitoring | Created: 2026-12-18T00:02:26Z | Duration: 0 min.</description>
+      <description>Status: resolved | Created: 2026-12-18T00:02:26Z | Duration: 0 min.</description>
     </item>
     <item>
       <title>[MAJOR] Supabase: Some users experiencing issues accessing the dashboard</title>
@@ -51,7 +51,7 @@
       <title>[MINOR] Cloudflare: Increased HTTP Response Times</title>
       <link>https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5</link>
       <guid isPermaLink="false">cloudflare::kd9clyqk8rp5</guid>
-      <description>Status: identified | Created: 2026-12-17T17:15:05Z | Duration: 884 min.</description>
+      <description>Status: identified | Created: 2026-12-17T17:15:05Z | Duration: 1301 min.</description>
     </item>
     <item>
       <title>[MINOR] OpenAI: Elevated errors with ChatGPT conversations</title>

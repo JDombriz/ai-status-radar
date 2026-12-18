@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-18T07:59:36Z",
+    "updated_at": "2026-12-18T14:56:13Z",
     "date": "2026-12-18",
     "total_providers": 12,
     "providers_ok": 12,
@@ -8,9 +8,9 @@
     "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 3,
-    "incidents_30d_total": 127,
-    "avg_uptime_30d_pct": 95.489
+    "active_incidents_count": 2,
+    "incidents_30d_total": 126,
+    "avg_uptime_30d_pct": 95.335
   },
   "providers": [
     {
@@ -25,7 +25,7 @@
       "status_page_url": "https://status.openai.com",
       "components_total": 24,
       "components_degraded": 0,
-      "active_incidents_count": 1,
+      "active_incidents_count": 0,
       "incidents_30d": 25,
       "major_incidents_30d": 2,
       "downtime_minutes_30d": 7652,
@@ -257,12 +257,12 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 63,
+      "components_degraded": 56,
       "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 8795,
-      "uptime_30d_pct": 79.641,
+      "downtime_minutes_30d": 9629,
+      "uptime_30d_pct": 77.711,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -296,12 +296,11 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 24,
+      "incidents_30d": 23,
       "major_incidents_30d": 7,
-      "downtime_minutes_30d": 1371,
-      "uptime_30d_pct": 96.826,
+      "downtime_minutes_30d": 1337,
+      "uptime_30d_pct": 96.905,
       "incident_days_30d": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-24",
         "2026-11-25",
@@ -329,7 +328,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49Z",
       "resolved_at": null,
-      "duration_minutes": 33,
+      "duration_minutes": 450,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
       "affected_components": [
         "WARP"
@@ -373,9 +372,9 @@
       "category": "ai_api",
       "title": "Issue creating new support requests",
       "impact": "none",
-      "status": "monitoring",
+      "status": "resolved",
       "created_at": "2026-12-18T00:02:26Z",
-      "resolved_at": null,
+      "resolved_at": "2026-12-18T11:08:05Z",
       "duration_minutes": 0,
       "url": "https://status.openai.com",
       "affected_components": []
@@ -432,7 +431,7 @@
       "status": "identified",
       "created_at": "2026-12-17T17:15:05Z",
       "resolved_at": null,
-      "duration_minutes": 884,
+      "duration_minutes": 1301,
       "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
       "affected_components": [
         "CDN/Cache"
