@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-19T13:59:40Z",
+    "updated_at": "2026-12-19T18:17:50Z",
     "date": "2026-12-19",
     "total_providers": 12,
     "providers_ok": 12,
-    "operational_count": 11,
-    "degraded_count": 1,
+    "operational_count": 10,
+    "degraded_count": 2,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 1,
-    "incidents_30d_total": 126,
-    "avg_uptime_30d_pct": 95.369
+    "active_incidents_count": 2,
+    "incidents_30d_total": 125,
+    "avg_uptime_30d_pct": 95.379
   },
   "providers": [
     {
@@ -55,16 +55,16 @@
       "adapter": "statuspage_v2",
       "fetch_ok": true,
       "fetch_error": null,
-      "status": "operational",
-      "status_description": "All Systems Operational",
+      "status": "degraded",
+      "status_description": "Partially Degraded Service",
       "status_page_url": "https://status.claude.com",
       "components_total": 9,
-      "components_degraded": 0,
-      "active_incidents_count": 0,
-      "incidents_30d": 10,
+      "components_degraded": 1,
+      "active_incidents_count": 1,
+      "incidents_30d": 11,
       "major_incidents_30d": 7,
-      "downtime_minutes_30d": 1800,
-      "uptime_30d_pct": 95.833,
+      "downtime_minutes_30d": 1822,
+      "uptime_30d_pct": 95.782,
       "incident_days_30d": [
         "2026-11-23",
         "2026-11-24",
@@ -74,7 +74,8 @@
         "2026-12-07",
         "2026-12-09",
         "2026-12-11",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ]
     },
     {
@@ -255,12 +256,12 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 50,
+      "components_degraded": 49,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 10755,
-      "uptime_30d_pct": 75.104,
+      "downtime_minutes_30d": 10791,
+      "uptime_30d_pct": 75.021,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -278,7 +279,8 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ]
     },
     {
@@ -294,12 +296,11 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 24,
+      "incidents_30d": 22,
       "major_incidents_30d": 7,
-      "downtime_minutes_30d": 1337,
-      "uptime_30d_pct": 96.905,
+      "downtime_minutes_30d": 1226,
+      "uptime_30d_pct": 97.162,
       "incident_days_30d": [
-        "2026-11-19",
         "2026-11-24",
         "2026-11-25",
         "2026-11-29",
@@ -317,6 +318,38 @@
     }
   ],
   "incidents": [
+    {
+      "id": "anthropic::km1ylh66ddcx",
+      "provider": "Anthropic",
+      "provider_slug": "anthropic",
+      "category": "ai_api",
+      "title": "Some users unable to sign in with Apple on the Claude iOS app",
+      "impact": "minor",
+      "status": "investigating",
+      "created_at": "2026-12-19T17:55:43Z",
+      "resolved_at": null,
+      "duration_minutes": 22,
+      "url": "https://stspg.io/l42xrw8rf59h",
+      "affected_components": [
+        "claude.ai"
+      ]
+    },
+    {
+      "id": "cloudflare::t5adk43k0vij",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "PagerDuty Alert Delivery Delays",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-19T14:46:32Z",
+      "resolved_at": "2026-12-19T15:48:18Z",
+      "duration_minutes": 61,
+      "url": "https://www.cloudflarestatus.com/incidents/t5adk43k0vij",
+      "affected_components": [
+        "Notifications"
+      ]
+    },
     {
       "id": "github::clgx3d626whl",
       "provider": "GitHub",
@@ -1162,8 +1195,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
       "affected_components": [
         "Durable Objects",
-        "Artifacts",
         "AI Search",
+        "Artifacts",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1951,23 +1984,6 @@
       "duration_minutes": 34,
       "url": "https://status.openai.com",
       "affected_components": []
-    },
-    {
-      "id": "cloudflare::9lpxs06u3wc2",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Cloudflare Dashboard and API errors",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-01T13:46:37Z",
-      "resolved_at": "2026-12-01T14:11:55Z",
-      "duration_minutes": 25,
-      "url": "https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2",
-      "affected_components": [
-        "Dashboard",
-        "API"
-      ]
     },
     {
       "id": "openai::01M8R1HB3Z8JBC95KCZCD4DBJA",
@@ -3878,9 +3894,9 @@
     {
       "date": "2026-12-01",
       "critical_major": 2,
-      "minor": 8,
+      "minor": 7,
       "other": 2,
-      "total": 12
+      "total": 11
     },
     {
       "date": "2026-12-02",
@@ -4004,9 +4020,9 @@
     {
       "date": "2026-12-19",
       "critical_major": 0,
-      "minor": 0,
+      "minor": 2,
       "other": 0,
-      "total": 0
+      "total": 2
     }
   ]
 }

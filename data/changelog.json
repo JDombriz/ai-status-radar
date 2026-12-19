@@ -1,9 +1,15 @@
 [
   {
     "date": "2026-12-19",
-    "updated_at": "2026-12-19T13:59:40Z",
+    "updated_at": "2026-12-19T18:17:50Z",
     "is_baseline": false,
     "status_changes": [
+      {
+        "slug": "anthropic",
+        "provider": "Anthropic",
+        "old_status": "operational",
+        "new_status": "degraded"
+      },
       {
         "slug": "openai",
         "provider": "OpenAI",
@@ -12,6 +18,18 @@
       }
     ],
     "new_incidents": [
+      {
+        "id": "anthropic::km1ylh66ddcx",
+        "provider": "Anthropic",
+        "title": "Some users unable to sign in with Apple on the Claude iOS app",
+        "impact": "minor"
+      },
+      {
+        "id": "cloudflare::t5adk43k0vij",
+        "provider": "Cloudflare",
+        "title": "PagerDuty Alert Delivery Delays",
+        "impact": "minor"
+      },
       {
         "id": "github::clgx3d626whl",
         "provider": "GitHub",
@@ -32,8 +50,8 @@
       }
     ],
     "stats": {
-      "status_changes_count": 1,
-      "new_incidents_count": 1,
+      "status_changes_count": 2,
+      "new_incidents_count": 3,
       "resolved_incidents_count": 2
     }
   },

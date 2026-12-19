@@ -4,7 +4,19 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-19T13:59:40Z</lastBuildDate>
+    <lastBuildDate>2026-12-19T18:17:50Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Anthropic: Some users unable to sign in with Apple on the Claude iOS app</title>
+      <link>https://stspg.io/l42xrw8rf59h</link>
+      <guid isPermaLink="false">anthropic::km1ylh66ddcx</guid>
+      <description>Status: investigating | Created: 2026-12-19T17:55:43Z | Duration: 22 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: PagerDuty Alert Delivery Delays</title>
+      <link>https://www.cloudflarestatus.com/incidents/t5adk43k0vij</link>
+      <guid isPermaLink="false">cloudflare::t5adk43k0vij</guid>
+      <description>Status: resolved | Created: 2026-12-19T14:46:32Z | Duration: 61 min.</description>
+    </item>
     <item>
       <title>[NONE] GitHub: Incident with GitHub services</title>
       <link>https://stspg.io/jt93n27lr5hb</link>
@@ -172,18 +184,6 @@
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01M9VE1PE09RNXST33PT0ZTXPT</guid>
       <description>Status: resolved | Created: 2026-12-14T23:26:17Z | Duration: 1440 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] OpenAI: Elevated error rates for GPT-5.4 Scale Tier API requests in the US region</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01M9VARJQ2DT0ARA9MM5PCSP4H</guid>
-      <description>Status: resolved | Created: 2026-12-14T22:28:52Z | Duration: 1 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Supabase: Logs and Metrics Issues</title>
-      <link>https://status.supabase.com</link>
-      <guid isPermaLink="false">supabase::01M9TNB6NXYAF37YS7R6DZXHSQ</guid>
-      <description>Status: resolved | Created: 2026-12-14T16:14:34Z | Duration: 77 min.</description>
     </item>
   </channel>
 </rss>
