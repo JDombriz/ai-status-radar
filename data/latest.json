@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-19T01:08:26Z",
+    "updated_at": "2026-12-19T07:42:59Z",
     "date": "2026-12-19",
     "total_providers": 12,
     "providers_ok": 12,
@@ -10,7 +10,7 @@
     "unknown_count": 0,
     "active_incidents_count": 1,
     "incidents_30d_total": 127,
-    "avg_uptime_30d_pct": 95.438
+    "avg_uptime_30d_pct": 95.365
   },
   "providers": [
     {
@@ -256,12 +256,12 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 51,
+      "components_degraded": 49,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 10377,
-      "uptime_30d_pct": 75.979,
+      "downtime_minutes_30d": 10755,
+      "uptime_30d_pct": 75.104,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -389,7 +389,7 @@
       "status": "investigating",
       "created_at": "2026-12-18T07:25:49Z",
       "resolved_at": null,
-      "duration_minutes": 1062,
+      "duration_minutes": 1440,
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
       "affected_components": [
         "WARP"

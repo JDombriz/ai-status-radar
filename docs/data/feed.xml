@@ -4,7 +4,7 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-19T01:08:26Z</lastBuildDate>
+    <lastBuildDate>2026-12-19T07:42:59Z</lastBuildDate>
     <item>
       <title>[NONE] GitHub: Incident with GitHub services</title>
       <link>https://stspg.io/jt93n27lr5hb</link>
@@ -33,7 +33,7 @@
       <title>[MINOR] Cloudflare: Incorrect geo location for some Cloudflare WARP users</title>
       <link>https://www.cloudflarestatus.com/incidents/qknwl1v68721</link>
       <guid isPermaLink="false">cloudflare::qknwl1v68721</guid>
-      <description>Status: investigating | Created: 2026-12-18T07:25:49Z | Duration: 1062 min.</description>
+      <description>Status: investigating | Created: 2026-12-18T07:25:49Z | Duration: 1440 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: Increased latency and packet loss in Mumbai and New Delhi.</title>
