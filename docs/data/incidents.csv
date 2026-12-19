@@ -1,5 +1,6 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
-anthropic::km1ylh66ddcx,Anthropic,anthropic,ai_api,Some users unable to sign in with Apple on the Claude iOS app,minor,investigating,2026-12-19T17:55:43Z,,22,claude.ai,https://stspg.io/l42xrw8rf59h
+cloudflare::1se6byabmz0c,Cloudflare,cloudflare,dev_infra,"Network Performance Issues in São Paulo, Brazil",minor,identified,2026-12-19T19:35:20Z,,200,"São Paulo, Brazil - (GRU)",https://www.cloudflarestatus.com/incidents/1se6byabmz0c
+anthropic::km1ylh66ddcx,Anthropic,anthropic,ai_api,Some users unable to sign in with Apple on the Claude iOS app,minor,investigating,2026-12-19T17:55:43Z,,299,claude.ai,https://stspg.io/l42xrw8rf59h
 cloudflare::t5adk43k0vij,Cloudflare,cloudflare,dev_infra,PagerDuty Alert Delivery Delays,minor,resolved,2026-12-19T14:46:32Z,2026-12-19T15:48:18Z,61,Notifications,https://www.cloudflarestatus.com/incidents/t5adk43k0vij
 github::clgx3d626whl,GitHub,github,dev_infra,Incident with GitHub services,none,resolved,2026-12-18T20:30:00Z,2026-12-18T20:30:00Z,0,,https://stspg.io/jt93n27lr5hb
 openai::01MA5BNV2RZZF6BR4WXDGV5ECD,OpenAI,openai,ai_api,"Issues with Codex reviews, ChatGPT Automations, and API webhooks",minor,resolved,2026-12-18T19:57:15Z,2026-12-18T20:47:26Z,50,,https://status.openai.com
@@ -103,7 +104,6 @@ vercel::qmwv4z7cdkq8,Vercel,vercel,dev_infra,"Elevated errors purchasing .app, .
 github::6j7gctcffjyj,GitHub,github,dev_infra,Intermittent Issues with Release Downloads,minor,resolved,2026-12-01T18:47:18Z,2026-12-01T20:27:42Z,100,,https://stspg.io/f3bpwqxlk6tb
 supabase::01M8SDGTEFNA0KGTD36RK1MDB7,Supabase,supabase,dev_infra,Auth Service Not Starting Correctly after Restore Operations,minor,resolved,2026-12-01T18:22:53Z,2026-12-02T02:45:13Z,502,,https://status.supabase.com
 openai::01M8SCPQM8AA90GBT7FDYV7M0Q,OpenAI,openai,ai_api,Degraded performance with Dots and Chat,minor,resolved,2026-12-01T18:08:38Z,2026-12-01T19:03:57Z,55,,https://status.openai.com
-cloudflare::9dgc2jxsnhbv,Cloudflare,cloudflare,dev_infra,Network Performance Issues in Eastern North America,minor,resolved,2026-12-01T17:03:23Z,2026-12-01T17:56:15Z,52,Network,https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv
 github::q0dkk20h8d4g,GitHub,github,dev_infra,Temporary degradation of Copilot Connectors (Preview),minor,resolved,2026-12-01T16:18:02Z,2026-12-01T16:59:04Z,41,,https://stspg.io/g5s9k33j80fq
 openai::01M8S0Z6V5Y4DN225ZCHTWNE3Z,OpenAI,openai,ai_api,Elevated errors with ChatGPT conversations and Codex thread creation and resumption,minor,resolved,2026-12-01T14:43:33Z,2026-12-01T15:18:04Z,34,,https://status.openai.com
 openai::01M8R1HB3Z8JBC95KCZCD4DBJA,OpenAI,openai,ai_api,Errors viewing API usage,none,resolved,2026-12-01T05:34:13Z,2026-12-01T06:20:11Z,0,,https://status.openai.com

@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-19T18:17:50Z",
+    "updated_at": "2026-12-19T22:55:29Z",
     "date": "2026-12-19",
     "total_providers": 12,
     "providers_ok": 12,
@@ -8,9 +8,9 @@
     "degraded_count": 2,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 2,
+    "active_incidents_count": 3,
     "incidents_30d_total": 125,
-    "avg_uptime_30d_pct": 95.379
+    "avg_uptime_30d_pct": 95.297
   },
   "providers": [
     {
@@ -63,8 +63,8 @@
       "active_incidents_count": 1,
       "incidents_30d": 11,
       "major_incidents_30d": 7,
-      "downtime_minutes_30d": 1822,
-      "uptime_30d_pct": 95.782,
+      "downtime_minutes_30d": 2099,
+      "uptime_30d_pct": 95.141,
       "incident_days_30d": [
         "2026-11-23",
         "2026-11-24",
@@ -256,12 +256,12 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 49,
-      "active_incidents_count": 1,
+      "components_degraded": 51,
+      "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 10791,
-      "uptime_30d_pct": 75.021,
+      "downtime_minutes_30d": 10939,
+      "uptime_30d_pct": 74.678,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -319,6 +319,22 @@
   ],
   "incidents": [
     {
+      "id": "cloudflare::1se6byabmz0c",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Network Performance Issues in São Paulo, Brazil",
+      "impact": "minor",
+      "status": "identified",
+      "created_at": "2026-12-19T19:35:20Z",
+      "resolved_at": null,
+      "duration_minutes": 200,
+      "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
+      "affected_components": [
+        "São Paulo, Brazil - (GRU)"
+      ]
+    },
+    {
       "id": "anthropic::km1ylh66ddcx",
       "provider": "Anthropic",
       "provider_slug": "anthropic",
@@ -328,7 +344,7 @@
       "status": "investigating",
       "created_at": "2026-12-19T17:55:43Z",
       "resolved_at": null,
-      "duration_minutes": 22,
+      "duration_minutes": 299,
       "url": "https://stspg.io/l42xrw8rf59h",
       "affected_components": [
         "claude.ai"
@@ -1940,22 +1956,6 @@
       "duration_minutes": 55,
       "url": "https://status.openai.com",
       "affected_components": []
-    },
-    {
-      "id": "cloudflare::9dgc2jxsnhbv",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Network Performance Issues in Eastern North America",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-01T17:03:23Z",
-      "resolved_at": "2026-12-01T17:56:15Z",
-      "duration_minutes": 52,
-      "url": "https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv",
-      "affected_components": [
-        "Network"
-      ]
     },
     {
       "id": "github::q0dkk20h8d4g",
@@ -3894,9 +3894,9 @@
     {
       "date": "2026-12-01",
       "critical_major": 2,
-      "minor": 7,
+      "minor": 6,
       "other": 2,
-      "total": 11
+      "total": 10
     },
     {
       "date": "2026-12-02",
@@ -4020,9 +4020,9 @@
     {
       "date": "2026-12-19",
       "critical_major": 0,
-      "minor": 2,
+      "minor": 3,
       "other": 0,
-      "total": 2
+      "total": 3
     }
   ]
 }

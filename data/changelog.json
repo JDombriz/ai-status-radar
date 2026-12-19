@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-19",
-    "updated_at": "2026-12-19T18:17:50Z",
+    "updated_at": "2026-12-19T22:55:29Z",
     "is_baseline": false,
     "status_changes": [
       {
@@ -22,6 +22,12 @@
         "id": "anthropic::km1ylh66ddcx",
         "provider": "Anthropic",
         "title": "Some users unable to sign in with Apple on the Claude iOS app",
+        "impact": "minor"
+      },
+      {
+        "id": "cloudflare::1se6byabmz0c",
+        "provider": "Cloudflare",
+        "title": "Network Performance Issues in São Paulo, Brazil",
         "impact": "minor"
       },
       {
@@ -51,7 +57,7 @@
     ],
     "stats": {
       "status_changes_count": 2,
-      "new_incidents_count": 3,
+      "new_incidents_count": 4,
       "resolved_incidents_count": 2
     }
   },
