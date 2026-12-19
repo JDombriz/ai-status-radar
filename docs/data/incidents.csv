@@ -1,8 +1,9 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
-openai::01MA5BNV2RZZF6BR4WXDGV5ECD,OpenAI,openai,ai_api,"Issues with Codex reviews, ChatGPT Automations, and API webhooks",minor,investigating,2026-12-18T19:57:15Z,,29,,https://status.openai.com
-openai::01MA4ZBEKATQ731FN6HPE08YQ9,OpenAI,openai,ai_api,"Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",minor,investigating,2026-12-18T16:21:52Z,,245,,https://status.openai.com
+github::clgx3d626whl,GitHub,github,dev_infra,Incident with GitHub services,none,resolved,2026-12-18T20:30:00Z,2026-12-18T20:30:00Z,0,,https://stspg.io/jt93n27lr5hb
+openai::01MA5BNV2RZZF6BR4WXDGV5ECD,OpenAI,openai,ai_api,"Issues with Codex reviews, ChatGPT Automations, and API webhooks",minor,resolved,2026-12-18T19:57:15Z,2026-12-18T20:47:26Z,50,,https://status.openai.com
+openai::01MA4ZBEKATQ731FN6HPE08YQ9,OpenAI,openai,ai_api,"Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",minor,resolved,2026-12-18T16:21:52Z,2026-12-18T18:29:14Z,127,,https://status.openai.com
 anthropic::2bh29nlrjdcv,Anthropic,anthropic,ai_api,Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2,major,resolved,2026-12-18T15:27:46Z,2026-12-18T15:59:24Z,31,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/k6r9sjm5jcsg
-cloudflare::qknwl1v68721,Cloudflare,cloudflare,dev_infra,Incorrect geo location for some Cloudflare WARP users,minor,investigating,2026-12-18T07:25:49Z,,781,WARP,https://www.cloudflarestatus.com/incidents/qknwl1v68721
+cloudflare::qknwl1v68721,Cloudflare,cloudflare,dev_infra,Incorrect geo location for some Cloudflare WARP users,minor,investigating,2026-12-18T07:25:49Z,,1062,WARP,https://www.cloudflarestatus.com/incidents/qknwl1v68721
 cloudflare::2m7q8p369qhi,Cloudflare,cloudflare,dev_infra,Increased latency and packet loss in Mumbai and New Delhi.,minor,resolved,2026-12-18T06:34:29Z,2026-12-18T06:54:39Z,20,"Mumbai, India - (BOM)|New Delhi, India - (DEL)",https://www.cloudflarestatus.com/incidents/2m7q8p369qhi
 openai::01MA3JF2R6SXKN7GE5E1319J6Q,OpenAI,openai,ai_api,Elevated errors with ChatGPT Work conversations,none,resolved,2026-12-18T03:17:25Z,2026-12-18T03:28:23Z,0,,https://status.openai.com
 openai::01MA37A2APHTRAC9CNQQN6MNJP,OpenAI,openai,ai_api,Issue creating new support requests,none,resolved,2026-12-18T00:02:26Z,2026-12-18T11:08:05Z,0,,https://status.openai.com
@@ -181,7 +182,6 @@ github::db4x8hh362t8,GitHub,github,dev_infra,Elevated errors on GPT-5.4 Nano,min
 github::lyyfm7j4pkgl,GitHub,github,dev_infra,Incident with Dependabot,minor,resolved,2026-10-30T20:59:14Z,2026-10-30T23:29:06Z,149,,https://stspg.io/5bh6qnzn76tk
 github::pwxsjgnvrk6b,GitHub,github,dev_infra,"Incident with Actions, Pages, and Webhooks",major,resolved,2026-10-30T17:50:54Z,2026-10-30T19:23:40Z,92,Webhooks|Actions|Pages,https://stspg.io/5cd2m4n59spv
 github::nxy2l0ssxm10,GitHub,github,dev_infra,Disruption with GitHub services,critical,resolved,2026-10-30T14:31:16Z,2026-10-30T15:02:51Z,31,Issues|Pages,https://stspg.io/6p81rf34z4nc
-github::rn76zdy367m2,GitHub,github,dev_infra,Disruption with Copilot Cloud services,minor,resolved,2026-10-29T10:19:55Z,2026-10-29T12:49:52Z,149,,https://stspg.io/22p3vp78z20q
 anthropic::phg1y2yh07n2,Anthropic,anthropic,ai_api,Elevated errors affecting the Google Calendar connector,minor,resolved,2026-10-28T16:19:09Z,2026-10-28T20:05:18Z,226,claude.ai|Claude Code|Claude Cowork,https://stspg.io/75qq31h8672d
 anthropic::9ftx658xtd5z,Anthropic,anthropic,ai_api,Elevated errors affecting the Gmail connector,minor,resolved,2026-10-28T03:59:32Z,2026-10-28T05:48:13Z,108,claude.ai|Claude Code|Claude Cowork,https://stspg.io/j86c100s8tqm
 anthropic::lqhknfdjrcst,Anthropic,anthropic,ai_api,Elevated errors for Claude Sonnet 5.5,major,resolved,2026-10-27T15:09:08Z,2026-10-27T15:50:17Z,41,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/39x7qh3sd7bd
