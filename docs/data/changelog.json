@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-20",
-    "updated_at": "2026-12-20T11:56:21Z",
+    "updated_at": "2026-12-20T17:09:59Z",
     "is_baseline": false,
     "status_changes": [],
     "new_incidents": [
@@ -12,11 +12,17 @@
         "impact": "major"
       }
     ],
-    "resolved_incidents": [],
+    "resolved_incidents": [
+      {
+        "id": "cloudflare::1se6byabmz0c",
+        "provider": "Cloudflare",
+        "title": "Network Performance Issues in São Paulo, Brazil"
+      }
+    ],
     "stats": {
       "status_changes_count": 0,
       "new_incidents_count": 1,
-      "resolved_incidents_count": 0
+      "resolved_incidents_count": 1
     }
   },
   {
