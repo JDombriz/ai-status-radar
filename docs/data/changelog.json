@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-20",
+    "updated_at": "2026-12-20T04:41:58Z",
+    "is_baseline": false,
+    "status_changes": [],
+    "new_incidents": [
+      {
+        "id": "openai::01MA8FJX2WRMQ34T4AB3ATABZZ",
+        "provider": "OpenAI",
+        "title": "Elevated errors and latency across several APIs",
+        "impact": "major"
+      }
+    ],
+    "resolved_incidents": [],
+    "stats": {
+      "status_changes_count": 0,
+      "new_incidents_count": 1,
+      "resolved_incidents_count": 0
+    }
+  },
+  {
     "date": "2026-12-19",
     "updated_at": "2026-12-19T22:55:29Z",
     "is_baseline": false,

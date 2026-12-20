@@ -48,5 +48,15 @@
     "active_incidents_count": 3,
     "incidents_30d_total": 125,
     "avg_uptime_30d_pct": 95.297
+  },
+  {
+    "date": "2026-12-20",
+    "total_providers": 12,
+    "operational_count": 10,
+    "degraded_count": 2,
+    "outage_count": 0,
+    "active_incidents_count": 3,
+    "incidents_30d_total": 125,
+    "avg_uptime_30d_pct": 95.142
   }
 ]

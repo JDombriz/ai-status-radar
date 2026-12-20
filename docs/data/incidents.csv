@@ -1,6 +1,7 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
-cloudflare::1se6byabmz0c,Cloudflare,cloudflare,dev_infra,"Network Performance Issues in São Paulo, Brazil",minor,identified,2026-12-19T19:35:20Z,,200,"São Paulo, Brazil - (GRU)",https://www.cloudflarestatus.com/incidents/1se6byabmz0c
-anthropic::km1ylh66ddcx,Anthropic,anthropic,ai_api,Some users unable to sign in with Apple on the Claude iOS app,minor,investigating,2026-12-19T17:55:43Z,,299,claude.ai,https://stspg.io/l42xrw8rf59h
+openai::01MA8FJX2WRMQ34T4AB3ATABZZ,OpenAI,openai,ai_api,Elevated errors and latency across several APIs,major,resolved,2026-12-20T01:03:17Z,2026-12-20T03:45:50Z,162,,https://status.openai.com
+cloudflare::1se6byabmz0c,Cloudflare,cloudflare,dev_infra,"Network Performance Issues in São Paulo, Brazil",minor,identified,2026-12-19T19:35:20Z,,546,"São Paulo, Brazil - (GRU)",https://www.cloudflarestatus.com/incidents/1se6byabmz0c
+anthropic::km1ylh66ddcx,Anthropic,anthropic,ai_api,Some users unable to sign in with Apple on the Claude iOS app,minor,investigating,2026-12-19T17:55:43Z,,646,claude.ai,https://stspg.io/l42xrw8rf59h
 cloudflare::t5adk43k0vij,Cloudflare,cloudflare,dev_infra,PagerDuty Alert Delivery Delays,minor,resolved,2026-12-19T14:46:32Z,2026-12-19T15:48:18Z,61,Notifications,https://www.cloudflarestatus.com/incidents/t5adk43k0vij
 github::clgx3d626whl,GitHub,github,dev_infra,Incident with GitHub services,none,resolved,2026-12-18T20:30:00Z,2026-12-18T20:30:00Z,0,,https://stspg.io/jt93n27lr5hb
 openai::01MA5BNV2RZZF6BR4WXDGV5ECD,OpenAI,openai,ai_api,"Issues with Codex reviews, ChatGPT Automations, and API webhooks",minor,resolved,2026-12-18T19:57:15Z,2026-12-18T20:47:26Z,50,,https://status.openai.com
@@ -107,7 +108,6 @@ openai::01M8SCPQM8AA90GBT7FDYV7M0Q,OpenAI,openai,ai_api,Degraded performance wit
 github::q0dkk20h8d4g,GitHub,github,dev_infra,Temporary degradation of Copilot Connectors (Preview),minor,resolved,2026-12-01T16:18:02Z,2026-12-01T16:59:04Z,41,,https://stspg.io/g5s9k33j80fq
 openai::01M8S0Z6V5Y4DN225ZCHTWNE3Z,OpenAI,openai,ai_api,Elevated errors with ChatGPT conversations and Codex thread creation and resumption,minor,resolved,2026-12-01T14:43:33Z,2026-12-01T15:18:04Z,34,,https://status.openai.com
 openai::01M8R1HB3Z8JBC95KCZCD4DBJA,OpenAI,openai,ai_api,Errors viewing API usage,none,resolved,2026-12-01T05:34:13Z,2026-12-01T06:20:11Z,0,,https://status.openai.com
-openai::01M8Q3A3E2TK4QGQPWT2TBS7YZ,OpenAI,openai,ai_api,Elevated errors in ChatGPT,major,resolved,2026-11-30T20:45:58Z,2026-11-30T21:37:34Z,51,,https://status.openai.com
 github::0fj57jwq889s,GitHub,github,dev_infra,Incident with Actions,minor,resolved,2026-11-29T03:22:08Z,2026-11-29T03:48:17Z,26,Actions,https://stspg.io/16fzv2z31r0q
 anthropic::0x1yvzkfmmxj,Anthropic,anthropic,ai_api,Degraded performance for Claude Fable 5.2,major,resolved,2026-11-27T10:34:01Z,2026-11-27T10:49:33Z,15,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/n4l14k7m49zw
 supabase::01M8CAPAKR35CS7HFN1FZH01AY,Supabase,supabase,dev_infra,"Delays and Errors in Project Creation, Upgrades and Management API",none,resolved,2026-11-26T16:23:20Z,2026-11-26T18:49:08Z,0,,https://status.supabase.com

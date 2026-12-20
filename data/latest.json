@@ -1,7 +1,7 @@
 {
   "summary": {
-    "updated_at": "2026-12-19T22:55:29Z",
-    "date": "2026-12-19",
+    "updated_at": "2026-12-20T04:41:58Z",
+    "date": "2026-12-20",
     "total_providers": 12,
     "providers_ok": 12,
     "operational_count": 10,
@@ -10,7 +10,7 @@
     "unknown_count": 0,
     "active_incidents_count": 3,
     "incidents_30d_total": 125,
-    "avg_uptime_30d_pct": 95.297
+    "avg_uptime_30d_pct": 95.142
   },
   "providers": [
     {
@@ -28,10 +28,9 @@
       "active_incidents_count": 0,
       "incidents_30d": 25,
       "major_incidents_30d": 2,
-      "downtime_minutes_30d": 6528,
-      "uptime_30d_pct": 84.889,
+      "downtime_minutes_30d": 6639,
+      "uptime_30d_pct": 84.632,
       "incident_days_30d": [
-        "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-04",
@@ -45,7 +44,8 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-20"
       ]
     },
     {
@@ -63,8 +63,8 @@
       "active_incidents_count": 1,
       "incidents_30d": 11,
       "major_incidents_30d": 7,
-      "downtime_minutes_30d": 2099,
-      "uptime_30d_pct": 95.141,
+      "downtime_minutes_30d": 2446,
+      "uptime_30d_pct": 94.338,
       "incident_days_30d": [
         "2026-11-23",
         "2026-11-24",
@@ -256,12 +256,12 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 51,
+      "components_degraded": 52,
       "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 10939,
-      "uptime_30d_pct": 74.678,
+      "downtime_minutes_30d": 11285,
+      "uptime_30d_pct": 73.877,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -319,6 +319,20 @@
   ],
   "incidents": [
     {
+      "id": "openai::01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "provider": "OpenAI",
+      "provider_slug": "openai",
+      "category": "ai_api",
+      "title": "Elevated errors and latency across several APIs",
+      "impact": "major",
+      "status": "resolved",
+      "created_at": "2026-12-20T01:03:17Z",
+      "resolved_at": "2026-12-20T03:45:50Z",
+      "duration_minutes": 162,
+      "url": "https://status.openai.com",
+      "affected_components": []
+    },
+    {
       "id": "cloudflare::1se6byabmz0c",
       "provider": "Cloudflare",
       "provider_slug": "cloudflare",
@@ -328,7 +342,7 @@
       "status": "identified",
       "created_at": "2026-12-19T19:35:20Z",
       "resolved_at": null,
-      "duration_minutes": 200,
+      "duration_minutes": 546,
       "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
       "affected_components": [
         "São Paulo, Brazil - (GRU)"
@@ -344,7 +358,7 @@
       "status": "investigating",
       "created_at": "2026-12-19T17:55:43Z",
       "resolved_at": null,
-      "duration_minutes": 299,
+      "duration_minutes": 646,
       "url": "https://stspg.io/l42xrw8rf59h",
       "affected_components": [
         "claude.ai"
@@ -1996,20 +2010,6 @@
       "created_at": "2026-12-01T05:34:13Z",
       "resolved_at": "2026-12-01T06:20:11Z",
       "duration_minutes": 0,
-      "url": "https://status.openai.com",
-      "affected_components": []
-    },
-    {
-      "id": "openai::01M8Q3A3E2TK4QGQPWT2TBS7YZ",
-      "provider": "OpenAI",
-      "provider_slug": "openai",
-      "category": "ai_api",
-      "title": "Elevated errors in ChatGPT",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-11-30T20:45:58Z",
-      "resolved_at": "2026-11-30T21:37:34Z",
-      "duration_minutes": 51,
       "url": "https://status.openai.com",
       "affected_components": []
     },
@@ -3815,13 +3815,6 @@
   ],
   "daily_counts_30d": [
     {
-      "date": "2026-11-20",
-      "critical_major": 0,
-      "minor": 1,
-      "other": 0,
-      "total": 1
-    },
-    {
       "date": "2026-11-21",
       "critical_major": 0,
       "minor": 0,
@@ -3886,10 +3879,10 @@
     },
     {
       "date": "2026-11-30",
-      "critical_major": 1,
+      "critical_major": 0,
       "minor": 0,
       "other": 0,
-      "total": 1
+      "total": 0
     },
     {
       "date": "2026-12-01",
@@ -4023,6 +4016,13 @@
       "minor": 3,
       "other": 0,
       "total": 3
+    },
+    {
+      "date": "2026-12-20",
+      "critical_major": 1,
+      "minor": 0,
+      "other": 0,
+      "total": 1
     }
   ]
 }

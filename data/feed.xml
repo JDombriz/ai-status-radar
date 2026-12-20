@@ -4,18 +4,24 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-19T22:55:29Z</lastBuildDate>
+    <lastBuildDate>2026-12-20T04:41:58Z</lastBuildDate>
+    <item>
+      <title>[MAJOR] OpenAI: Elevated errors and latency across several APIs</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01MA8FJX2WRMQ34T4AB3ATABZZ</guid>
+      <description>Status: resolved | Created: 2026-12-20T01:03:17Z | Duration: 162 min.</description>
+    </item>
     <item>
       <title>[MINOR] Cloudflare: Network Performance Issues in São Paulo, Brazil</title>
       <link>https://www.cloudflarestatus.com/incidents/1se6byabmz0c</link>
       <guid isPermaLink="false">cloudflare::1se6byabmz0c</guid>
-      <description>Status: identified | Created: 2026-12-19T19:35:20Z | Duration: 200 min.</description>
+      <description>Status: identified | Created: 2026-12-19T19:35:20Z | Duration: 546 min.</description>
     </item>
     <item>
       <title>[MINOR] Anthropic: Some users unable to sign in with Apple on the Claude iOS app</title>
       <link>https://stspg.io/l42xrw8rf59h</link>
       <guid isPermaLink="false">anthropic::km1ylh66ddcx</guid>
-      <description>Status: investigating | Created: 2026-12-19T17:55:43Z | Duration: 299 min.</description>
+      <description>Status: investigating | Created: 2026-12-19T17:55:43Z | Duration: 646 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: PagerDuty Alert Delivery Delays</title>
@@ -178,12 +184,6 @@
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01M9WHGEF3X6GW7EP189WBZ7A3</guid>
       <description>Status: resolved | Created: 2026-12-15T09:46:00Z | Duration: 242 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] OpenAI: Elevated error rates across ChatGPT, Codex</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01M9VJT5YX934SDTK57YZT3N62</guid>
-      <description>Status: resolved | Created: 2026-12-15T00:49:33Z | Duration: 54 min.</description>
     </item>
   </channel>
 </rss>
