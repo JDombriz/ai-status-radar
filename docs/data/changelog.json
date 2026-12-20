@@ -1,14 +1,27 @@
 [
   {
     "date": "2026-12-20",
-    "updated_at": "2026-12-20T17:09:59Z",
+    "updated_at": "2026-12-20T21:24:48Z",
     "is_baseline": false,
-    "status_changes": [],
+    "status_changes": [
+      {
+        "slug": "vercel",
+        "provider": "Vercel",
+        "old_status": "operational",
+        "new_status": "degraded"
+      }
+    ],
     "new_incidents": [
       {
         "id": "openai::01MA8FJX2WRMQ34T4AB3ATABZZ",
         "provider": "OpenAI",
         "title": "Elevated errors and latency across several APIs",
+        "impact": "major"
+      },
+      {
+        "id": "vercel::lvsvjh9pl9wm",
+        "provider": "Vercel",
+        "title": "Elevated CDN request and function errors",
         "impact": "major"
       }
     ],
@@ -20,8 +33,8 @@
       }
     ],
     "stats": {
-      "status_changes_count": 0,
-      "new_incidents_count": 1,
+      "status_changes_count": 1,
+      "new_incidents_count": 2,
       "resolved_incidents_count": 1
     }
   },

@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-20T17:09:59Z",
+    "updated_at": "2026-12-20T21:24:48Z",
     "date": "2026-12-20",
     "total_providers": 12,
     "providers_ok": 12,
-    "operational_count": 10,
-    "degraded_count": 2,
+    "operational_count": 9,
+    "degraded_count": 3,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 2,
+    "active_incidents_count": 3,
     "incidents_30d_total": 125,
-    "avg_uptime_30d_pct": 94.868
+    "avg_uptime_30d_pct": 94.847
   },
   "providers": [
     {
@@ -63,8 +63,8 @@
       "active_incidents_count": 1,
       "incidents_30d": 11,
       "major_incidents_30d": 7,
-      "downtime_minutes_30d": 3194,
-      "uptime_30d_pct": 92.606,
+      "downtime_minutes_30d": 3240,
+      "uptime_30d_pct": 92.5,
       "incident_days_30d": [
         "2026-11-23",
         "2026-11-24",
@@ -201,21 +201,22 @@
       "adapter": "statuspage_v2",
       "fetch_ok": true,
       "fetch_error": null,
-      "status": "operational",
-      "status_description": "All Systems Operational",
+      "status": "degraded",
+      "status_description": "Minor Service Outage",
       "status_page_url": "https://www.vercel-status.com",
       "components_total": 59,
-      "components_degraded": 0,
-      "active_incidents_count": 0,
-      "incidents_30d": 4,
-      "major_incidents_30d": 2,
-      "downtime_minutes_30d": 131,
-      "uptime_30d_pct": 99.697,
+      "components_degraded": 19,
+      "active_incidents_count": 1,
+      "incidents_30d": 5,
+      "major_incidents_30d": 3,
+      "downtime_minutes_30d": 196,
+      "uptime_30d_pct": 99.546,
       "incident_days_30d": [
         "2026-11-24",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-20"
       ]
     },
     {
@@ -231,12 +232,11 @@
       "components_total": 1,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 11,
+      "incidents_30d": 10,
       "major_incidents_30d": 2,
-      "downtime_minutes_30d": 3457,
-      "uptime_30d_pct": 91.998,
+      "downtime_minutes_30d": 3456,
+      "uptime_30d_pct": 92.0,
       "incident_days_30d": [
-        "2026-11-20",
         "2026-11-23",
         "2026-11-26",
         "2026-12-01",
@@ -256,7 +256,7 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 53,
+      "components_degraded": 51,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
@@ -319,6 +319,27 @@
   ],
   "incidents": [
     {
+      "id": "vercel::lvsvjh9pl9wm",
+      "provider": "Vercel",
+      "provider_slug": "vercel",
+      "category": "dev_infra",
+      "title": "Elevated CDN request and function errors",
+      "impact": "major",
+      "status": "monitoring",
+      "created_at": "2026-12-20T20:19:12Z",
+      "resolved_at": null,
+      "duration_minutes": 65,
+      "url": "https://stspg.io/hpyv3rdptmv5",
+      "affected_components": [
+        "ARN1 - Stockholm, Sweden",
+        "BOM1 - Mumbai, India",
+        "CDG1 - Paris, France, Europe",
+        "CLE1 - Cleveland, East US",
+        "CPT1 - Cape Town, South Africa",
+        "DUB1 - Dublin, Ireland"
+      ]
+    },
+    {
       "id": "openai::01MA8FJX2WRMQ34T4AB3ATABZZ",
       "provider": "OpenAI",
       "provider_slug": "openai",
@@ -358,7 +379,7 @@
       "status": "investigating",
       "created_at": "2026-12-19T17:55:43Z",
       "resolved_at": null,
-      "duration_minutes": 1394,
+      "duration_minutes": 1440,
       "url": "https://stspg.io/l42xrw8rf59h",
       "affected_components": [
         "claude.ai"
@@ -4019,10 +4040,10 @@
     },
     {
       "date": "2026-12-20",
-      "critical_major": 1,
+      "critical_major": 2,
       "minor": 0,
       "other": 0,
-      "total": 1
+      "total": 2
     }
   ]
 }

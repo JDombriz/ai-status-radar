@@ -4,7 +4,13 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-20T17:09:59Z</lastBuildDate>
+    <lastBuildDate>2026-12-20T21:24:48Z</lastBuildDate>
+    <item>
+      <title>[MAJOR] Vercel: Elevated CDN request and function errors</title>
+      <link>https://stspg.io/hpyv3rdptmv5</link>
+      <guid isPermaLink="false">vercel::lvsvjh9pl9wm</guid>
+      <description>Status: monitoring | Created: 2026-12-20T20:19:12Z | Duration: 65 min.</description>
+    </item>
     <item>
       <title>[MAJOR] OpenAI: Elevated errors and latency across several APIs</title>
       <link>https://status.openai.com</link>
@@ -21,7 +27,7 @@
       <title>[MINOR] Anthropic: Some users unable to sign in with Apple on the Claude iOS app</title>
       <link>https://stspg.io/l42xrw8rf59h</link>
       <guid isPermaLink="false">anthropic::km1ylh66ddcx</guid>
-      <description>Status: investigating | Created: 2026-12-19T17:55:43Z | Duration: 1394 min.</description>
+      <description>Status: investigating | Created: 2026-12-19T17:55:43Z | Duration: 1440 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: PagerDuty Alert Delivery Delays</title>
@@ -178,12 +184,6 @@
       <link>https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6</link>
       <guid isPermaLink="false">cloudflare::v7x1svm4k0n6</guid>
       <description>Status: resolved | Created: 2026-12-15T16:23:22Z | Duration: 419 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] OpenAI: Elevated errors with Responses API background mode</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01M9WHGEF3X6GW7EP189WBZ7A3</guid>
-      <description>Status: resolved | Created: 2026-12-15T09:46:00Z | Duration: 242 min.</description>
     </item>
   </channel>
 </rss>

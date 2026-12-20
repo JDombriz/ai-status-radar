@@ -1,7 +1,8 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
+vercel::lvsvjh9pl9wm,Vercel,vercel,dev_infra,Elevated CDN request and function errors,major,monitoring,2026-12-20T20:19:12Z,,65,"ARN1 - Stockholm, Sweden|BOM1 - Mumbai, India|CDG1 - Paris, France, Europe|CLE1 - Cleveland, East US|CPT1 - Cape Town, South Africa|DUB1 - Dublin, Ireland",https://stspg.io/hpyv3rdptmv5
 openai::01MA8FJX2WRMQ34T4AB3ATABZZ,OpenAI,openai,ai_api,Elevated errors and latency across several APIs,major,resolved,2026-12-20T01:03:17Z,2026-12-20T03:45:50Z,162,,https://status.openai.com
 cloudflare::1se6byabmz0c,Cloudflare,cloudflare,dev_infra,"Network Performance Issues in São Paulo, Brazil",minor,resolved,2026-12-19T19:35:20Z,2026-12-20T15:53:47Z,1218,"São Paulo, Brazil - (GRU)",https://www.cloudflarestatus.com/incidents/1se6byabmz0c
-anthropic::km1ylh66ddcx,Anthropic,anthropic,ai_api,Some users unable to sign in with Apple on the Claude iOS app,minor,investigating,2026-12-19T17:55:43Z,,1394,claude.ai,https://stspg.io/l42xrw8rf59h
+anthropic::km1ylh66ddcx,Anthropic,anthropic,ai_api,Some users unable to sign in with Apple on the Claude iOS app,minor,investigating,2026-12-19T17:55:43Z,,1440,claude.ai,https://stspg.io/l42xrw8rf59h
 cloudflare::t5adk43k0vij,Cloudflare,cloudflare,dev_infra,PagerDuty Alert Delivery Delays,minor,resolved,2026-12-19T14:46:32Z,2026-12-19T15:48:18Z,61,Notifications,https://www.cloudflarestatus.com/incidents/t5adk43k0vij
 github::clgx3d626whl,GitHub,github,dev_infra,Incident with GitHub services,none,resolved,2026-12-18T20:30:00Z,2026-12-18T20:30:00Z,0,,https://stspg.io/jt93n27lr5hb
 openai::01MA5BNV2RZZF6BR4WXDGV5ECD,OpenAI,openai,ai_api,"Issues with Codex reviews, ChatGPT Automations, and API webhooks",minor,resolved,2026-12-18T19:57:15Z,2026-12-18T20:47:26Z,50,,https://status.openai.com
