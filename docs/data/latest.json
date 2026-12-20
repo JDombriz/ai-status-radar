@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-20T04:41:58Z",
+    "updated_at": "2026-12-20T11:56:21Z",
     "date": "2026-12-20",
     "total_providers": 12,
     "providers_ok": 12,
@@ -10,7 +10,7 @@
     "unknown_count": 0,
     "active_incidents_count": 3,
     "incidents_30d_total": 125,
-    "avg_uptime_30d_pct": 95.142
+    "avg_uptime_30d_pct": 94.974
   },
   "providers": [
     {
@@ -63,8 +63,8 @@
       "active_incidents_count": 1,
       "incidents_30d": 11,
       "major_incidents_30d": 7,
-      "downtime_minutes_30d": 2446,
-      "uptime_30d_pct": 94.338,
+      "downtime_minutes_30d": 2880,
+      "uptime_30d_pct": 93.333,
       "incident_days_30d": [
         "2026-11-23",
         "2026-11-24",
@@ -260,8 +260,8 @@
       "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
-      "downtime_minutes_30d": 11285,
-      "uptime_30d_pct": 73.877,
+      "downtime_minutes_30d": 11720,
+      "uptime_30d_pct": 72.87,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -339,10 +339,10 @@
       "category": "dev_infra",
       "title": "Network Performance Issues in São Paulo, Brazil",
       "impact": "minor",
-      "status": "identified",
+      "status": "monitoring",
       "created_at": "2026-12-19T19:35:20Z",
       "resolved_at": null,
-      "duration_minutes": 546,
+      "duration_minutes": 981,
       "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
       "affected_components": [
         "São Paulo, Brazil - (GRU)"
@@ -358,7 +358,7 @@
       "status": "investigating",
       "created_at": "2026-12-19T17:55:43Z",
       "resolved_at": null,
-      "duration_minutes": 646,
+      "duration_minutes": 1080,
       "url": "https://stspg.io/l42xrw8rf59h",
       "affected_components": [
         "claude.ai"

@@ -4,7 +4,7 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-20T04:41:58Z</lastBuildDate>
+    <lastBuildDate>2026-12-20T11:56:21Z</lastBuildDate>
     <item>
       <title>[MAJOR] OpenAI: Elevated errors and latency across several APIs</title>
       <link>https://status.openai.com</link>
@@ -15,13 +15,13 @@
       <title>[MINOR] Cloudflare: Network Performance Issues in São Paulo, Brazil</title>
       <link>https://www.cloudflarestatus.com/incidents/1se6byabmz0c</link>
       <guid isPermaLink="false">cloudflare::1se6byabmz0c</guid>
-      <description>Status: identified | Created: 2026-12-19T19:35:20Z | Duration: 546 min.</description>
+      <description>Status: monitoring | Created: 2026-12-19T19:35:20Z | Duration: 981 min.</description>
     </item>
     <item>
       <title>[MINOR] Anthropic: Some users unable to sign in with Apple on the Claude iOS app</title>
       <link>https://stspg.io/l42xrw8rf59h</link>
       <guid isPermaLink="false">anthropic::km1ylh66ddcx</guid>
-      <description>Status: investigating | Created: 2026-12-19T17:55:43Z | Duration: 646 min.</description>
+      <description>Status: investigating | Created: 2026-12-19T17:55:43Z | Duration: 1080 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: PagerDuty Alert Delivery Delays</title>
