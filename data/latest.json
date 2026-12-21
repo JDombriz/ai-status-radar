@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-21T01:03:46Z",
+    "updated_at": "2026-12-21T08:43:21Z",
     "date": "2026-12-21",
     "total_providers": 12,
     "providers_ok": 12,
@@ -255,8 +255,8 @@
       "status": "degraded",
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
-      "components_total": 479,
-      "components_degraded": 53,
+      "components_total": 480,
+      "components_degraded": 58,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
