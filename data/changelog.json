@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-21",
+    "updated_at": "2026-12-21T01:03:46Z",
+    "is_baseline": false,
+    "status_changes": [
+      {
+        "slug": "vercel",
+        "provider": "Vercel",
+        "old_status": "degraded",
+        "new_status": "operational"
+      }
+    ],
+    "new_incidents": [],
+    "resolved_incidents": [
+      {
+        "id": "vercel::lvsvjh9pl9wm",
+        "provider": "Vercel",
+        "title": "Elevated CDN request and function errors"
+      }
+    ],
+    "stats": {
+      "status_changes_count": 1,
+      "new_incidents_count": 0,
+      "resolved_incidents_count": 1
+    }
+  },
+  {
     "date": "2026-12-20",
     "updated_at": "2026-12-20T21:24:48Z",
     "is_baseline": false,

@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-20T21:24:48Z",
-    "date": "2026-12-20",
+    "updated_at": "2026-12-21T01:03:46Z",
+    "date": "2026-12-21",
     "total_providers": 12,
     "providers_ok": 12,
-    "operational_count": 9,
-    "degraded_count": 3,
+    "operational_count": 10,
+    "degraded_count": 2,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 3,
+    "active_incidents_count": 2,
     "incidents_30d_total": 125,
-    "avg_uptime_30d_pct": 94.847
+    "avg_uptime_30d_pct": 94.823
   },
   "providers": [
     {
@@ -201,16 +201,16 @@
       "adapter": "statuspage_v2",
       "fetch_ok": true,
       "fetch_error": null,
-      "status": "degraded",
-      "status_description": "Minor Service Outage",
+      "status": "operational",
+      "status_description": "All Systems Operational",
       "status_page_url": "https://www.vercel-status.com",
       "components_total": 59,
-      "components_degraded": 19,
-      "active_incidents_count": 1,
+      "components_degraded": 0,
+      "active_incidents_count": 0,
       "incidents_30d": 5,
       "major_incidents_30d": 3,
-      "downtime_minutes_30d": 196,
-      "uptime_30d_pct": 99.546,
+      "downtime_minutes_30d": 321,
+      "uptime_30d_pct": 99.257,
       "incident_days_30d": [
         "2026-11-24",
         "2026-12-01",
@@ -256,7 +256,7 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 479,
-      "components_degraded": 51,
+      "components_degraded": 53,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 1,
@@ -325,10 +325,10 @@
       "category": "dev_infra",
       "title": "Elevated CDN request and function errors",
       "impact": "major",
-      "status": "monitoring",
+      "status": "resolved",
       "created_at": "2026-12-20T20:19:12Z",
-      "resolved_at": null,
-      "duration_minutes": 65,
+      "resolved_at": "2026-12-20T23:29:23Z",
+      "duration_minutes": 190,
       "url": "https://stspg.io/hpyv3rdptmv5",
       "affected_components": [
         "ARN1 - Stockholm, Sweden",
@@ -3813,35 +3813,9 @@
       "duration_minutes": 30,
       "url": "https://status.huggingface.co/incident/1071500",
       "affected_components": []
-    },
-    {
-      "id": "anthropic::7g1qpkyz5gxh",
-      "provider": "Anthropic",
-      "provider_slug": "anthropic",
-      "category": "ai_api",
-      "title": "Elevated errors for multiple models",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-09-22T00:57:26Z",
-      "resolved_at": "2026-09-22T02:35:23Z",
-      "duration_minutes": 97,
-      "url": "https://stspg.io/90s4l9yywzbk",
-      "affected_components": [
-        "claude.ai",
-        "Claude API (api.anthropic.com)",
-        "Claude Code",
-        "Claude Cowork"
-      ]
     }
   ],
   "daily_counts_30d": [
-    {
-      "date": "2026-11-21",
-      "critical_major": 0,
-      "minor": 0,
-      "other": 0,
-      "total": 0
-    },
     {
       "date": "2026-11-22",
       "critical_major": 0,
@@ -4044,6 +4018,13 @@
       "minor": 0,
       "other": 0,
       "total": 2
+    },
+    {
+      "date": "2026-12-21",
+      "critical_major": 0,
+      "minor": 0,
+      "other": 0,
+      "total": 0
     }
   ]
 }

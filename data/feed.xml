@@ -4,12 +4,12 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-20T21:24:48Z</lastBuildDate>
+    <lastBuildDate>2026-12-21T01:03:46Z</lastBuildDate>
     <item>
       <title>[MAJOR] Vercel: Elevated CDN request and function errors</title>
       <link>https://stspg.io/hpyv3rdptmv5</link>
       <guid isPermaLink="false">vercel::lvsvjh9pl9wm</guid>
-      <description>Status: monitoring | Created: 2026-12-20T20:19:12Z | Duration: 65 min.</description>
+      <description>Status: resolved | Created: 2026-12-20T20:19:12Z | Duration: 190 min.</description>
     </item>
     <item>
       <title>[MAJOR] OpenAI: Elevated errors and latency across several APIs</title>
