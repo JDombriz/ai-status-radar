@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-21T08:43:21Z",
+    "updated_at": "2026-12-21T19:45:08Z",
     "date": "2026-12-21",
     "total_providers": 12,
     "providers_ok": 12,
-    "operational_count": 10,
-    "degraded_count": 2,
+    "operational_count": 11,
+    "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 2,
-    "incidents_30d_total": 125,
-    "avg_uptime_30d_pct": 94.823
+    "active_incidents_count": 1,
+    "incidents_30d_total": 126,
+    "avg_uptime_30d_pct": 94.803
   },
   "providers": [
     {
@@ -23,7 +23,7 @@
       "status": "operational",
       "status_description": "All Systems Operational",
       "status_page_url": "https://status.openai.com",
-      "components_total": 24,
+      "components_total": 36,
       "components_degraded": 0,
       "active_incidents_count": 0,
       "incidents_30d": 25,
@@ -55,12 +55,12 @@
       "adapter": "statuspage_v2",
       "fetch_ok": true,
       "fetch_error": null,
-      "status": "degraded",
-      "status_description": "Partially Degraded Service",
+      "status": "operational",
+      "status_description": "All Systems Operational",
       "status_page_url": "https://status.claude.com",
       "components_total": 9,
-      "components_degraded": 1,
-      "active_incidents_count": 1,
+      "components_degraded": 0,
+      "active_incidents_count": 0,
       "incidents_30d": 11,
       "major_incidents_30d": 7,
       "downtime_minutes_30d": 3240,
@@ -207,16 +207,17 @@
       "components_total": 59,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 5,
+      "incidents_30d": 6,
       "major_incidents_30d": 3,
-      "downtime_minutes_30d": 321,
-      "uptime_30d_pct": 99.257,
+      "downtime_minutes_30d": 335,
+      "uptime_30d_pct": 99.225,
       "incident_days_30d": [
         "2026-11-24",
         "2026-12-01",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ]
     },
     {
@@ -229,7 +230,7 @@
       "status": "operational",
       "status_description": "All Systems Operational",
       "status_page_url": "https://status.supabase.com",
-      "components_total": 1,
+      "components_total": 189,
       "components_degraded": 0,
       "active_incidents_count": 0,
       "incidents_30d": 10,
@@ -256,14 +257,13 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 480,
-      "components_degraded": 58,
+      "components_degraded": 53,
       "active_incidents_count": 1,
       "incidents_30d": 50,
-      "major_incidents_30d": 1,
-      "downtime_minutes_30d": 11957,
-      "uptime_30d_pct": 72.322,
+      "major_incidents_30d": 0,
+      "downtime_minutes_30d": 12044,
+      "uptime_30d_pct": 72.12,
       "incident_days_30d": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -280,7 +280,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-21"
       ]
     },
     {
@@ -318,6 +319,52 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare::l5wiasj8yc5m",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Elevated R2 error rates in Europe",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-21T18:12:24Z",
+      "resolved_at": "2026-12-19T19:01:00Z",
+      "duration_minutes": 1,
+      "url": "https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m",
+      "affected_components": []
+    },
+    {
+      "id": "cloudflare::afbqfnpw4xve",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Increased HTTP Errors in Amsterdam",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-21T14:27:17Z",
+      "resolved_at": "2026-12-21T18:22:07Z",
+      "duration_minutes": 234,
+      "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
+      "affected_components": [
+        "Amsterdam, Netherlands - (AMS)"
+      ]
+    },
+    {
+      "id": "vercel::zg1kbyd1497s",
+      "provider": "Vercel",
+      "provider_slug": "vercel",
+      "category": "dev_infra",
+      "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-21T13:38:05Z",
+      "resolved_at": "2026-12-21T13:52:16Z",
+      "duration_minutes": 14,
+      "url": "https://stspg.io/dgfx36qnw3x5",
+      "affected_components": [
+        "Blob"
+      ]
+    },
     {
       "id": "vercel::lvsvjh9pl9wm",
       "provider": "Vercel",
@@ -376,9 +423,9 @@
       "category": "ai_api",
       "title": "Some users unable to sign in with Apple on the Claude iOS app",
       "impact": "minor",
-      "status": "investigating",
+      "status": "resolved",
       "created_at": "2026-12-19T17:55:43Z",
-      "resolved_at": null,
+      "resolved_at": "2026-12-21T16:37:47Z",
       "duration_minutes": 1440,
       "url": "https://stspg.io/l42xrw8rf59h",
       "affected_components": [
@@ -1891,22 +1938,6 @@
       "affected_components": []
     },
     {
-      "id": "cloudflare::0s1hpgsin7u8",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Elevated errors for R2 uploads in Eastern North America",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-12-01T23:54:28Z",
-      "resolved_at": "2026-12-02T02:14:22Z",
-      "duration_minutes": 139,
-      "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8",
-      "affected_components": [
-        "R2"
-      ]
-    },
-    {
       "id": "github::r2ffm5ty5sfc",
       "provider": "GitHub",
       "provider_slug": "github",
@@ -1919,22 +1950,6 @@
       "duration_minutes": 105,
       "url": "https://stspg.io/y5qt5d0rtsxh",
       "affected_components": []
-    },
-    {
-      "id": "cloudflare::24in41ymi5yy",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Cloudflare Workers API Availabiity",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-01T20:20:01Z",
-      "resolved_at": "2026-12-01T20:29:18Z",
-      "duration_minutes": 9,
-      "url": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy",
-      "affected_components": [
-        "Workers"
-      ]
     },
     {
       "id": "vercel::qmwv4z7cdkq8",
@@ -3799,20 +3814,6 @@
       "duration_minutes": 30,
       "url": "https://status.huggingface.co/incident/1073772",
       "affected_components": []
-    },
-    {
-      "id": "huggingface::https://status.huggingface.co/incident/1071500#638fc5492d7cf35a406ffde98b25c827e94094d711fa73eaee79af906e0c35b0",
-      "provider": "Hugging Face",
-      "provider_slug": "huggingface",
-      "category": "ai_api",
-      "title": "Slower downloads in the Asia-Pacific region",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-09-22T18:48:00Z",
-      "resolved_at": "2026-09-22T18:48:00Z",
-      "duration_minutes": 30,
-      "url": "https://status.huggingface.co/incident/1071500",
-      "affected_components": []
     }
   ],
   "daily_counts_30d": [
@@ -3881,10 +3882,10 @@
     },
     {
       "date": "2026-12-01",
-      "critical_major": 2,
-      "minor": 6,
+      "critical_major": 1,
+      "minor": 5,
       "other": 2,
-      "total": 10
+      "total": 8
     },
     {
       "date": "2026-12-02",
@@ -4022,9 +4023,9 @@
     {
       "date": "2026-12-21",
       "critical_major": 0,
-      "minor": 0,
+      "minor": 3,
       "other": 0,
-      "total": 0
+      "total": 3
     }
   ]
 }

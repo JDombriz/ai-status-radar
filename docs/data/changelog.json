@@ -1,9 +1,15 @@
 [
   {
     "date": "2026-12-21",
-    "updated_at": "2026-12-21T08:43:21Z",
+    "updated_at": "2026-12-21T19:45:08Z",
     "is_baseline": false,
     "status_changes": [
+      {
+        "slug": "anthropic",
+        "provider": "Anthropic",
+        "old_status": "degraded",
+        "new_status": "operational"
+      },
       {
         "slug": "vercel",
         "provider": "Vercel",
@@ -11,8 +17,32 @@
         "new_status": "operational"
       }
     ],
-    "new_incidents": [],
+    "new_incidents": [
+      {
+        "id": "cloudflare::afbqfnpw4xve",
+        "provider": "Cloudflare",
+        "title": "Increased HTTP Errors in Amsterdam",
+        "impact": "minor"
+      },
+      {
+        "id": "cloudflare::l5wiasj8yc5m",
+        "provider": "Cloudflare",
+        "title": "Elevated R2 error rates in Europe",
+        "impact": "minor"
+      },
+      {
+        "id": "vercel::zg1kbyd1497s",
+        "provider": "Vercel",
+        "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
+        "impact": "minor"
+      }
+    ],
     "resolved_incidents": [
+      {
+        "id": "anthropic::km1ylh66ddcx",
+        "provider": "Anthropic",
+        "title": "Some users unable to sign in with Apple on the Claude iOS app"
+      },
       {
         "id": "vercel::lvsvjh9pl9wm",
         "provider": "Vercel",
@@ -20,9 +50,9 @@
       }
     ],
     "stats": {
-      "status_changes_count": 1,
-      "new_incidents_count": 0,
-      "resolved_incidents_count": 1
+      "status_changes_count": 2,
+      "new_incidents_count": 3,
+      "resolved_incidents_count": 2
     }
   },
   {

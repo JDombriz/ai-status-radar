@@ -4,7 +4,25 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-21T08:43:21Z</lastBuildDate>
+    <lastBuildDate>2026-12-21T19:45:08Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Cloudflare: Elevated R2 error rates in Europe</title>
+      <link>https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m</link>
+      <guid isPermaLink="false">cloudflare::l5wiasj8yc5m</guid>
+      <description>Status: resolved | Created: 2026-12-21T18:12:24Z | Duration: 1 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Increased HTTP Errors in Amsterdam</title>
+      <link>https://www.cloudflarestatus.com/incidents/afbqfnpw4xve</link>
+      <guid isPermaLink="false">cloudflare::afbqfnpw4xve</guid>
+      <description>Status: resolved | Created: 2026-12-21T14:27:17Z | Duration: 234 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Vercel: Elevated latency and errors in the Blob API in Washington (iad1)</title>
+      <link>https://stspg.io/dgfx36qnw3x5</link>
+      <guid isPermaLink="false">vercel::zg1kbyd1497s</guid>
+      <description>Status: resolved | Created: 2026-12-21T13:38:05Z | Duration: 14 min.</description>
+    </item>
     <item>
       <title>[MAJOR] Vercel: Elevated CDN request and function errors</title>
       <link>https://stspg.io/hpyv3rdptmv5</link>
@@ -27,7 +45,7 @@
       <title>[MINOR] Anthropic: Some users unable to sign in with Apple on the Claude iOS app</title>
       <link>https://stspg.io/l42xrw8rf59h</link>
       <guid isPermaLink="false">anthropic::km1ylh66ddcx</guid>
-      <description>Status: investigating | Created: 2026-12-19T17:55:43Z | Duration: 1440 min.</description>
+      <description>Status: resolved | Created: 2026-12-19T17:55:43Z | Duration: 1440 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: PagerDuty Alert Delivery Delays</title>
@@ -166,24 +184,6 @@
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01M9XP3AVEKE64AMNNWTR9T4TC</guid>
       <description>Status: resolved | Created: 2026-12-15T20:25:28Z | Duration: 632 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Cloudflare Workers API Error</title>
-      <link>https://www.cloudflarestatus.com/incidents/opouehn312z5</link>
-      <guid isPermaLink="false">cloudflare::opouehn312z5</guid>
-      <description>Status: resolved | Created: 2026-12-15T18:34:23Z | Duration: 13 min.</description>
-    </item>
-    <item>
-      <title>[MAJOR] Vercel: Errors sending notifications</title>
-      <link>https://stspg.io/zmk08z76blrl</link>
-      <guid isPermaLink="false">vercel::k7gbhq72cbbr</guid>
-      <description>Status: resolved | Created: 2026-12-15T17:20:04Z | Duration: 130 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: AI Gateway Meta models returning 503 errors</title>
-      <link>https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6</link>
-      <guid isPermaLink="false">cloudflare::v7x1svm4k0n6</guid>
-      <description>Status: resolved | Created: 2026-12-15T16:23:22Z | Duration: 419 min.</description>
     </item>
   </channel>
 </rss>
