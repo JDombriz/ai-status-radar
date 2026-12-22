@@ -111,13 +111,14 @@
   }
 
   function initLang() {
-    state.lang = safeStorageGet("asr-lang") || "en";
+    state.lang = safeStorageGet("ai-radar-suite-lang") || safeStorageGet("asr-lang") || "en";
     applyStaticI18n();
     document.querySelectorAll(".lang-seg-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const nextLang = btn.dataset.lang;
         if (!nextLang || nextLang === state.lang) return;
         state.lang = nextLang;
+        safeStorageSet("ai-radar-suite-lang", state.lang);
         safeStorageSet("asr-lang", state.lang);
         applyStaticI18n();
         if (state.latest) {
