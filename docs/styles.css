@@ -165,7 +165,7 @@ body {
 .prov-card.status-operational { border-left: 3px solid var(--green); }
 .prov-card-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .prov-desc { margin: 0; font-size: 0.77rem; color: var(--text-muted); }
-.prov-metrics { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--text-muted); }
+.prov-metrics { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 10px; font-size: 0.72rem; color: var(--text-muted); }
 
 /* Planner */
 .planner-actions { display: flex; gap: 8px; flex-wrap: wrap; }
