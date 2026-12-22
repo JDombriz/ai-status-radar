@@ -4,7 +4,13 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-22T02:02:30Z</lastBuildDate>
+    <lastBuildDate>2026-12-22T11:19:02Z</lastBuildDate>
+    <item>
+      <title>[NONE] Supabase: Project restarts due to backend disk updates</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01MAE65WTDXSWXZQQA46GAQ68N</guid>
+      <description>Status: resolved | Created: 2026-12-22T06:14:20Z | Duration: 0 min.</description>
+    </item>
     <item>
       <title>[MINOR] Supabase: GitHub preview branches stuck at configure</title>
       <link>https://status.supabase.com</link>
@@ -178,12 +184,6 @@
       <link>https://stspg.io/7qcrmfv2ctk3</link>
       <guid isPermaLink="false">vercel::wgsf23nz6xl1</guid>
       <description>Status: resolved | Created: 2026-12-16T11:29:38Z | Duration: 0 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: R2 performance issues in Chicago, Illinois</title>
-      <link>https://www.cloudflarestatus.com/incidents/6owxhywx68cl</link>
-      <guid isPermaLink="false">cloudflare::6owxhywx68cl</guid>
-      <description>Status: resolved | Created: 2026-12-16T08:09:20Z | Duration: 80 min.</description>
     </item>
   </channel>
 </rss>

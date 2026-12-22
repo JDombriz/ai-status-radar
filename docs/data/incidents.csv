@@ -1,4 +1,5 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
+supabase::01MAE65WTDXSWXZQQA46GAQ68N,Supabase,supabase,dev_infra,Project restarts due to backend disk updates,none,resolved,2026-12-22T06:14:20Z,2026-12-22T04:35:00Z,0,,https://status.supabase.com
 supabase::01MADDZVT7FS53SH76SJTJAW3G,Supabase,supabase,dev_infra,GitHub preview branches stuck at configure,minor,resolved,2026-12-21T23:11:36Z,2026-12-22T01:21:39Z,130,,https://status.supabase.com
 cloudflare::l5wiasj8yc5m,Cloudflare,cloudflare,dev_infra,Elevated R2 error rates in Europe,minor,resolved,2026-12-21T18:12:24Z,2026-12-19T19:01:00Z,1,,https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m
 cloudflare::afbqfnpw4xve,Cloudflare,cloudflare,dev_infra,Increased HTTP Errors in Amsterdam,minor,resolved,2026-12-21T14:27:17Z,2026-12-21T18:22:07Z,234,"Amsterdam, Netherlands - (AMS)",https://www.cloudflarestatus.com/incidents/afbqfnpw4xve
@@ -180,7 +181,6 @@ github::tc28c0wzrnpz,GitHub,github,dev_infra,Increased task-related errors for C
 supabase::01M6JARR0HG39EDQ8VZEKV69M4,Supabase,supabase,dev_infra,Intermittent errors on Supavisor Shared Pooler in us-east-2,minor,resolved,2026-11-04T03:48:42Z,2026-11-04T04:17:32Z,28,,https://status.supabase.com
 github::13b6lyl8d7bz,GitHub,github,dev_infra,Incident with Git Operations,minor,resolved,2026-11-03T20:57:14Z,2026-11-03T22:41:03Z,103,Git Operations,https://stspg.io/n478rfsspcmr
 github::rxlj89wpk7px,GitHub,github,dev_infra,"Incident with API, Git, and Copilot requests",minor,resolved,2026-11-03T13:25:19Z,2026-11-03T13:56:18Z,30,API Requests|Issues|Copilot,https://stspg.io/h1xqhrcn5gqn
-supabase::01M6FW7DHCPTKZK7J5MDGGDHGR,Supabase,supabase,dev_infra,Management API Postgres config updates overwriting previous updates,none,resolved,2026-11-03T04:56:05Z,2026-11-03T07:04:25Z,0,,https://status.supabase.com
 github::db4x8hh362t8,GitHub,github,dev_infra,Elevated errors on GPT-5.4 Nano,minor,resolved,2026-11-02T17:46:23Z,2026-11-02T18:24:23Z,38,Copilot AI Model Providers,https://stspg.io/ns6pj9qy9glb
 github::lyyfm7j4pkgl,GitHub,github,dev_infra,Incident with Dependabot,minor,resolved,2026-10-30T20:59:14Z,2026-10-30T23:29:06Z,149,,https://stspg.io/5bh6qnzn76tk
 github::pwxsjgnvrk6b,GitHub,github,dev_infra,"Incident with Actions, Pages, and Webhooks",major,resolved,2026-10-30T17:50:54Z,2026-10-30T19:23:40Z,92,Webhooks|Actions|Pages,https://stspg.io/5cd2m4n59spv

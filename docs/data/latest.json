@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-22T02:02:30Z",
+    "updated_at": "2026-12-22T11:19:02Z",
     "date": "2026-12-22",
     "total_providers": 12,
     "providers_ok": 12,
@@ -9,7 +9,7 @@
     "outage_count": 0,
     "unknown_count": 0,
     "active_incidents_count": 1,
-    "incidents_30d_total": 127,
+    "incidents_30d_total": 128,
     "avg_uptime_30d_pct": 94.778
   },
   "providers": [
@@ -233,7 +233,7 @@
       "components_total": 189,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 11,
+      "incidents_30d": 12,
       "major_incidents_30d": 2,
       "downtime_minutes_30d": 3586,
       "uptime_30d_pct": 91.699,
@@ -244,7 +244,8 @@
         "2026-12-02",
         "2026-12-14",
         "2026-12-17",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     {
@@ -320,6 +321,20 @@
     }
   ],
   "incidents": [
+    {
+      "id": "supabase::01MAE65WTDXSWXZQQA46GAQ68N",
+      "provider": "Supabase",
+      "provider_slug": "supabase",
+      "category": "dev_infra",
+      "title": "Project restarts due to backend disk updates",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-22T06:14:20Z",
+      "resolved_at": "2026-12-22T04:35:00Z",
+      "duration_minutes": 0,
+      "url": "https://status.supabase.com",
+      "affected_components": []
+    },
     {
       "id": "supabase::01MADDZVT7FS53SH76SJTJAW3G",
       "provider": "Supabase",
@@ -3170,20 +3185,6 @@
       ]
     },
     {
-      "id": "supabase::01M6FW7DHCPTKZK7J5MDGGDHGR",
-      "provider": "Supabase",
-      "provider_slug": "supabase",
-      "category": "dev_infra",
-      "title": "Management API Postgres config updates overwriting previous updates",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-11-03T04:56:05Z",
-      "resolved_at": "2026-11-03T07:04:25Z",
-      "duration_minutes": 0,
-      "url": "https://status.supabase.com",
-      "affected_components": []
-    },
-    {
       "id": "github::db4x8hh362t8",
       "provider": "GitHub",
       "provider_slug": "github",
@@ -4025,8 +4026,8 @@
       "date": "2026-12-22",
       "critical_major": 0,
       "minor": 0,
-      "other": 0,
-      "total": 0
+      "other": 1,
+      "total": 1
     }
   ]
 }

@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-22",
-    "updated_at": "2026-12-22T02:02:30Z",
+    "updated_at": "2026-12-22T11:19:02Z",
     "is_baseline": false,
     "status_changes": [],
     "new_incidents": [
@@ -10,12 +10,18 @@
         "provider": "Supabase",
         "title": "GitHub preview branches stuck at configure",
         "impact": "minor"
+      },
+      {
+        "id": "supabase::01MAE65WTDXSWXZQQA46GAQ68N",
+        "provider": "Supabase",
+        "title": "Project restarts due to backend disk updates",
+        "impact": "none"
       }
     ],
     "resolved_incidents": [],
     "stats": {
       "status_changes_count": 0,
-      "new_incidents_count": 1,
+      "new_incidents_count": 2,
       "resolved_incidents_count": 0
     }
   },
