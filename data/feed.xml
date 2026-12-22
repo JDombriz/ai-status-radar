@@ -4,7 +4,13 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-22T11:19:02Z</lastBuildDate>
+    <lastBuildDate>2026-12-22T19:06:53Z</lastBuildDate>
+    <item>
+      <title>[CRITICAL] GitHub: Missing Code Scanning/Quality runs on some PRs</title>
+      <link>https://stspg.io/zcn5640kpqlf</link>
+      <guid isPermaLink="false">github::m2td10j57zfm</guid>
+      <description>Status: resolved | Created: 2026-12-22T16:30:56Z | Duration: 12 min.</description>
+    </item>
     <item>
       <title>[NONE] Supabase: Project restarts due to backend disk updates</title>
       <link>https://status.supabase.com</link>
@@ -178,12 +184,6 @@
       <link>https://www.cloudflarestatus.com/incidents/228mnyxy3xlo</link>
       <guid isPermaLink="false">cloudflare::228mnyxy3xlo</guid>
       <description>Status: resolved | Created: 2026-12-16T16:20:39Z | Duration: 111 min.</description>
-    </item>
-    <item>
-      <title>[NONE] Vercel: Increased Latency and Errors In Singapore (sin1) Region</title>
-      <link>https://stspg.io/7qcrmfv2ctk3</link>
-      <guid isPermaLink="false">vercel::wgsf23nz6xl1</guid>
-      <description>Status: resolved | Created: 2026-12-16T11:29:38Z | Duration: 0 min.</description>
     </item>
   </channel>
 </rss>

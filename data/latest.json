@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-22T11:19:02Z",
+    "updated_at": "2026-12-22T19:06:53Z",
     "date": "2026-12-22",
     "total_providers": 12,
     "providers_ok": 12,
@@ -9,8 +9,8 @@
     "outage_count": 0,
     "unknown_count": 0,
     "active_incidents_count": 1,
-    "incidents_30d_total": 128,
-    "avg_uptime_30d_pct": 94.778
+    "incidents_30d_total": 129,
+    "avg_uptime_30d_pct": 94.776
   },
   "providers": [
     {
@@ -259,7 +259,7 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 480,
-      "components_degraded": 55,
+      "components_degraded": 54,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
@@ -299,10 +299,10 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 22,
-      "major_incidents_30d": 7,
-      "downtime_minutes_30d": 1226,
-      "uptime_30d_pct": 97.162,
+      "incidents_30d": 23,
+      "major_incidents_30d": 8,
+      "downtime_minutes_30d": 1238,
+      "uptime_30d_pct": 97.134,
       "incident_days_30d": [
         "2026-11-24",
         "2026-11-25",
@@ -316,11 +316,26 @@
         "2026-12-13",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-22"
       ]
     }
   ],
   "incidents": [
+    {
+      "id": "github::m2td10j57zfm",
+      "provider": "GitHub",
+      "provider_slug": "github",
+      "category": "dev_infra",
+      "title": "Missing Code Scanning/Quality runs on some PRs",
+      "impact": "critical",
+      "status": "resolved",
+      "created_at": "2026-12-22T16:30:56Z",
+      "resolved_at": "2026-12-22T16:43:37Z",
+      "duration_minutes": 12,
+      "url": "https://stspg.io/zcn5640kpqlf",
+      "affected_components": []
+    },
     {
       "id": "supabase::01MAE65WTDXSWXZQQA46GAQ68N",
       "provider": "Supabase",
@@ -3233,23 +3248,6 @@
       ]
     },
     {
-      "id": "github::nxy2l0ssxm10",
-      "provider": "GitHub",
-      "provider_slug": "github",
-      "category": "dev_infra",
-      "title": "Disruption with GitHub services",
-      "impact": "critical",
-      "status": "resolved",
-      "created_at": "2026-10-30T14:31:16Z",
-      "resolved_at": "2026-10-30T15:02:51Z",
-      "duration_minutes": 31,
-      "url": "https://stspg.io/6p81rf34z4nc",
-      "affected_components": [
-        "Issues",
-        "Pages"
-      ]
-    },
-    {
       "id": "anthropic::phg1y2yh07n2",
       "provider": "Anthropic",
       "provider_slug": "anthropic",
@@ -4024,10 +4022,10 @@
     },
     {
       "date": "2026-12-22",
-      "critical_major": 0,
+      "critical_major": 1,
       "minor": 0,
       "other": 1,
-      "total": 1
+      "total": 2
     }
   ]
 }
