@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="AI Cloud Status Radar">
+  <defs>
+    <linearGradient id="st-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4BE8D3"/>
+      <stop offset="52%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0B7A75"/>
+    </linearGradient>
+    <radialGradient id="st-sheen" cx="26%" cy="16%" r="68%">
+      <stop offset="0%" stop-color="#FFFBF2" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFBF2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#st-bg)"/>
+  <rect width="64" height="64" rx="16" fill="url(#st-sheen)"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14.75" stroke="#FFFBF2" stroke-opacity="0.32" stroke-width="1.5"/>
+  <!-- Open uptime ring -->
+  <path d="M46 16.5 A21.5 21.5 0 1 1 20 14.5" stroke="#FFFBF2" stroke-opacity="0.52" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Bold ECG heartbeat waveform -->
+  <path d="M12.5 34 H21.5 L26 22.5 L32 45.5 L37.5 28.5 L41.5 34 H51.5" stroke="#FFFBF2" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Operational lime ping -->
+  <circle cx="47.5" cy="16.5" r="5.6" fill="#DDFF55" stroke="#001C2B" stroke-width="2"/>
+</svg>

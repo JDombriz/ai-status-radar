@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import json
+import struct
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -173,6 +174,37 @@ class TestDiffAndBuildSite(unittest.TestCase):
         with patch("src.fetch.fetch_json", side_effect=TimeoutError("timed out")):
             res = fetch_provider({"name": "OpenAI", "slug": "openai", "adapter": "statuspage_v2", "summary_url": "x", "incidents_url": "y"})
         self.assertFalse(res["fetch_ok"])
+
+
+class TestSuiteAssetsInvariants(unittest.TestCase):
+    @staticmethod
+    def _png_size(path: Path) -> tuple[int, int]:
+        header = path.read_bytes()[:24]
+        assert header[:8] == b"\x89PNG\r\n\x1a\n" and header[12:16] == b"IHDR"
+        return struct.unpack(">II", header[16:24])
+
+    def test_v3_brand_assets_and_markup(self) -> None:
+        docs = Path(__file__).resolve().parent.parent / "docs"
+        self.assertTrue((docs / "assets" / "logo.svg").exists())
+        self.assertEqual(self._png_size(docs / "assets" / "icon-192.png"), (192, 192))
+        self.assertEqual(self._png_size(docs / "assets" / "icon-512.png"), (512, 512))
+        self.assertEqual(self._png_size(docs / "assets" / "og-card.png"), (1200, 630))
+        manifest = json.loads((docs / "manifest.webmanifest").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["display"], "standalone")
+        html = (docs / "index.html").read_text(encoding="utf-8")
+        app_js = (docs / "app.js").read_text(encoding="utf-8")
+        for token in (
+            'href="manifest.webmanifest"', 'href="assets/logo.svg"', ">Hub</a>",
+            'id="btn-toggle-filters"', 'id="filters-secondary"', 'id="btn-watchlist-filter"',
+            'id="modal-watchlist-export"', 'id="drawer-prev"', 'id="drawer-next"',
+            'id="drawer-note"', 'id="drawer-star-btn"', ">☀</button>",
+        ):
+            self.assertIn(token, html, f"Missing token: {token}")
+        self.assertNotIn("☀️", html)
+        self.assertNotIn("🌙", html)
+        self.assertIn('? "☀" : "☾"', app_js)
+        self.assertNotIn("☀️", app_js)
+        self.assertNotIn("🌙", app_js)
 
 
 if __name__ == "__main__":
