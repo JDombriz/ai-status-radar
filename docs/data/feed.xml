@@ -4,7 +4,13 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-21T19:45:08Z</lastBuildDate>
+    <lastBuildDate>2026-12-22T02:02:30Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Supabase: GitHub preview branches stuck at configure</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01MADDZVT7FS53SH76SJTJAW3G</guid>
+      <description>Status: resolved | Created: 2026-12-21T23:11:36Z | Duration: 130 min.</description>
+    </item>
     <item>
       <title>[MINOR] Cloudflare: Elevated R2 error rates in Europe</title>
       <link>https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m</link>
@@ -178,12 +184,6 @@
       <link>https://www.cloudflarestatus.com/incidents/6owxhywx68cl</link>
       <guid isPermaLink="false">cloudflare::6owxhywx68cl</guid>
       <description>Status: resolved | Created: 2026-12-16T08:09:20Z | Duration: 80 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] OpenAI: Some private plugin skills may not load in ChatGPT</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01M9XP3AVEKE64AMNNWTR9T4TC</guid>
-      <description>Status: resolved | Created: 2026-12-15T20:25:28Z | Duration: 632 min.</description>
     </item>
   </channel>
 </rss>
