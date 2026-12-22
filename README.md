@@ -17,7 +17,7 @@ Automated status tracker, 30-day uptime estimator, and multi-provider fallback p
 
 - **Zero-Dependency Python ETL (`src/`):** Pure Python 3.10+ standard library with adapters for Statuspage v2 JSON, Google Cloud `incidents.json`, and RSS/Atom feeds. Calculates 30-day estimated uptime, daily incident activity, idempotent same-day changelog merging, and exports JSON, CSV, RSS 2.0 (`feed.xml`), and offline `bootstrap.js`.
 - **Fallback & Redundancy Planner (`docs/planner.js`):** 100% client-side calculator for combined availability `1 - (1 - U1)*(1 - U2)` and 30-day simultaneous incident overlap, with Markdown export and shareable URLs.
-- **Bilingual `EN | ES` + MP206 Dark/Light Theme:** Modular JS without bundlers (`i18n.js`, `charts.js`, `planner.js`, `app.js`) and cross-links to [LLM Pricing Radar](https://jdombriz.github.io/llm-pricing-radar/), [AI Deprecation Radar](https://jdombriz.github.io/ai-deprecation-radar/), and [AI Atlas](https://jdombriz.github.io/ai-atlas/).
+- **Bilingual `EN | ES` + MP206 Dark/Light Theme:** Modular JS without bundlers (`i18n.js`, `charts.js`, `planner.js`, `app.js`) and cross-links to [LLM Pricing Radar](https://jdombriz.github.io/llm-pricing-radar/), [AI Deprecation Radar](https://jdombriz.github.io/ai-deprecation-radar/), [AI News Radar](https://jdombriz.github.io/ai-news-radar/), and [AI Atlas](https://jdombriz.github.io/ai-atlas/).
 
 ## Open Data & RSS Endpoints
 
