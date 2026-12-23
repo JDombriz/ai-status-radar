@@ -4,12 +4,12 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-23T06:56:16Z</lastBuildDate>
+    <lastBuildDate>2026-12-23T15:52:57Z</lastBuildDate>
     <item>
       <title>[MINOR] Cloudflare: Increased latency and cache purge delays in London, UK</title>
       <link>https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw</link>
       <guid isPermaLink="false">cloudflare::hbkppuwxmyjw</guid>
-      <description>Status: monitoring | Created: 2026-12-23T03:12:47Z | Duration: 223 min.</description>
+      <description>Status: resolved | Created: 2026-12-23T03:12:47Z | Duration: 257 min.</description>
     </item>
     <item>
       <title>[MINOR] Cloudflare: Durable Objects and Downstream Service Errors in Western North America</title>
