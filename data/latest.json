@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-23T00:19:25Z",
+    "updated_at": "2026-12-23T06:56:16Z",
     "date": "2026-12-23",
     "total_providers": 12,
     "providers_ok": 12,
@@ -8,9 +8,10 @@
     "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 1,
+    "active_incidents_count": 2,
     "incidents_30d_total": 130,
-    "avg_uptime_30d_pct": 94.763
+    "avg_uptime_30d_pct": 99.124,
+    "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
     {
@@ -18,6 +19,7 @@
       "slug": "openai",
       "category": "ai_api",
       "adapter": "statuspage_v2",
+      "telemetry_scope": "full_30d",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "operational",
@@ -28,8 +30,9 @@
       "active_incidents_count": 0,
       "incidents_30d": 25,
       "major_incidents_30d": 2,
-      "downtime_minutes_30d": 6639,
-      "uptime_30d_pct": 84.632,
+      "incident_minutes_30d": 6168,
+      "downtime_minutes_30d": 1176,
+      "uptime_30d_pct": 97.279,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -53,6 +56,7 @@
       "slug": "anthropic",
       "category": "ai_api",
       "adapter": "statuspage_v2",
+      "telemetry_scope": "full_30d",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "operational",
@@ -63,8 +67,9 @@
       "active_incidents_count": 0,
       "incidents_30d": 11,
       "major_incidents_30d": 7,
-      "downtime_minutes_30d": 3240,
-      "uptime_30d_pct": 92.5,
+      "incident_minutes_30d": 3213,
+      "downtime_minutes_30d": 1005,
+      "uptime_30d_pct": 97.674,
       "incident_days_30d": [
         "2026-11-23",
         "2026-11-24",
@@ -83,6 +88,7 @@
       "slug": "groq",
       "category": "ai_api",
       "adapter": "statuspage_v2",
+      "telemetry_scope": "full_30d",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "operational",
@@ -93,6 +99,7 @@
       "active_incidents_count": 0,
       "incidents_30d": 0,
       "major_incidents_30d": 0,
+      "incident_minutes_30d": 0,
       "downtime_minutes_30d": 0,
       "uptime_30d_pct": 100.0,
       "incident_days_30d": []
@@ -102,6 +109,7 @@
       "slug": "huggingface",
       "category": "ai_api",
       "adapter": "rss_atom",
+      "telemetry_scope": "active_feed_only",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "operational",
@@ -112,6 +120,7 @@
       "active_incidents_count": 0,
       "incidents_30d": 0,
       "major_incidents_30d": 0,
+      "incident_minutes_30d": 0,
       "downtime_minutes_30d": 0,
       "uptime_30d_pct": 100.0,
       "incident_days_30d": []
@@ -121,6 +130,7 @@
       "slug": "perplexity",
       "category": "ai_api",
       "adapter": "statuspage_v2",
+      "telemetry_scope": "full_30d",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "operational",
@@ -131,6 +141,7 @@
       "active_incidents_count": 0,
       "incidents_30d": 2,
       "major_incidents_30d": 0,
+      "incident_minutes_30d": 0,
       "downtime_minutes_30d": 0,
       "uptime_30d_pct": 100.0,
       "incident_days_30d": [
@@ -142,6 +153,7 @@
       "slug": "google-cloud",
       "category": "cloud_ai",
       "adapter": "gcp_json",
+      "telemetry_scope": "full_30d",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "operational",
@@ -152,6 +164,7 @@
       "active_incidents_count": 0,
       "incidents_30d": 0,
       "major_incidents_30d": 0,
+      "incident_minutes_30d": 0,
       "downtime_minutes_30d": 0,
       "uptime_30d_pct": 100.0,
       "incident_days_30d": []
@@ -161,6 +174,7 @@
       "slug": "aws-bedrock",
       "category": "cloud_ai",
       "adapter": "rss_atom",
+      "telemetry_scope": "active_feed_only",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "operational",
@@ -171,6 +185,7 @@
       "active_incidents_count": 0,
       "incidents_30d": 0,
       "major_incidents_30d": 0,
+      "incident_minutes_30d": 0,
       "downtime_minutes_30d": 0,
       "uptime_30d_pct": 100.0,
       "incident_days_30d": []
@@ -180,6 +195,7 @@
       "slug": "azure",
       "category": "cloud_ai",
       "adapter": "rss_atom",
+      "telemetry_scope": "active_feed_only",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "operational",
@@ -190,6 +206,7 @@
       "active_incidents_count": 0,
       "incidents_30d": 0,
       "major_incidents_30d": 0,
+      "incident_minutes_30d": 0,
       "downtime_minutes_30d": 0,
       "uptime_30d_pct": 100.0,
       "incident_days_30d": []
@@ -199,6 +216,7 @@
       "slug": "vercel",
       "category": "dev_infra",
       "adapter": "statuspage_v2",
+      "telemetry_scope": "full_30d",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "operational",
@@ -209,8 +227,9 @@
       "active_incidents_count": 0,
       "incidents_30d": 6,
       "major_incidents_30d": 3,
-      "downtime_minutes_30d": 335,
-      "uptime_30d_pct": 99.225,
+      "incident_minutes_30d": 336,
+      "downtime_minutes_30d": 162,
+      "uptime_30d_pct": 99.625,
       "incident_days_30d": [
         "2026-11-24",
         "2026-12-01",
@@ -225,6 +244,7 @@
       "slug": "supabase",
       "category": "dev_infra",
       "adapter": "statuspage_v2",
+      "telemetry_scope": "full_30d",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "operational",
@@ -235,8 +255,9 @@
       "active_incidents_count": 0,
       "incidents_30d": 13,
       "major_incidents_30d": 2,
-      "downtime_minutes_30d": 3587,
-      "uptime_30d_pct": 91.697,
+      "incident_minutes_30d": 3392,
+      "downtime_minutes_30d": 591,
+      "uptime_30d_pct": 98.632,
       "incident_days_30d": [
         "2026-11-23",
         "2026-11-26",
@@ -253,18 +274,20 @@
       "slug": "cloudflare",
       "category": "dev_infra",
       "adapter": "statuspage_v2",
+      "telemetry_scope": "full_30d",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "degraded",
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 480,
-      "components_degraded": 54,
-      "active_incidents_count": 1,
+      "components_degraded": 52,
+      "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
-      "downtime_minutes_30d": 12108,
-      "uptime_30d_pct": 71.972,
+      "incident_minutes_30d": 10060,
+      "downtime_minutes_30d": 1006,
+      "uptime_30d_pct": 97.671,
       "incident_days_30d": [
         "2026-12-02",
         "2026-12-03",
@@ -284,7 +307,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ]
     },
     {
@@ -292,6 +316,7 @@
       "slug": "github",
       "category": "dev_infra",
       "adapter": "statuspage_v2",
+      "telemetry_scope": "full_30d",
       "fetch_ok": true,
       "fetch_error": null,
       "status": "operational",
@@ -302,8 +327,9 @@
       "active_incidents_count": 0,
       "incidents_30d": 23,
       "major_incidents_30d": 8,
-      "downtime_minutes_30d": 1238,
-      "uptime_30d_pct": 97.134,
+      "incident_minutes_30d": 1247,
+      "downtime_minutes_30d": 604,
+      "uptime_30d_pct": 98.602,
       "incident_days_30d": [
         "2026-11-24",
         "2026-11-25",
@@ -323,6 +349,45 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare::hbkppuwxmyjw",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Increased latency and cache purge delays in London, UK",
+      "impact": "minor",
+      "status": "monitoring",
+      "created_at": "2026-12-23T03:12:47Z",
+      "resolved_at": null,
+      "duration_minutes": 223,
+      "url": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw",
+      "affected_components": [
+        "CDN/Cache",
+        "CDN Cache Purge",
+        "London, United Kingdom - (LHR)"
+      ]
+    },
+    {
+      "id": "cloudflare::h3h17rt2ph5g",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Durable Objects and Downstream Service Errors in Western North America",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-23T02:02:42Z",
+      "resolved_at": "2026-12-23T02:43:37Z",
+      "duration_minutes": 40,
+      "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+      "affected_components": [
+        "Durable Objects",
+        "AI Search",
+        "Artifacts",
+        "Containers",
+        "D1",
+        "Workers Assets"
+      ]
+    },
     {
       "id": "supabase::01MAFX82HQ07TBWW25NMMNW6B4",
       "provider": "Supabase",
@@ -1369,8 +1434,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
       "affected_components": [
         "Durable Objects",
-        "Artifacts",
         "AI Search",
+        "Artifacts",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1852,25 +1917,6 @@
       ]
     },
     {
-      "id": "cloudflare::wmdkamb5j18j",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-03T11:12:01Z",
-      "resolved_at": "2026-12-03T12:28:26Z",
-      "duration_minutes": 76,
-      "url": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j",
-      "affected_components": [
-        "Cloudflare One Client",
-        "Cloudflare WAN",
-        "Cloudflare One Appliance",
-        "Tunnel"
-      ]
-    },
-    {
       "id": "github::fz3np48rbd0h",
       "provider": "GitHub",
       "provider_slug": "github",
@@ -1948,22 +1994,6 @@
       "duration_minutes": 297,
       "url": "https://status.supabase.com",
       "affected_components": []
-    },
-    {
-      "id": "cloudflare::nebo0t3d5ylv",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Network Performance Issues in Istanbul, Turkey",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-02T06:52:47Z",
-      "resolved_at": "2026-12-02T09:01:12Z",
-      "duration_minutes": 128,
-      "url": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv",
-      "affected_components": [
-        "Istanbul, Turkey - (IST)"
-      ]
     },
     {
       "id": "anthropic::fm226sc92blq",
@@ -3470,6 +3500,22 @@
       ]
     },
     {
+      "id": "google-cloud::Xs2XTHzAVC9YnafnPyzj",
+      "provider": "Google Cloud / Vertex AI",
+      "provider_slug": "google-cloud",
+      "category": "cloud_ai",
+      "title": "Multiple services were experiencing issues in the europe-west2 region.",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-10-20T06:00:00Z",
+      "resolved_at": "2026-10-20T12:08:00Z",
+      "duration_minutes": 368,
+      "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj",
+      "affected_components": [
+        "Multiple Products"
+      ]
+    },
+    {
       "id": "groq::01M4RNBH8R850TCY7FTW0VBJ1T",
       "provider": "Groq",
       "provider_slug": "groq",
@@ -3876,16 +3922,16 @@
     {
       "date": "2026-12-02",
       "critical_major": 1,
-      "minor": 7,
+      "minor": 6,
       "other": 0,
-      "total": 8
+      "total": 7
     },
     {
       "date": "2026-12-03",
       "critical_major": 1,
-      "minor": 3,
+      "minor": 2,
       "other": 1,
-      "total": 5
+      "total": 4
     },
     {
       "date": "2026-12-04",
@@ -4023,9 +4069,9 @@
     {
       "date": "2026-12-23",
       "critical_major": 0,
-      "minor": 0,
+      "minor": 2,
       "other": 0,
-      "total": 0
+      "total": 2
     }
   ]
 }

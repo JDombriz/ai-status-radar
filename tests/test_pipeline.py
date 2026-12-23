@@ -106,11 +106,48 @@ class TestNormalizeStatus(unittest.TestCase):
         self.assertEqual(res["summary"]["total_providers"], 3)
         self.assertEqual(res["summary"]["degraded_count"], 1)
         self.assertEqual(res["summary"]["operational_count"], 2)
-        self.assertEqual(provs["openai"]["downtime_minutes_30d"], 120)
+        self.assertEqual(provs["openai"]["downtime_minutes_30d"], 12)
+        self.assertEqual(provs["openai"]["incident_minutes_30d"], 120)
         self.assertLess(provs["openai"]["uptime_30d_pct"], 100.0)
         self.assertEqual(provs["google-cloud"]["incidents_30d"], 1)  # Cloud DNS filtered out
         self.assertEqual(provs["aws-bedrock"]["status"], "operational")
+        self.assertEqual(provs["aws-bedrock"]["telemetry_scope"], "active_feed_only")
+        self.assertEqual(provs["openai"]["telemetry_scope"], "full_30d")
+        self.assertEqual(res["summary"]["uptime_methodology"], "severity_weighted_merged_30d")
         self.assertEqual(len(res["daily_counts_30d"]), 30)
+
+    def test_overlapping_and_weighted_minor_uptime(self) -> None:
+        fixed_now = datetime(2026, 12, 23, 6, 0, tzinfo=timezone.utc)
+        fetched = [
+            {
+                "provider": {
+                    "name": "Cloudflare",
+                    "slug": "cloudflare",
+                    "category": "dev_infra",
+                    "adapter": "statuspage_v2",
+                    "status_page_url": "https://www.cloudflarestatus.com",
+                },
+                "fetch_ok": True,
+                "fetch_error": None,
+                "summary": {"status": {"indicator": "none", "description": "All Systems Operational"}, "components": []},
+                "incidents": [
+                    # Two overlapping 600-min minor incidents (span = 900 min total, not 1200)
+                    {"id": "m1", "name": "POP A latency", "impact": "minor", "status": "resolved", "created_at": "2026-12-20T00:00:00Z", "resolved_at": "2026-12-20T10:00:00Z"},
+                    {"id": "m2", "name": "POP B latency", "impact": "minor", "status": "resolved", "created_at": "2026-12-20T05:00:00Z", "resolved_at": "2026-12-20T15:00:00Z"},
+                    # One 200-min major overlapping m2 for 100 min (200m major @ 0.5 + 800m remaining minor @ 0.1 = 180m weighted)
+                    {"id": "maj1", "name": "API errors", "impact": "major", "status": "resolved", "created_at": "2026-12-20T13:20:00Z", "resolved_at": "2026-12-20T16:40:00Z"},
+                    # Zero-weight incidents
+                    {"id": "n1", "name": "Notice", "impact": "none", "status": "resolved", "created_at": "2026-12-21T00:00:00Z", "resolved_at": "2026-12-21T10:00:00Z"},
+                    {"id": "mt1", "name": "Maintenance", "impact": "maintenance", "status": "resolved", "created_at": "2026-12-21T12:00:00Z", "resolved_at": "2026-12-21T14:00:00Z"},
+                ],
+            }
+        ]
+        res = normalize_status_data(fetched, now=fixed_now)
+        cf = res["providers"][0]
+        self.assertEqual(cf["incident_minutes_30d"], 1000)  # 00:00 -> 16:40
+        self.assertEqual(cf["downtime_minutes_30d"], 180)   # 200*0.5 + 800*0.1
+        self.assertGreater(cf["uptime_30d_pct"], 99.5)
+        self.assertEqual(res["summary"]["uptime_methodology"], "severity_weighted_merged_30d")
 
 
 class TestDiffAndBuildSite(unittest.TestCase):

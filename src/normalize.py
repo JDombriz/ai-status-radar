@@ -7,7 +7,10 @@ from email.utils import parsedate_to_datetime
 from typing import Any
 
 MINUTES_30D = 30 * 24 * 60  # 43,200 minutes
-AI_KEYWORDS = ("vertex", "gemini", "ai platform", "generative", "tpu", "gpu", "ml engine", "cloud run", "compute")
+AI_KEYWORDS = (
+    "vertex", "gemini", "ai platform", "generative", "tpu", "gpu",
+    "ml engine", "cloud run", "compute", "multiple products",
+)
 
 
 def parse_dt(value: Any) -> datetime | None:
@@ -62,6 +65,50 @@ def _calc_duration_minutes(created: datetime, resolved: datetime | None, now_dt:
     mins = max(1, int((end_dt - created).total_seconds() // 60))
     # Cap single incident contribution to 24h to avoid stale unclosed tickets skewing 30d uptime
     return min(mins, 1440)
+
+
+def _merge_intervals(intervals: list[tuple[datetime, datetime]]) -> list[tuple[datetime, datetime]]:
+    if not intervals:
+        return []
+    ordered = sorted(intervals, key=lambda iv: iv[0])
+    merged = [ordered[0]]
+    for start, end in ordered[1:]:
+        prev_start, prev_end = merged[-1]
+        if start <= prev_end:
+            merged[-1] = (prev_start, max(prev_end, end))
+        else:
+            merged.append((start, end))
+    return merged
+
+
+def _subtract_intervals(
+    base: list[tuple[datetime, datetime]],
+    exclude: list[tuple[datetime, datetime]],
+) -> list[tuple[datetime, datetime]]:
+    if not base or not exclude:
+        return base
+    result: list[tuple[datetime, datetime]] = []
+    for b_start, b_end in base:
+        segs = [(b_start, b_end)]
+        for e_start, e_end in exclude:
+            next_segs: list[tuple[datetime, datetime]] = []
+            for s, e in segs:
+                if e_end <= s or e_start >= e:
+                    next_segs.append((s, e))
+                else:
+                    if s < e_start:
+                        next_segs.append((s, e_start))
+                    if e_end < e:
+                        next_segs.append((e_end, e))
+            segs = next_segs
+            if not segs:
+                break
+        result.extend(segs)
+    return result
+
+
+def _intervals_minutes(intervals: list[tuple[datetime, datetime]]) -> float:
+    return sum(max(0.0, (e - s).total_seconds() / 60.0) for s, e in intervals)
 
 
 def normalize_status_data(
@@ -211,10 +258,46 @@ def normalize_status_data(
 
         inc_30d = [i for i in prov_incidents if parse_dt(i["created_at"]) >= cutoff_30d]
         major_30d = [i for i in inc_30d if i["impact"] in ("major", "critical")]
-        downtime_min = min(MINUTES_30D, sum(i["duration_minutes"] for i in inc_30d))
-        uptime_pct = round(max(0.0, 100.0 - (downtime_min / MINUTES_30D) * 100.0), 3)
+
+        crit_raw: list[tuple[datetime, datetime]] = []
+        major_raw: list[tuple[datetime, datetime]] = []
+        minor_raw: list[tuple[datetime, datetime]] = []
+        for inc_item in inc_30d:
+            imp = inc_item["impact"]
+            if imp in ("none", "maintenance"):
+                continue
+            c_dt = parse_dt(inc_item["created_at"])
+            if not c_dt:
+                continue
+            r_dt = parse_dt(inc_item["resolved_at"]) or now_dt
+            capped_end = min(r_dt, c_dt + timedelta(minutes=1440), now_dt)
+            iv_start = max(c_dt, cutoff_30d)
+            iv_end = max(iv_start + timedelta(minutes=1), capped_end)
+            if imp == "critical":
+                crit_raw.append((iv_start, iv_end))
+            elif imp == "major":
+                major_raw.append((iv_start, iv_end))
+            else:
+                minor_raw.append((iv_start, iv_end))
+
+        crit_ivs = _merge_intervals(crit_raw)
+        major_ivs = _subtract_intervals(_merge_intervals(major_raw), crit_ivs)
+        higher_ivs = _merge_intervals(crit_ivs + major_ivs)
+        minor_ivs = _subtract_intervals(_merge_intervals(minor_raw), higher_ivs)
+
+        incident_minutes_30d = int(round(_intervals_minutes(_merge_intervals(crit_ivs + major_ivs + minor_ivs))))
+        weighted_min_float = (
+            1.0 * _intervals_minutes(crit_ivs)
+            + 0.5 * _intervals_minutes(major_ivs)
+            + 0.1 * _intervals_minutes(minor_ivs)
+        )
+        downtime_min = min(MINUTES_30D, int(round(weighted_min_float)))
+        if weighted_min_float > 0 and downtime_min == 0:
+            downtime_min = 1
+        uptime_pct = round(max(0.0, 100.0 - (min(float(MINUTES_30D), weighted_min_float) / MINUTES_30D) * 100.0), 3)
         inc_days = sorted({i["created_at"][:10] for i in inc_30d})
         active_inc_count = sum(1 for i in prov_incidents if i["status"] != "resolved")
+        telemetry_scope = "active_feed_only" if adapter == "rss_atom" else "full_30d"
 
         providers_out.append(
             {
@@ -222,6 +305,7 @@ def normalize_status_data(
                 "slug": slug,
                 "category": category,
                 "adapter": adapter,
+                "telemetry_scope": telemetry_scope,
                 "fetch_ok": fetch_ok,
                 "fetch_error": fetch_error,
                 "status": cur_status,
@@ -232,6 +316,7 @@ def normalize_status_data(
                 "active_incidents_count": active_inc_count,
                 "incidents_30d": len(inc_30d),
                 "major_incidents_30d": len(major_30d),
+                "incident_minutes_30d": incident_minutes_30d,
                 "downtime_minutes_30d": downtime_min,
                 "uptime_30d_pct": uptime_pct,
                 "incident_days_30d": inc_days,
@@ -274,6 +359,7 @@ def normalize_status_data(
         "active_incidents_count": sum(1 for i in incidents_out if i["status"] != "resolved"),
         "incidents_30d_total": sum(p["incidents_30d"] for p in providers_out),
         "avg_uptime_30d_pct": avg_uptime,
+        "uptime_methodology": "severity_weighted_merged_30d",
     }
 
     return {

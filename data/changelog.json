@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-23",
-    "updated_at": "2026-12-23T00:19:25Z",
+    "updated_at": "2026-12-23T06:56:16Z",
     "is_baseline": false,
     "status_changes": [],
     "new_incidents": [
@@ -9,6 +9,24 @@
         "id": "cloudflare::ajr2y78eq34b",
         "provider": "Cloudflare",
         "title": "Cloudflare Email Sending Setup Issues",
+        "impact": "minor"
+      },
+      {
+        "id": "cloudflare::h3h17rt2ph5g",
+        "provider": "Cloudflare",
+        "title": "Durable Objects and Downstream Service Errors in Western North America",
+        "impact": "minor"
+      },
+      {
+        "id": "cloudflare::hbkppuwxmyjw",
+        "provider": "Cloudflare",
+        "title": "Increased latency and cache purge delays in London, UK",
+        "impact": "minor"
+      },
+      {
+        "id": "google-cloud::Xs2XTHzAVC9YnafnPyzj",
+        "provider": "Google Cloud / Vertex AI",
+        "title": "Multiple services were experiencing issues in the europe-west2 region.",
         "impact": "minor"
       },
       {
@@ -21,7 +39,7 @@
     "resolved_incidents": [],
     "stats": {
       "status_changes_count": 0,
-      "new_incidents_count": 2,
+      "new_incidents_count": 5,
       "resolved_incidents_count": 0
     }
   },
