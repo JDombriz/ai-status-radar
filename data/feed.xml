@@ -4,7 +4,13 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-23T15:52:57Z</lastBuildDate>
+    <lastBuildDate>2026-12-23T21:24:24Z</lastBuildDate>
+    <item>
+      <title>[NONE] Cloudflare: AI Gateway TypeSafe Jev models returning 503 errors</title>
+      <link>https://www.cloudflarestatus.com/incidents/k05f87xs977v</link>
+      <guid isPermaLink="false">cloudflare::k05f87xs977v</guid>
+      <description>Status: resolved | Created: 2026-12-23T18:45:59Z | Duration: 0 min.</description>
+    </item>
     <item>
       <title>[MINOR] Cloudflare: Increased latency and cache purge delays in London, UK</title>
       <link>https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw</link>
@@ -178,12 +184,6 @@
       <link>https://stspg.io/bnq8nqh1cvg9</link>
       <guid isPermaLink="false">github::0vblkkm11jp4</guid>
       <description>Status: resolved | Created: 2026-12-17T16:00:00Z | Duration: 0 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Network Performance Issues in Asia Pacific</title>
-      <link>https://www.cloudflarestatus.com/incidents/yjleq6nkou95</link>
-      <guid isPermaLink="false">cloudflare::yjleq6nkou95</guid>
-      <description>Status: resolved | Created: 2026-12-17T12:29:27Z | Duration: 1016 min.</description>
     </item>
   </channel>
 </rss>

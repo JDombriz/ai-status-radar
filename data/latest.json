@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-23T15:52:57Z",
+    "updated_at": "2026-12-23T21:24:24Z",
     "date": "2026-12-23",
     "total_providers": 12,
     "providers_ok": 12,
@@ -280,7 +280,7 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 480,
-      "components_degraded": 55,
+      "components_degraded": 54,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
@@ -349,6 +349,20 @@
   ],
   "incidents": [
     {
+      "id": "cloudflare::k05f87xs977v",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "AI Gateway TypeSafe Jev models returning 503 errors",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-23T18:45:59Z",
+      "resolved_at": "2026-12-23T18:08:00Z",
+      "duration_minutes": 0,
+      "url": "https://www.cloudflarestatus.com/incidents/k05f87xs977v",
+      "affected_components": []
+    },
+    {
       "id": "cloudflare::hbkppuwxmyjw",
       "provider": "Cloudflare",
       "provider_slug": "cloudflare",
@@ -380,8 +394,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
       "affected_components": [
         "Durable Objects",
-        "AI Search",
         "Artifacts",
+        "AI Search",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1864,22 +1878,6 @@
       "url": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6",
       "affected_components": [
         "Workers"
-      ]
-    },
-    {
-      "id": "cloudflare::pjdo8v7olx8x",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Elevated R2 and Stream Error Rates in Tel Aviv",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-12-03T19:46:32Z",
-      "resolved_at": "2026-12-03T19:05:00Z",
-      "duration_minutes": 0,
-      "url": "https://www.cloudflarestatus.com/incidents/pjdo8v7olx8x",
-      "affected_components": [
-        "R2"
       ]
     },
     {
@@ -3845,20 +3843,6 @@
       "duration_minutes": 30,
       "url": "https://status.huggingface.co/incident/1073772",
       "affected_components": []
-    },
-    {
-      "id": "huggingface::https://status.huggingface.co/incident/1073772#68c94b5c2e835997ef73779205147ccd9c8001b6fa842999c18f21f51ff06b1a",
-      "provider": "Hugging Face",
-      "provider_slug": "huggingface",
-      "category": "ai_api",
-      "title": "Some GPU Jobs and Spaces failing to start",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-09-24T18:00:00Z",
-      "resolved_at": "2026-09-24T18:00:00Z",
-      "duration_minutes": 30,
-      "url": "https://status.huggingface.co/incident/1073772",
-      "affected_components": []
     }
   ],
   "daily_counts_30d": [
@@ -3929,8 +3913,8 @@
       "date": "2026-12-03",
       "critical_major": 1,
       "minor": 2,
-      "other": 1,
-      "total": 4
+      "other": 0,
+      "total": 3
     },
     {
       "date": "2026-12-04",
@@ -4069,8 +4053,8 @@
       "date": "2026-12-23",
       "critical_major": 0,
       "minor": 2,
-      "other": 0,
-      "total": 2
+      "other": 1,
+      "total": 3
     }
   ]
 }
