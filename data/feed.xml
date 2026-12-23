@@ -4,7 +4,19 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-22T19:06:53Z</lastBuildDate>
+    <lastBuildDate>2026-12-23T00:19:25Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Supabase: Errors while connecting to projects in eu-west-1 on 21 December</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01MAFX82HQ07TBWW25NMMNW6B4</guid>
+      <description>Status: resolved | Created: 2026-12-22T22:16:43Z | Duration: 1 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: Cloudflare Email Sending Setup Issues</title>
+      <link>https://www.cloudflarestatus.com/incidents/ajr2y78eq34b</link>
+      <guid isPermaLink="false">cloudflare::ajr2y78eq34b</guid>
+      <description>Status: resolved | Created: 2026-12-22T21:01:56Z | Duration: 65 min.</description>
+    </item>
     <item>
       <title>[CRITICAL] GitHub: Missing Code Scanning/Quality runs on some PRs</title>
       <link>https://stspg.io/zcn5640kpqlf</link>
@@ -172,18 +184,6 @@
       <link>https://stspg.io/hg6l0hwynzn8</link>
       <guid isPermaLink="false">github::d3qyz0m9fr1n</guid>
       <description>Status: resolved | Created: 2026-12-16T21:05:45Z | Duration: 42 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Elevated write errors for R2 Object Storage</title>
-      <link>https://www.cloudflarestatus.com/incidents/p99730j8ttvg</link>
-      <guid isPermaLink="false">cloudflare::p99730j8ttvg</guid>
-      <description>Status: resolved | Created: 2026-12-16T18:10:34Z | Duration: 95 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Magic Transit packet loss in São Paulo</title>
-      <link>https://www.cloudflarestatus.com/incidents/228mnyxy3xlo</link>
-      <guid isPermaLink="false">cloudflare::228mnyxy3xlo</guid>
-      <description>Status: resolved | Created: 2026-12-16T16:20:39Z | Duration: 111 min.</description>
     </item>
   </channel>
 </rss>

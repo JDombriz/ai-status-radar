@@ -1,7 +1,7 @@
 {
   "summary": {
-    "updated_at": "2026-12-22T19:06:53Z",
-    "date": "2026-12-22",
+    "updated_at": "2026-12-23T00:19:25Z",
+    "date": "2026-12-23",
     "total_providers": 12,
     "providers_ok": 12,
     "operational_count": 11,
@@ -9,8 +9,8 @@
     "outage_count": 0,
     "unknown_count": 0,
     "active_incidents_count": 1,
-    "incidents_30d_total": 129,
-    "avg_uptime_30d_pct": 94.776
+    "incidents_30d_total": 130,
+    "avg_uptime_30d_pct": 94.763
   },
   "providers": [
     {
@@ -233,10 +233,10 @@
       "components_total": 189,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 12,
+      "incidents_30d": 13,
       "major_incidents_30d": 2,
-      "downtime_minutes_30d": 3586,
-      "uptime_30d_pct": 91.699,
+      "downtime_minutes_30d": 3587,
+      "uptime_30d_pct": 91.697,
       "incident_days_30d": [
         "2026-11-23",
         "2026-11-26",
@@ -263,8 +263,8 @@
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
-      "downtime_minutes_30d": 12044,
-      "uptime_30d_pct": 72.12,
+      "downtime_minutes_30d": 12108,
+      "uptime_30d_pct": 71.972,
       "incident_days_30d": [
         "2026-12-02",
         "2026-12-03",
@@ -283,7 +283,8 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     {
@@ -322,6 +323,36 @@
     }
   ],
   "incidents": [
+    {
+      "id": "supabase::01MAFX82HQ07TBWW25NMMNW6B4",
+      "provider": "Supabase",
+      "provider_slug": "supabase",
+      "category": "dev_infra",
+      "title": "Errors while connecting to projects in eu-west-1 on 21 December",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-22T22:16:43Z",
+      "resolved_at": "2026-12-21T04:30:00Z",
+      "duration_minutes": 1,
+      "url": "https://status.supabase.com",
+      "affected_components": []
+    },
+    {
+      "id": "cloudflare::ajr2y78eq34b",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Cloudflare Email Sending Setup Issues",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-22T21:01:56Z",
+      "resolved_at": "2026-12-22T22:06:56Z",
+      "duration_minutes": 65,
+      "url": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b",
+      "affected_components": [
+        "Email Sending"
+      ]
+    },
     {
       "id": "github::m2td10j57zfm",
       "provider": "GitHub",
@@ -1338,8 +1369,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
       "affected_components": [
         "Durable Objects",
-        "AI Search",
         "Artifacts",
+        "AI Search",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1837,23 +1868,6 @@
         "Cloudflare WAN",
         "Cloudflare One Appliance",
         "Tunnel"
-      ]
-    },
-    {
-      "id": "cloudflare::8jwcgfoyvpej",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Cloudflare Pages and Workers Builds Outage",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-02T22:46:05Z",
-      "resolved_at": "2026-12-02T02:30:00Z",
-      "duration_minutes": 1,
-      "url": "https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej",
-      "affected_components": [
-        "Pages",
-        "Workers Builds"
       ]
     },
     {
@@ -3152,20 +3166,6 @@
       "affected_components": []
     },
     {
-      "id": "supabase::01M6JARR0HG39EDQ8VZEKV69M4",
-      "provider": "Supabase",
-      "provider_slug": "supabase",
-      "category": "dev_infra",
-      "title": "Intermittent errors on Supavisor Shared Pooler in us-east-2",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-04T03:48:42Z",
-      "resolved_at": "2026-11-04T04:17:32Z",
-      "duration_minutes": 28,
-      "url": "https://status.supabase.com",
-      "affected_components": []
-    },
-    {
       "id": "github::13b6lyl8d7bz",
       "provider": "GitHub",
       "provider_slug": "github",
@@ -3818,13 +3818,6 @@
   ],
   "daily_counts_30d": [
     {
-      "date": "2026-11-23",
-      "critical_major": 1,
-      "minor": 1,
-      "other": 1,
-      "total": 3
-    },
-    {
       "date": "2026-11-24",
       "critical_major": 3,
       "minor": 1,
@@ -3883,9 +3876,9 @@
     {
       "date": "2026-12-02",
       "critical_major": 1,
-      "minor": 8,
+      "minor": 7,
       "other": 0,
-      "total": 9
+      "total": 8
     },
     {
       "date": "2026-12-03",
@@ -4023,9 +4016,16 @@
     {
       "date": "2026-12-22",
       "critical_major": 1,
-      "minor": 0,
+      "minor": 2,
       "other": 1,
-      "total": 2
+      "total": 4
+    },
+    {
+      "date": "2026-12-23",
+      "critical_major": 0,
+      "minor": 0,
+      "other": 0,
+      "total": 0
     }
   ]
 }
