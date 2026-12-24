@@ -1,21 +1,33 @@
 [
   {
     "date": "2026-12-24",
-    "updated_at": "2026-12-24T02:45:24Z",
+    "updated_at": "2026-12-24T11:42:35Z",
     "is_baseline": false,
     "status_changes": [],
     "new_incidents": [
+      {
+        "id": "cloudflare::dhbos9v47xo3",
+        "provider": "Cloudflare",
+        "title": "Increased HTTP 522 Errors in Frankfurt, Germany",
+        "impact": "minor"
+      },
       {
         "id": "cloudflare::hv3mif375if3",
         "provider": "Cloudflare",
         "title": "Elevated errors when creating Workers with static assets",
         "impact": "minor"
+      },
+      {
+        "id": "cloudflare::pjzreomy4hq0",
+        "provider": "Cloudflare",
+        "title": "Network Performance Issues in Queretaro, Mexico",
+        "impact": "none"
       }
     ],
     "resolved_incidents": [],
     "stats": {
       "status_changes_count": 0,
-      "new_incidents_count": 1,
+      "new_incidents_count": 3,
       "resolved_incidents_count": 0
     }
   },

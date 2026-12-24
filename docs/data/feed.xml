@@ -4,7 +4,19 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-24T02:45:24Z</lastBuildDate>
+    <lastBuildDate>2026-12-24T11:42:35Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Cloudflare: Increased HTTP 522 Errors in Frankfurt, Germany</title>
+      <link>https://www.cloudflarestatus.com/incidents/dhbos9v47xo3</link>
+      <guid isPermaLink="false">cloudflare::dhbos9v47xo3</guid>
+      <description>Status: resolved | Created: 2026-12-24T09:28:05Z | Duration: 36 min.</description>
+    </item>
+    <item>
+      <title>[NONE] Cloudflare: Network Performance Issues in Queretaro, Mexico</title>
+      <link>https://www.cloudflarestatus.com/incidents/pjzreomy4hq0</link>
+      <guid isPermaLink="false">cloudflare::pjzreomy4hq0</guid>
+      <description>Status: resolved | Created: 2026-12-24T06:56:02Z | Duration: 0 min.</description>
+    </item>
     <item>
       <title>[MINOR] Cloudflare: Elevated errors when creating Workers with static assets</title>
       <link>https://www.cloudflarestatus.com/incidents/hv3mif375if3</link>
@@ -172,18 +184,6 @@
       <link>https://status.supabase.com</link>
       <guid isPermaLink="false">supabase::01MA2MY02WW2GZ7M24PQFCYJSC</guid>
       <description>Status: resolved | Created: 2026-12-17T18:41:16Z | Duration: 510 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Increased HTTP Response Times</title>
-      <link>https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5</link>
-      <guid isPermaLink="false">cloudflare::kd9clyqk8rp5</guid>
-      <description>Status: resolved | Created: 2026-12-17T17:15:05Z | Duration: 1437 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] OpenAI: Elevated errors with ChatGPT conversations</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01MA2FKGW2GF5JCKBP5WPB5PNC</guid>
-      <description>Status: resolved | Created: 2026-12-17T17:08:10Z | Duration: 77 min.</description>
     </item>
   </channel>
 </rss>

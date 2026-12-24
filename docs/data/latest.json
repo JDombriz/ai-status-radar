@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-24T02:45:24Z",
+    "updated_at": "2026-12-24T11:42:35Z",
     "date": "2026-12-24",
     "total_providers": 12,
     "providers_ok": 12,
@@ -10,7 +10,7 @@
     "unknown_count": 0,
     "active_incidents_count": 1,
     "incidents_30d_total": 126,
-    "avg_uptime_30d_pct": 99.321,
+    "avg_uptime_30d_pct": 99.327,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
@@ -278,16 +278,15 @@
       "status": "degraded",
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
-      "components_total": 480,
-      "components_degraded": 51,
+      "components_total": 481,
+      "components_degraded": 56,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
-      "incident_minutes_30d": 8706,
-      "downtime_minutes_30d": 871,
-      "uptime_30d_pct": 97.985,
+      "incident_minutes_30d": 8390,
+      "downtime_minutes_30d": 839,
+      "uptime_30d_pct": 98.058,
       "incident_days_30d": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -347,6 +346,38 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare::dhbos9v47xo3",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Increased HTTP 522 Errors in Frankfurt, Germany",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-24T09:28:05Z",
+      "resolved_at": "2026-12-24T10:04:55Z",
+      "duration_minutes": 36,
+      "url": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3",
+      "affected_components": [
+        "Network"
+      ]
+    },
+    {
+      "id": "cloudflare::pjzreomy4hq0",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Network Performance Issues in Queretaro, Mexico",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-24T06:56:02Z",
+      "resolved_at": "2026-12-23T21:18:00Z",
+      "duration_minutes": 0,
+      "url": "https://www.cloudflarestatus.com/incidents/pjzreomy4hq0",
+      "affected_components": [
+        "Queretaro, Mexico - (QRO)"
+      ]
+    },
     {
       "id": "cloudflare::hv3mif375if3",
       "provider": "Cloudflare",
@@ -1462,8 +1493,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
       "affected_components": [
         "Durable Objects",
-        "AI Search",
         "Artifacts",
+        "AI Search",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1877,39 +1908,6 @@
       "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8",
       "affected_components": [
         "Helsinki, Finland - (HEL)"
-      ]
-    },
-    {
-      "id": "cloudflare::d9zakjmbx6h6",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Issues with Sending Email on recent workers paid accounts",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-03T20:51:38Z",
-      "resolved_at": "2026-12-03T20:58:33Z",
-      "duration_minutes": 6,
-      "url": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6",
-      "affected_components": [
-        "Workers"
-      ]
-    },
-    {
-      "id": "cloudflare::ocom6bohjq7l",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Network Performance Issues in Dallas and Amsterdam",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-03T18:25:29Z",
-      "resolved_at": "2026-12-04T01:56:17Z",
-      "duration_minutes": 450,
-      "url": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l",
-      "affected_components": [
-        "Amsterdam, Netherlands - (AMS)",
-        "Dallas, United States - (DFW)"
       ]
     },
     {
@@ -3828,20 +3826,6 @@
       "duration_minutes": 30,
       "url": "https://status.huggingface.co/incident/1071500",
       "affected_components": []
-    },
-    {
-      "id": "huggingface::https://status.huggingface.co/incident/1073772#060a1e61b1efce922f88267950a5284cbd2f97bc4177d7f16d60c13d3434b07f",
-      "provider": "Hugging Face",
-      "provider_slug": "huggingface",
-      "category": "ai_api",
-      "title": "Some GPU Jobs and Spaces failing to start",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-09-25T09:57:00Z",
-      "resolved_at": "2026-09-25T09:57:00Z",
-      "duration_minutes": 30,
-      "url": "https://status.huggingface.co/incident/1073772",
-      "affected_components": []
     }
   ],
   "daily_counts_30d": [
@@ -3904,9 +3888,9 @@
     {
       "date": "2026-12-03",
       "critical_major": 1,
-      "minor": 2,
+      "minor": 0,
       "other": 0,
-      "total": 3
+      "total": 1
     },
     {
       "date": "2026-12-04",
@@ -4051,9 +4035,9 @@
     {
       "date": "2026-12-24",
       "critical_major": 0,
-      "minor": 1,
-      "other": 0,
-      "total": 1
+      "minor": 2,
+      "other": 1,
+      "total": 3
     }
   ]
 }
