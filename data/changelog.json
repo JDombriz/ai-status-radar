@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-24",
+    "updated_at": "2026-12-24T02:45:24Z",
+    "is_baseline": false,
+    "status_changes": [],
+    "new_incidents": [
+      {
+        "id": "cloudflare::hv3mif375if3",
+        "provider": "Cloudflare",
+        "title": "Elevated errors when creating Workers with static assets",
+        "impact": "minor"
+      }
+    ],
+    "resolved_incidents": [],
+    "stats": {
+      "status_changes_count": 0,
+      "new_incidents_count": 1,
+      "resolved_incidents_count": 0
+    }
+  },
+  {
     "date": "2026-12-23",
     "updated_at": "2026-12-23T21:24:24Z",
     "is_baseline": false,

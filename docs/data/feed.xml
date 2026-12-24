@@ -4,7 +4,13 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-23T21:24:24Z</lastBuildDate>
+    <lastBuildDate>2026-12-24T02:45:24Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Cloudflare: Elevated errors when creating Workers with static assets</title>
+      <link>https://www.cloudflarestatus.com/incidents/hv3mif375if3</link>
+      <guid isPermaLink="false">cloudflare::hv3mif375if3</guid>
+      <description>Status: resolved | Created: 2026-12-24T02:15:52Z | Duration: 20 min.</description>
+    </item>
     <item>
       <title>[NONE] Cloudflare: AI Gateway TypeSafe Jev models returning 503 errors</title>
       <link>https://www.cloudflarestatus.com/incidents/k05f87xs977v</link>
@@ -178,12 +184,6 @@
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01MA2FKGW2GF5JCKBP5WPB5PNC</guid>
       <description>Status: resolved | Created: 2026-12-17T17:08:10Z | Duration: 77 min.</description>
-    </item>
-    <item>
-      <title>[NONE] GitHub: Incident with GitHub Services</title>
-      <link>https://stspg.io/bnq8nqh1cvg9</link>
-      <guid isPermaLink="false">github::0vblkkm11jp4</guid>
-      <description>Status: resolved | Created: 2026-12-17T16:00:00Z | Duration: 0 min.</description>
     </item>
   </channel>
 </rss>

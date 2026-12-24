@@ -1,7 +1,7 @@
 {
   "summary": {
-    "updated_at": "2026-12-23T21:24:24Z",
-    "date": "2026-12-23",
+    "updated_at": "2026-12-24T02:45:24Z",
+    "date": "2026-12-24",
     "total_providers": 12,
     "providers_ok": 12,
     "operational_count": 11,
@@ -9,8 +9,8 @@
     "outage_count": 0,
     "unknown_count": 0,
     "active_incidents_count": 1,
-    "incidents_30d_total": 128,
-    "avg_uptime_30d_pct": 99.13,
+    "incidents_30d_total": 126,
+    "avg_uptime_30d_pct": 99.321,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
@@ -65,11 +65,11 @@
       "components_total": 9,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 10,
-      "major_incidents_30d": 6,
-      "incident_minutes_30d": 3135,
-      "downtime_minutes_30d": 966,
-      "uptime_30d_pct": 97.764,
+      "incidents_30d": 9,
+      "major_incidents_30d": 5,
+      "incident_minutes_30d": 1726,
+      "downtime_minutes_30d": 261,
+      "uptime_30d_pct": 99.395,
       "incident_days_30d": [
         "2026-11-24",
         "2026-11-25",
@@ -252,13 +252,12 @@
       "components_total": 189,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 12,
+      "incidents_30d": 11,
       "major_incidents_30d": 2,
-      "incident_minutes_30d": 3392,
-      "downtime_minutes_30d": 591,
-      "uptime_30d_pct": 98.632,
+      "incident_minutes_30d": 1952,
+      "downtime_minutes_30d": 447,
+      "uptime_30d_pct": 98.965,
       "incident_days_30d": [
-        "2026-11-23",
         "2026-11-26",
         "2026-12-01",
         "2026-12-02",
@@ -280,15 +279,14 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 480,
-      "components_degraded": 54,
+      "components_degraded": 51,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
-      "incident_minutes_30d": 10094,
-      "downtime_minutes_30d": 1009,
-      "uptime_30d_pct": 97.664,
+      "incident_minutes_30d": 8706,
+      "downtime_minutes_30d": 871,
+      "uptime_30d_pct": 97.985,
       "incident_days_30d": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
@@ -307,7 +305,8 @@
         "2026-12-19",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     {
@@ -348,6 +347,22 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare::hv3mif375if3",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Elevated errors when creating Workers with static assets",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-24T02:15:52Z",
+      "resolved_at": "2026-12-24T02:36:33Z",
+      "duration_minutes": 20,
+      "url": "https://www.cloudflarestatus.com/incidents/hv3mif375if3",
+      "affected_components": [
+        "Workers"
+      ]
+    },
     {
       "id": "cloudflare::k05f87xs977v",
       "provider": "Cloudflare",
@@ -394,8 +409,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
       "affected_components": [
         "Durable Objects",
-        "Artifacts",
         "AI Search",
+        "Artifacts",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1926,22 +1941,6 @@
       "duration_minutes": 42,
       "url": "https://stspg.io/y9p49lzj0f3f",
       "affected_components": []
-    },
-    {
-      "id": "cloudflare::90i6uc320kvj",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Network Performance Issues in Dallas–Fort Worth",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-02T18:57:36Z",
-      "resolved_at": "2026-12-03T19:11:51Z",
-      "duration_minutes": 1440,
-      "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj",
-      "affected_components": [
-        "Network"
-      ]
     },
     {
       "id": "github::121bhnw0ptrb",
@@ -3847,13 +3846,6 @@
   ],
   "daily_counts_30d": [
     {
-      "date": "2026-11-24",
-      "critical_major": 3,
-      "minor": 1,
-      "other": 0,
-      "total": 4
-    },
-    {
       "date": "2026-11-25",
       "critical_major": 2,
       "minor": 2,
@@ -3905,9 +3897,9 @@
     {
       "date": "2026-12-02",
       "critical_major": 1,
-      "minor": 6,
+      "minor": 5,
       "other": 0,
-      "total": 7
+      "total": 6
     },
     {
       "date": "2026-12-03",
@@ -4055,6 +4047,13 @@
       "minor": 2,
       "other": 1,
       "total": 3
+    },
+    {
+      "date": "2026-12-24",
+      "critical_major": 0,
+      "minor": 1,
+      "other": 0,
+      "total": 1
     }
   ]
 }
