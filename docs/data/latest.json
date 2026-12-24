@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-24T11:42:35Z",
+    "updated_at": "2026-12-24T18:56:50Z",
     "date": "2026-12-24",
     "total_providers": 12,
     "providers_ok": 12,
@@ -9,8 +9,8 @@
     "outage_count": 0,
     "unknown_count": 0,
     "active_incidents_count": 1,
-    "incidents_30d_total": 126,
-    "avg_uptime_30d_pct": 99.327,
+    "incidents_30d_total": 123,
+    "avg_uptime_30d_pct": 99.331,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
@@ -65,13 +65,12 @@
       "components_total": 9,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 9,
-      "major_incidents_30d": 5,
-      "incident_minutes_30d": 1726,
-      "downtime_minutes_30d": 261,
-      "uptime_30d_pct": 99.395,
+      "incidents_30d": 8,
+      "major_incidents_30d": 4,
+      "incident_minutes_30d": 1695,
+      "downtime_minutes_30d": 246,
+      "uptime_30d_pct": 99.431,
       "incident_days_30d": [
-        "2026-11-24",
         "2026-11-25",
         "2026-11-27",
         "2026-12-02",
@@ -224,13 +223,12 @@
       "components_total": 59,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 6,
-      "major_incidents_30d": 3,
-      "incident_minutes_30d": 336,
+      "incidents_30d": 5,
+      "major_incidents_30d": 2,
+      "incident_minutes_30d": 335,
       "downtime_minutes_30d": 162,
-      "uptime_30d_pct": 99.625,
+      "uptime_30d_pct": 99.626,
       "incident_days_30d": [
-        "2026-11-24",
         "2026-12-01",
         "2026-12-15",
         "2026-12-16",
@@ -279,7 +277,7 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 481,
-      "components_degraded": 56,
+      "components_degraded": 54,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
@@ -322,13 +320,12 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 23,
+      "incidents_30d": 22,
       "major_incidents_30d": 8,
-      "incident_minutes_30d": 1247,
-      "downtime_minutes_30d": 604,
-      "uptime_30d_pct": 98.602,
+      "incident_minutes_30d": 1217,
+      "downtime_minutes_30d": 601,
+      "uptime_30d_pct": 98.608,
       "incident_days_30d": [
-        "2026-11-24",
         "2026-11-25",
         "2026-11-29",
         "2026-12-01",
@@ -3798,34 +3795,6 @@
       "affected_components": [
         "Builds"
       ]
-    },
-    {
-      "id": "huggingface::https://status.huggingface.co/incident/1071500#850704e5e04f5c9ec0b9b45b4df29ad805705bce4605f35784afdc2facdeeeba",
-      "provider": "Hugging Face",
-      "provider_slug": "huggingface",
-      "category": "ai_api",
-      "title": "Slower downloads in the Asia-Pacific region",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-09-25T18:42:00Z",
-      "resolved_at": "2026-09-25T18:42:00Z",
-      "duration_minutes": 30,
-      "url": "https://status.huggingface.co/incident/1071500",
-      "affected_components": []
-    },
-    {
-      "id": "huggingface::https://status.huggingface.co/incident/1071500#e471a5187c63b7e5907a8870f7ed9e061a99e71a32132773299f582b2a575a9b",
-      "provider": "Hugging Face",
-      "provider_slug": "huggingface",
-      "category": "ai_api",
-      "title": "Slower downloads in the Asia-Pacific region",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-09-25T12:18:00Z",
-      "resolved_at": "2026-09-25T12:18:00Z",
-      "duration_minutes": 30,
-      "url": "https://status.huggingface.co/incident/1071500",
-      "affected_components": []
     }
   ],
   "daily_counts_30d": [
