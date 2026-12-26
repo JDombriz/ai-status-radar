@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-26",
+    "updated_at": "2026-12-26T02:26:05Z",
+    "is_baseline": false,
+    "status_changes": [],
+    "new_incidents": [],
+    "resolved_incidents": [],
+    "stats": {
+      "status_changes_count": 0,
+      "new_incidents_count": 0,
+      "resolved_incidents_count": 0
+    }
+  },
+  {
     "date": "2026-12-25",
     "updated_at": "2026-12-25T21:23:13Z",
     "is_baseline": false,
