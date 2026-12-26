@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-26T11:06:13Z",
+    "updated_at": "2026-12-26T17:44:46Z",
     "date": "2026-12-26",
     "total_providers": 12,
     "providers_ok": 12,
@@ -9,7 +9,7 @@
     "outage_count": 0,
     "unknown_count": 0,
     "active_incidents_count": 1,
-    "incidents_30d_total": 118,
+    "incidents_30d_total": 117,
     "avg_uptime_30d_pct": 99.356,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
@@ -249,13 +249,12 @@
       "components_total": 189,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 11,
+      "incidents_30d": 10,
       "major_incidents_30d": 2,
       "incident_minutes_30d": 1952,
       "downtime_minutes_30d": 447,
       "uptime_30d_pct": 98.965,
       "incident_days_30d": [
-        "2026-11-26",
         "2026-12-01",
         "2026-12-02",
         "2026-12-14",
@@ -276,7 +275,7 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 481,
-      "components_degraded": 52,
+      "components_degraded": 54,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
