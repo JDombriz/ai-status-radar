@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-26T17:44:46Z",
+    "updated_at": "2026-12-26T22:03:36Z",
     "date": "2026-12-26",
     "total_providers": 12,
     "providers_ok": 12,
@@ -8,7 +8,7 @@
     "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 1,
+    "active_incidents_count": 2,
     "incidents_30d_total": 117,
     "avg_uptime_30d_pct": 99.356,
     "uptime_methodology": "severity_weighted_merged_30d"
@@ -276,12 +276,12 @@
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 481,
       "components_degraded": 54,
-      "active_incidents_count": 1,
+      "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
-      "incident_minutes_30d": 8390,
-      "downtime_minutes_30d": 839,
-      "uptime_30d_pct": 98.058,
+      "incident_minutes_30d": 8399,
+      "downtime_minutes_30d": 840,
+      "uptime_30d_pct": 98.056,
       "incident_days_30d": [
         "2026-12-04",
         "2026-12-05",
@@ -301,7 +301,8 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-26"
       ]
     },
     {
@@ -340,6 +341,22 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare::51k7cxbjprwx",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Dashboard unavailable for some users",
+      "impact": "minor",
+      "status": "identified",
+      "created_at": "2026-12-26T21:54:56Z",
+      "resolved_at": null,
+      "duration_minutes": 8,
+      "url": "https://www.cloudflarestatus.com/incidents/51k7cxbjprwx",
+      "affected_components": [
+        "Dashboard"
+      ]
+    },
     {
       "id": "cloudflare::dhbos9v47xo3",
       "provider": "Cloudflare",
@@ -1854,22 +1871,6 @@
       "affected_components": [
         "Dashboard",
         "API"
-      ]
-    },
-    {
-      "id": "cloudflare::7a387ufsxmo3",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Network Performance Issues in Western North America",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-04T12:27:49Z",
-      "resolved_at": "2026-12-04T10:45:00Z",
-      "duration_minutes": 1,
-      "url": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3",
-      "affected_components": [
-        "Network"
       ]
     },
     {
@@ -3847,9 +3848,9 @@
     {
       "date": "2026-12-04",
       "critical_major": 1,
-      "minor": 6,
+      "minor": 5,
       "other": 3,
-      "total": 10
+      "total": 9
     },
     {
       "date": "2026-12-05",
@@ -4001,9 +4002,9 @@
     {
       "date": "2026-12-26",
       "critical_major": 0,
-      "minor": 0,
+      "minor": 1,
       "other": 0,
-      "total": 0
+      "total": 1
     }
   ]
 }
