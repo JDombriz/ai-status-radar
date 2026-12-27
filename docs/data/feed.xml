@@ -4,7 +4,19 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-27T17:00:13Z</lastBuildDate>
+    <lastBuildDate>2026-12-27T22:28:16Z</lastBuildDate>
+    <item>
+      <title>[NONE] Cloudflare: Dashboard unavailable for some users</title>
+      <link>https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p</link>
+      <guid isPermaLink="false">cloudflare::v17wnpxzsg3p</guid>
+      <description>Status: monitoring | Created: 2026-12-27T21:22:27Z | Duration: 0 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Supabase: Customer Login Issues</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01MAW7MQ44VZY83863VYA4Y06N</guid>
+      <description>Status: resolved | Created: 2026-12-27T17:09:16Z | Duration: 113 min.</description>
+    </item>
     <item>
       <title>[MINOR] Anthropic: Some Claude Code on the web and Claude Cowork sessions unresponsive</title>
       <link>https://stspg.io/228ghwd6fym2</link>
@@ -172,18 +184,6 @@
       <link>https://www.cloudflarestatus.com/incidents/2m7q8p369qhi</link>
       <guid isPermaLink="false">cloudflare::2m7q8p369qhi</guid>
       <description>Status: resolved | Created: 2026-12-18T06:34:29Z | Duration: 20 min.</description>
-    </item>
-    <item>
-      <title>[NONE] OpenAI: Elevated errors with ChatGPT Work conversations</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01MA3JF2R6SXKN7GE5E1319J6Q</guid>
-      <description>Status: resolved | Created: 2026-12-18T03:17:25Z | Duration: 0 min.</description>
-    </item>
-    <item>
-      <title>[NONE] OpenAI: Issue creating new support requests</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01MA37A2APHTRAC9CNQQN6MNJP</guid>
-      <description>Status: resolved | Created: 2026-12-18T00:02:26Z | Duration: 0 min.</description>
     </item>
   </channel>
 </rss>

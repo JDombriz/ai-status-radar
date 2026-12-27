@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-27T17:00:13Z",
+    "updated_at": "2026-12-27T22:28:16Z",
     "date": "2026-12-27",
     "total_providers": 12,
     "providers_ok": 12,
@@ -8,9 +8,9 @@
     "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 1,
-    "incidents_30d_total": 118,
-    "avg_uptime_30d_pct": 99.355,
+    "active_incidents_count": 2,
+    "incidents_30d_total": 119,
+    "avg_uptime_30d_pct": 99.353,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
@@ -249,11 +249,11 @@
       "components_total": 189,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 11,
+      "incidents_30d": 12,
       "major_incidents_30d": 2,
-      "incident_minutes_30d": 1952,
-      "downtime_minutes_30d": 447,
-      "uptime_30d_pct": 98.965,
+      "incident_minutes_30d": 2065,
+      "downtime_minutes_30d": 458,
+      "uptime_30d_pct": 98.939,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -276,8 +276,8 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 481,
-      "components_degraded": 53,
-      "active_incidents_count": 1,
+      "components_degraded": 52,
+      "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
       "incident_minutes_30d": 8424,
@@ -303,7 +303,8 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ]
     },
     {
@@ -342,6 +343,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare::v17wnpxzsg3p",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Dashboard unavailable for some users",
+      "impact": "none",
+      "status": "monitoring",
+      "created_at": "2026-12-27T21:22:27Z",
+      "resolved_at": null,
+      "duration_minutes": 0,
+      "url": "https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p",
+      "affected_components": []
+    },
+    {
+      "id": "supabase::01MAW7MQ44VZY83863VYA4Y06N",
+      "provider": "Supabase",
+      "provider_slug": "supabase",
+      "category": "dev_infra",
+      "title": "Customer Login Issues",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-27T17:09:16Z",
+      "resolved_at": "2026-12-27T19:02:30Z",
+      "duration_minutes": 113,
+      "url": "https://status.supabase.com",
+      "affected_components": []
+    },
     {
       "id": "anthropic::vvbkfxvwkx5m",
       "provider": "Anthropic",
@@ -483,8 +512,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
       "affected_components": [
         "Durable Objects",
-        "AI Search",
         "Artifacts",
+        "AI Search",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1889,23 +1918,6 @@
       ]
     },
     {
-      "id": "cloudflare::d8gph0w0uzdx",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Cloudflare Observability Dashboard / API",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-04T12:52:37Z",
-      "resolved_at": "2026-12-04T15:29:24Z",
-      "duration_minutes": 156,
-      "url": "https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx",
-      "affected_components": [
-        "Dashboard",
-        "API"
-      ]
-    },
-    {
       "id": "github::v78mpshn6902",
       "provider": "GitHub",
       "provider_slug": "github",
@@ -3088,20 +3100,6 @@
       ]
     },
     {
-      "id": "supabase::01M6PZSAS3Q36YESDRFF8QF8JS",
-      "provider": "Supabase",
-      "provider_slug": "supabase",
-      "category": "dev_infra",
-      "title": "Intermittent 502/503 errors for pg_net calls to Edge Functions",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-05T23:12:59Z",
-      "resolved_at": "2026-11-05T23:55:13Z",
-      "duration_minutes": 42,
-      "url": "https://status.supabase.com",
-      "affected_components": []
-    },
-    {
       "id": "vercel::w661l7k3kf4p",
       "provider": "Vercel",
       "provider_slug": "vercel",
@@ -3843,9 +3841,9 @@
     {
       "date": "2026-12-04",
       "critical_major": 1,
-      "minor": 5,
+      "minor": 4,
       "other": 3,
-      "total": 9
+      "total": 8
     },
     {
       "date": "2026-12-05",
@@ -4004,9 +4002,9 @@
     {
       "date": "2026-12-27",
       "critical_major": 0,
-      "minor": 1,
-      "other": 1,
-      "total": 2
+      "minor": 2,
+      "other": 2,
+      "total": 4
     }
   ]
 }
