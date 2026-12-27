@@ -1,10 +1,23 @@
 [
   {
     "date": "2026-12-27",
-    "updated_at": "2026-12-27T08:59:36Z",
+    "updated_at": "2026-12-27T17:00:13Z",
     "is_baseline": false,
     "status_changes": [],
-    "new_incidents": [],
+    "new_incidents": [
+      {
+        "id": "anthropic::vvbkfxvwkx5m",
+        "provider": "Anthropic",
+        "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+        "impact": "minor"
+      },
+      {
+        "id": "supabase::01MAVFEPVR4XFCJBSM1VV12RW1",
+        "provider": "Supabase",
+        "title": "Free Projects failed to restore from idle or paused for some users",
+        "impact": "none"
+      }
+    ],
     "resolved_incidents": [
       {
         "id": "cloudflare::51k7cxbjprwx",
@@ -14,7 +27,7 @@
     ],
     "stats": {
       "status_changes_count": 0,
-      "new_incidents_count": 0,
+      "new_incidents_count": 2,
       "resolved_incidents_count": 1
     }
   },

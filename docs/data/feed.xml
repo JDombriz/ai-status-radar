@@ -4,7 +4,19 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-27T08:59:36Z</lastBuildDate>
+    <lastBuildDate>2026-12-27T17:00:13Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Anthropic: Some Claude Code on the web and Claude Cowork sessions unresponsive</title>
+      <link>https://stspg.io/228ghwd6fym2</link>
+      <guid isPermaLink="false">anthropic::vvbkfxvwkx5m</guid>
+      <description>Status: resolved | Created: 2026-12-27T11:21:30Z | Duration: 112 min.</description>
+    </item>
+    <item>
+      <title>[NONE] Supabase: Free Projects failed to restore from idle or paused for some users</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01MAVFEPVR4XFCJBSM1VV12RW1</guid>
+      <description>Status: resolved | Created: 2026-12-27T10:06:33Z | Duration: 0 min.</description>
+    </item>
     <item>
       <title>[MINOR] Cloudflare: Dashboard unavailable for some users</title>
       <link>https://www.cloudflarestatus.com/incidents/51k7cxbjprwx</link>
@@ -172,18 +184,6 @@
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01MA37A2APHTRAC9CNQQN6MNJP</guid>
       <description>Status: resolved | Created: 2026-12-18T00:02:26Z | Duration: 0 min.</description>
-    </item>
-    <item>
-      <title>[MAJOR] Supabase: Some users experiencing issues accessing the dashboard</title>
-      <link>https://status.supabase.com</link>
-      <guid isPermaLink="false">supabase::01MA32A38W24ZT8BXZY26A9QX0</guid>
-      <description>Status: resolved | Created: 2026-12-17T22:35:04Z | Duration: 92 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Supabase: Supavisor degradation in ap-south-1 from 18:10-18:25 UTC on 17 December</title>
-      <link>https://status.supabase.com</link>
-      <guid isPermaLink="false">supabase::01MA2ZK3KQ2T2N9DRQD9PF7P3T</guid>
-      <description>Status: resolved | Created: 2026-12-17T21:47:34Z | Duration: 1 min.</description>
     </item>
   </channel>
 </rss>

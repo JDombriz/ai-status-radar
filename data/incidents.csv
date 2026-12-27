@@ -1,4 +1,6 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
+anthropic::vvbkfxvwkx5m,Anthropic,anthropic,ai_api,Some Claude Code on the web and Claude Cowork sessions unresponsive,minor,resolved,2026-12-27T11:21:30Z,2026-12-27T13:14:16Z,112,Claude Code|Claude Cowork,https://stspg.io/228ghwd6fym2
+supabase::01MAVFEPVR4XFCJBSM1VV12RW1,Supabase,supabase,dev_infra,Free Projects failed to restore from idle or paused for some users,none,resolved,2026-12-27T10:06:33Z,2026-12-27T06:59:00Z,0,,https://status.supabase.com
 cloudflare::51k7cxbjprwx,Cloudflare,cloudflare,dev_infra,Dashboard unavailable for some users,minor,resolved,2026-12-26T21:54:56Z,2026-12-26T22:28:34Z,33,Dashboard,https://www.cloudflarestatus.com/incidents/51k7cxbjprwx
 cloudflare::dhbos9v47xo3,Cloudflare,cloudflare,dev_infra,"Increased HTTP 522 Errors in Frankfurt, Germany",minor,resolved,2026-12-24T09:28:05Z,2026-12-24T10:04:55Z,36,Network,https://www.cloudflarestatus.com/incidents/dhbos9v47xo3
 cloudflare::pjzreomy4hq0,Cloudflare,cloudflare,dev_infra,"Network Performance Issues in Queretaro, Mexico",none,resolved,2026-12-24T06:56:02Z,2026-12-23T21:18:00Z,0,"Queretaro, Mexico - (QRO)",https://www.cloudflarestatus.com/incidents/pjzreomy4hq0
@@ -175,7 +177,6 @@ github::pfbmpxxfq1cy,GitHub,github,dev_infra,Degraded performance for multiple G
 supabase::01M6PZSAS3Q36YESDRFF8QF8JS,Supabase,supabase,dev_infra,Intermittent 502/503 errors for pg_net calls to Edge Functions,minor,resolved,2026-11-05T23:12:59Z,2026-11-05T23:55:13Z,42,,https://status.supabase.com
 vercel::w661l7k3kf4p,Vercel,vercel,dev_infra,Build delays and degraded Vercel Dashboard performance,minor,resolved,2026-11-05T18:25:10Z,2026-11-05T18:50:23Z,25,Dashboard|Builds,https://stspg.io/y6fmg7s9m5t2
 github::t89g2q1800fr,GitHub,github,dev_infra,Incident with Actions,minor,resolved,2026-11-05T16:50:11Z,2026-11-05T17:42:35Z,52,Actions,https://stspg.io/lv4q3xm9r0rk
-supabase::01M6KY01FH05AQXRJS94ZNCBWP,Supabase,supabase,dev_infra,Storage issues in us-east-1 and eu-central-1,minor,resolved,2026-11-04T18:43:59Z,2026-11-05T11:02:26Z,978,,https://status.supabase.com
 github::h02n9572mx9y,GitHub,github,dev_infra,Incident with Actions,major,resolved,2026-11-04T17:40:33Z,2026-11-04T18:16:08Z,35,Actions,https://stspg.io/7pwv28hvkmz8
 github::xr3myzj7ms51,GitHub,github,dev_infra,Incident with Actions and Pages,major,resolved,2026-11-04T16:05:31Z,2026-11-04T17:01:11Z,55,Webhooks|Actions|Pages,https://stspg.io/pjgptg3cfc6n
 github::smtdswd1h2w4,GitHub,github,dev_infra,"Incident with Pull Requests, Git Operations and Issues",major,resolved,2026-11-04T09:49:55Z,2026-11-04T11:50:06Z,120,Git Operations|API Requests|Issues|Pull Requests|Actions,https://stspg.io/18blsgwnbyy6
@@ -215,4 +216,3 @@ vercel::xr8lx0kncx0g,Vercel,vercel,dev_infra,Elevated Sandbox error rates in Par
 anthropic::bhphxz3vr58g,Anthropic,anthropic,ai_api,Elevated errors for Claude Mythos 5.1 and Claude Fable 5.1,major,resolved,2026-10-05T13:05:44Z,2026-10-05T13:21:37Z,15,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/wdqhxt8xt574
 anthropic::k0h22tsvnydg,Anthropic,anthropic,ai_api,Delayed credits on the Claude Platform,minor,resolved,2026-10-01T16:20:40Z,2026-10-01T22:36:22Z,375,Claude Console (platform.claude.com)|Claude API (api.anthropic.com),https://stspg.io/jg26d0skzh27
 anthropic::4xvtc2gnq73l,Anthropic,anthropic,ai_api,"Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API",major,resolved,2026-09-29T14:21:37Z,2026-09-29T16:27:21Z,125,claude.ai|Claude Console (platform.claude.com)|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/br61xzj05pp5
-vercel::yy1sm6x5l83q,Vercel,vercel,dev_infra,Build failures and 500 errors for functions using Edge runtime,minor,resolved,2026-09-28T13:44:29Z,2026-09-28T14:11:29Z,27,Builds,https://stspg.io/p633qkgvpdsy

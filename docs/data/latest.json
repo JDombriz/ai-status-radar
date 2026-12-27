@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-27T08:59:36Z",
+    "updated_at": "2026-12-27T17:00:13Z",
     "date": "2026-12-27",
     "total_providers": 12,
     "providers_ok": 12,
@@ -9,8 +9,8 @@
     "outage_count": 0,
     "unknown_count": 0,
     "active_incidents_count": 1,
-    "incidents_30d_total": 117,
-    "avg_uptime_30d_pct": 99.356,
+    "incidents_30d_total": 118,
+    "avg_uptime_30d_pct": 99.355,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
@@ -66,18 +66,18 @@
       "components_degraded": 0,
       "active_incidents_count": 0,
       "incidents_30d": 7,
-      "major_incidents_30d": 4,
-      "incident_minutes_30d": 1695,
-      "downtime_minutes_30d": 246,
-      "uptime_30d_pct": 99.431,
+      "major_incidents_30d": 3,
+      "incident_minutes_30d": 1792,
+      "downtime_minutes_30d": 249,
+      "uptime_30d_pct": 99.423,
       "incident_days_30d": [
-        "2026-11-27",
         "2026-12-02",
         "2026-12-07",
         "2026-12-09",
         "2026-12-11",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-27"
       ]
     },
     {
@@ -249,7 +249,7 @@
       "components_total": 189,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 10,
+      "incidents_30d": 11,
       "major_incidents_30d": 2,
       "incident_minutes_30d": 1952,
       "downtime_minutes_30d": 447,
@@ -260,7 +260,8 @@
         "2026-12-14",
         "2026-12-17",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-27"
       ]
     },
     {
@@ -341,6 +342,37 @@
     }
   ],
   "incidents": [
+    {
+      "id": "anthropic::vvbkfxvwkx5m",
+      "provider": "Anthropic",
+      "provider_slug": "anthropic",
+      "category": "ai_api",
+      "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-27T11:21:30Z",
+      "resolved_at": "2026-12-27T13:14:16Z",
+      "duration_minutes": 112,
+      "url": "https://stspg.io/228ghwd6fym2",
+      "affected_components": [
+        "Claude Code",
+        "Claude Cowork"
+      ]
+    },
+    {
+      "id": "supabase::01MAVFEPVR4XFCJBSM1VV12RW1",
+      "provider": "Supabase",
+      "provider_slug": "supabase",
+      "category": "dev_infra",
+      "title": "Free Projects failed to restore from idle or paused for some users",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-27T10:06:33Z",
+      "resolved_at": "2026-12-27T06:59:00Z",
+      "duration_minutes": 0,
+      "url": "https://status.supabase.com",
+      "affected_components": []
+    },
     {
       "id": "cloudflare::51k7cxbjprwx",
       "provider": "Cloudflare",
@@ -3103,20 +3135,6 @@
       ]
     },
     {
-      "id": "supabase::01M6KY01FH05AQXRJS94ZNCBWP",
-      "provider": "Supabase",
-      "provider_slug": "supabase",
-      "category": "dev_infra",
-      "title": "Storage issues in us-east-1 and eu-central-1",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-04T18:43:59Z",
-      "resolved_at": "2026-11-05T11:02:26Z",
-      "duration_minutes": 978,
-      "url": "https://status.supabase.com",
-      "affected_components": []
-    },
-    {
       "id": "github::h02n9572mx9y",
       "provider": "GitHub",
       "provider_slug": "github",
@@ -3777,22 +3795,6 @@
         "Claude Code",
         "Claude Cowork"
       ]
-    },
-    {
-      "id": "vercel::yy1sm6x5l83q",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Build failures and 500 errors for functions using Edge runtime",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-09-28T13:44:29Z",
-      "resolved_at": "2026-09-28T14:11:29Z",
-      "duration_minutes": 27,
-      "url": "https://stspg.io/p633qkgvpdsy",
-      "affected_components": [
-        "Builds"
-      ]
     }
   ],
   "daily_counts_30d": [
@@ -4002,9 +4004,9 @@
     {
       "date": "2026-12-27",
       "critical_major": 0,
-      "minor": 0,
-      "other": 0,
-      "total": 0
+      "minor": 1,
+      "other": 1,
+      "total": 2
     }
   ]
 }
