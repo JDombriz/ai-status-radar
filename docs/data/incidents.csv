@@ -1,5 +1,5 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
-cloudflare::51k7cxbjprwx,Cloudflare,cloudflare,dev_infra,Dashboard unavailable for some users,minor,identified,2026-12-26T21:54:56Z,,8,Dashboard,https://www.cloudflarestatus.com/incidents/51k7cxbjprwx
+cloudflare::51k7cxbjprwx,Cloudflare,cloudflare,dev_infra,Dashboard unavailable for some users,minor,resolved,2026-12-26T21:54:56Z,2026-12-26T22:28:34Z,33,Dashboard,https://www.cloudflarestatus.com/incidents/51k7cxbjprwx
 cloudflare::dhbos9v47xo3,Cloudflare,cloudflare,dev_infra,"Increased HTTP 522 Errors in Frankfurt, Germany",minor,resolved,2026-12-24T09:28:05Z,2026-12-24T10:04:55Z,36,Network,https://www.cloudflarestatus.com/incidents/dhbos9v47xo3
 cloudflare::pjzreomy4hq0,Cloudflare,cloudflare,dev_infra,"Network Performance Issues in Queretaro, Mexico",none,resolved,2026-12-24T06:56:02Z,2026-12-23T21:18:00Z,0,"Queretaro, Mexico - (QRO)",https://www.cloudflarestatus.com/incidents/pjzreomy4hq0
 cloudflare::hv3mif375if3,Cloudflare,cloudflare,dev_infra,Elevated errors when creating Workers with static assets,minor,resolved,2026-12-24T02:15:52Z,2026-12-24T02:36:33Z,20,Workers,https://www.cloudflarestatus.com/incidents/hv3mif375if3

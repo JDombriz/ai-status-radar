@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-27",
+    "updated_at": "2026-12-27T01:41:31Z",
+    "is_baseline": false,
+    "status_changes": [],
+    "new_incidents": [],
+    "resolved_incidents": [
+      {
+        "id": "cloudflare::51k7cxbjprwx",
+        "provider": "Cloudflare",
+        "title": "Dashboard unavailable for some users"
+      }
+    ],
+    "stats": {
+      "status_changes_count": 0,
+      "new_incidents_count": 0,
+      "resolved_incidents_count": 1
+    }
+  },
+  {
     "date": "2026-12-26",
     "updated_at": "2026-12-26T22:03:36Z",
     "is_baseline": false,
