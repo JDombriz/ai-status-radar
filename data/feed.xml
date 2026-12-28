@@ -4,12 +4,12 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-27T22:28:16Z</lastBuildDate>
+    <lastBuildDate>2026-12-28T06:57:53Z</lastBuildDate>
     <item>
       <title>[NONE] Cloudflare: Dashboard unavailable for some users</title>
       <link>https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p</link>
       <guid isPermaLink="false">cloudflare::v17wnpxzsg3p</guid>
-      <description>Status: monitoring | Created: 2026-12-27T21:22:27Z | Duration: 0 min.</description>
+      <description>Status: resolved | Created: 2026-12-27T21:22:27Z | Duration: 0 min.</description>
     </item>
     <item>
       <title>[MINOR] Supabase: Customer Login Issues</title>

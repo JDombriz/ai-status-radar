@@ -1,5 +1,5 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
-cloudflare::v17wnpxzsg3p,Cloudflare,cloudflare,dev_infra,Dashboard unavailable for some users,none,monitoring,2026-12-27T21:22:27Z,,0,,https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p
+cloudflare::v17wnpxzsg3p,Cloudflare,cloudflare,dev_infra,Dashboard unavailable for some users,none,resolved,2026-12-27T21:22:27Z,2026-12-27T22:35:28Z,0,,https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p
 supabase::01MAW7MQ44VZY83863VYA4Y06N,Supabase,supabase,dev_infra,Customer Login Issues,minor,resolved,2026-12-27T17:09:16Z,2026-12-27T19:02:30Z,113,,https://status.supabase.com
 anthropic::vvbkfxvwkx5m,Anthropic,anthropic,ai_api,Some Claude Code on the web and Claude Cowork sessions unresponsive,minor,resolved,2026-12-27T11:21:30Z,2026-12-27T13:14:16Z,112,Claude Code|Claude Cowork,https://stspg.io/228ghwd6fym2
 supabase::01MAVFEPVR4XFCJBSM1VV12RW1,Supabase,supabase,dev_infra,Free Projects failed to restore from idle or paused for some users,none,resolved,2026-12-27T10:06:33Z,2026-12-27T06:59:00Z,0,,https://status.supabase.com
