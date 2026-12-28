@@ -4,7 +4,19 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-28T06:57:53Z</lastBuildDate>
+    <lastBuildDate>2026-12-28T19:14:46Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Cloudflare: Network Route Leak</title>
+      <link>https://www.cloudflarestatus.com/incidents/kxgowb1vekx6</link>
+      <guid isPermaLink="false">cloudflare::kxgowb1vekx6</guid>
+      <description>Status: resolved | Created: 2026-12-28T18:25:50Z | Duration: 1 min.</description>
+    </item>
+    <item>
+      <title>[MINOR] Cloudflare: AI Search Billing</title>
+      <link>https://www.cloudflarestatus.com/incidents/4m4ump8uy66q</link>
+      <guid isPermaLink="false">cloudflare::4m4ump8uy66q</guid>
+      <description>Status: resolved | Created: 2026-12-28T15:27:09Z | Duration: 8 min.</description>
+    </item>
     <item>
       <title>[NONE] Cloudflare: Dashboard unavailable for some users</title>
       <link>https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p</link>
@@ -112,18 +124,6 @@
       <link>https://www.cloudflarestatus.com/incidents/afbqfnpw4xve</link>
       <guid isPermaLink="false">cloudflare::afbqfnpw4xve</guid>
       <description>Status: resolved | Created: 2026-12-21T14:27:17Z | Duration: 234 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Vercel: Elevated latency and errors in the Blob API in Washington (iad1)</title>
-      <link>https://stspg.io/dgfx36qnw3x5</link>
-      <guid isPermaLink="false">vercel::zg1kbyd1497s</guid>
-      <description>Status: resolved | Created: 2026-12-21T13:38:05Z | Duration: 14 min.</description>
-    </item>
-    <item>
-      <title>[MAJOR] Vercel: Elevated CDN request and function errors</title>
-      <link>https://stspg.io/hpyv3rdptmv5</link>
-      <guid isPermaLink="false">vercel::lvsvjh9pl9wm</guid>
-      <description>Status: resolved | Created: 2026-12-20T20:19:12Z | Duration: 190 min.</description>
     </item>
     <item>
       <title>[MAJOR] OpenAI: Elevated errors and latency across several APIs</title>

@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-28T06:57:53Z",
+    "updated_at": "2026-12-28T19:14:46Z",
     "date": "2026-12-28",
     "total_providers": 12,
-    "providers_ok": 12,
-    "operational_count": 11,
+    "providers_ok": 11,
+    "operational_count": 10,
     "degraded_count": 1,
     "outage_count": 0,
-    "unknown_count": 0,
+    "unknown_count": 1,
     "active_incidents_count": 1,
-    "incidents_30d_total": 119,
-    "avg_uptime_30d_pct": 99.353,
+    "incidents_30d_total": 114,
+    "avg_uptime_30d_pct": 99.356,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
@@ -214,26 +214,20 @@
       "category": "dev_infra",
       "adapter": "statuspage_v2",
       "telemetry_scope": "full_30d",
-      "fetch_ok": true,
-      "fetch_error": null,
-      "status": "operational",
-      "status_description": "All Systems Operational",
+      "fetch_ok": false,
+      "fetch_error": "The read operation timed out",
+      "status": "unknown",
+      "status_description": "Unavailable",
       "status_page_url": "https://www.vercel-status.com",
-      "components_total": 59,
+      "components_total": 0,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 5,
-      "major_incidents_30d": 2,
-      "incident_minutes_30d": 335,
-      "downtime_minutes_30d": 162,
-      "uptime_30d_pct": 99.626,
-      "incident_days_30d": [
-        "2026-12-01",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-20",
-        "2026-12-21"
-      ]
+      "incidents_30d": 0,
+      "major_incidents_30d": 0,
+      "incident_minutes_30d": 0,
+      "downtime_minutes_30d": 0,
+      "uptime_30d_pct": 100.0,
+      "incident_days_30d": []
     },
     {
       "name": "Supabase",
@@ -276,13 +270,13 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 481,
-      "components_degraded": 52,
+      "components_degraded": 59,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
-      "incident_minutes_30d": 8424,
-      "downtime_minutes_30d": 842,
-      "uptime_30d_pct": 98.05,
+      "incident_minutes_30d": 7092,
+      "downtime_minutes_30d": 709,
+      "uptime_30d_pct": 98.358,
       "incident_days_30d": [
         "2026-12-04",
         "2026-12-05",
@@ -304,7 +298,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ]
     },
     {
@@ -343,6 +338,39 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare::kxgowb1vekx6",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Network Route Leak",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-28T18:25:50Z",
+      "resolved_at": "2026-12-28T18:10:00Z",
+      "duration_minutes": 1,
+      "url": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6",
+      "affected_components": [
+        "R2"
+      ]
+    },
+    {
+      "id": "cloudflare::4m4ump8uy66q",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "AI Search Billing",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-28T15:27:09Z",
+      "resolved_at": "2026-12-28T15:35:37Z",
+      "duration_minutes": 8,
+      "url": "https://www.cloudflarestatus.com/incidents/4m4ump8uy66q",
+      "affected_components": [
+        "AI Search",
+        "Billing"
+      ]
+    },
     {
       "id": "cloudflare::v17wnpxzsg3p",
       "provider": "Cloudflare",
@@ -619,43 +647,6 @@
       "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
       "affected_components": [
         "Amsterdam, Netherlands - (AMS)"
-      ]
-    },
-    {
-      "id": "vercel::zg1kbyd1497s",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-21T13:38:05Z",
-      "resolved_at": "2026-12-21T13:52:16Z",
-      "duration_minutes": 14,
-      "url": "https://stspg.io/dgfx36qnw3x5",
-      "affected_components": [
-        "Blob"
-      ]
-    },
-    {
-      "id": "vercel::lvsvjh9pl9wm",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Elevated CDN request and function errors",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-12-20T20:19:12Z",
-      "resolved_at": "2026-12-20T23:29:23Z",
-      "duration_minutes": 190,
-      "url": "https://stspg.io/hpyv3rdptmv5",
-      "affected_components": [
-        "ARN1 - Stockholm, Sweden",
-        "BOM1 - Mumbai, India",
-        "CDG1 - Paris, France, Europe",
-        "CLE1 - Cleveland, East US",
-        "CPT1 - Cape Town, South Africa",
-        "DUB1 - Dublin, Ireland"
       ]
     },
     {
@@ -1003,22 +994,6 @@
       "affected_components": []
     },
     {
-      "id": "vercel::wgsf23nz6xl1",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Increased Latency and Errors In Singapore (sin1) Region",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-12-16T11:29:38Z",
-      "resolved_at": "2026-12-16T12:07:30Z",
-      "duration_minutes": 0,
-      "url": "https://stspg.io/7qcrmfv2ctk3",
-      "affected_components": [
-        "SIN1 - Singapore"
-      ]
-    },
-    {
       "id": "cloudflare::6owxhywx68cl",
       "provider": "Cloudflare",
       "provider_slug": "cloudflare",
@@ -1063,23 +1038,6 @@
       "url": "https://www.cloudflarestatus.com/incidents/opouehn312z5",
       "affected_components": [
         "Workers"
-      ]
-    },
-    {
-      "id": "vercel::k7gbhq72cbbr",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Errors sending notifications",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-12-15T17:20:04Z",
-      "resolved_at": "2026-12-15T19:30:15Z",
-      "duration_minutes": 130,
-      "url": "https://stspg.io/zmk08z76blrl",
-      "affected_components": [
-        "Dashboard",
-        "API"
       ]
     },
     {
@@ -1902,22 +1860,6 @@
       "affected_components": []
     },
     {
-      "id": "cloudflare::9g6zesv79jq6",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Elevated R2 latency for North America region",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-04T15:36:29Z",
-      "resolved_at": "2026-12-04T19:54:18Z",
-      "duration_minutes": 257,
-      "url": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6",
-      "affected_components": [
-        "R2"
-      ]
-    },
-    {
       "id": "github::v78mpshn6902",
       "provider": "GitHub",
       "provider_slug": "github",
@@ -1931,22 +1873,6 @@
       "url": "https://stspg.io/ty2lj8g7ps5q",
       "affected_components": [
         "Actions"
-      ]
-    },
-    {
-      "id": "cloudflare::2t8v134lo6g8",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Network Performance Issues in Helsinki",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-04T00:18:16Z",
-      "resolved_at": "2026-12-04T22:59:00Z",
-      "duration_minutes": 1360,
-      "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8",
-      "affected_components": [
-        "Helsinki, Finland - (HEL)"
       ]
     },
     {
@@ -2071,20 +1997,6 @@
       "resolved_at": "2026-12-01T23:12:41Z",
       "duration_minutes": 105,
       "url": "https://stspg.io/y5qt5d0rtsxh",
-      "affected_components": []
-    },
-    {
-      "id": "vercel::qmwv4z7cdkq8",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Elevated errors purchasing .app, .dev and .com domains",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-12-01T19:00:00Z",
-      "resolved_at": "2026-12-01T19:00:00Z",
-      "duration_minutes": 0,
-      "url": "https://stspg.io/0ml4wy8vyppr",
       "affected_components": []
     },
     {
@@ -2335,20 +2247,6 @@
       ]
     },
     {
-      "id": "vercel::l0msz49j1f81",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Errors when starting Sandboxes from private Container Registry images",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-11-24T13:00:00Z",
-      "resolved_at": "2026-11-24T13:00:00Z",
-      "duration_minutes": 1,
-      "url": "https://stspg.io/txm5qwd8t2p0",
-      "affected_components": []
-    },
-    {
       "id": "anthropic::3vbyqgnswwxq",
       "provider": "Anthropic",
       "provider_slug": "anthropic",
@@ -2472,25 +2370,6 @@
         "Claude API (api.anthropic.com)",
         "Claude Code",
         "Claude Cowork"
-      ]
-    },
-    {
-      "id": "vercel::c83fx5n8008f",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Delays in observability data",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-11-18T20:44:33Z",
-      "resolved_at": "2026-11-18T23:53:54Z",
-      "duration_minutes": 189,
-      "url": "https://stspg.io/mskmcg5p67tp",
-      "affected_components": [
-        "AI Gateway",
-        "Observability",
-        "Queues",
-        "Workflow"
       ]
     },
     {
@@ -2918,23 +2797,6 @@
       "affected_components": []
     },
     {
-      "id": "vercel::5m8qxy05bly7",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Elevated Sandbox and Blob request latency and errors",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-10T21:04:28Z",
-      "resolved_at": "2026-11-10T21:04:28Z",
-      "duration_minutes": 1,
-      "url": "https://stspg.io/16064cy91gh1",
-      "affected_components": [
-        "Blob",
-        "Sandbox"
-      ]
-    },
-    {
       "id": "github::hnf21m9jkl3c",
       "provider": "GitHub",
       "provider_slug": "github",
@@ -3097,23 +2959,6 @@
         "Issues",
         "Actions",
         "Pages"
-      ]
-    },
-    {
-      "id": "vercel::w661l7k3kf4p",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Build delays and degraded Vercel Dashboard performance",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-05T18:25:10Z",
-      "resolved_at": "2026-11-05T18:50:23Z",
-      "duration_minutes": 25,
-      "url": "https://stspg.io/y6fmg7s9m5t2",
-      "affected_components": [
-        "Dashboard",
-        "Builds"
       ]
     },
     {
@@ -3452,23 +3297,6 @@
       ]
     },
     {
-      "id": "vercel::4lgcbsr7l8xn",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Delays in Logs and Observability data",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-10-23T16:31:02Z",
-      "resolved_at": "2026-10-23T17:32:46Z",
-      "duration_minutes": 61,
-      "url": "https://stspg.io/ywxtzgsnw6dn",
-      "affected_components": [
-        "Logs",
-        "Observability"
-      ]
-    },
-    {
       "id": "anthropic::wj6r4t6mxq1r",
       "provider": "Anthropic",
       "provider_slug": "anthropic",
@@ -3535,23 +3363,6 @@
       "affected_components": []
     },
     {
-      "id": "vercel::sps6n39gm4sg",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Increased build and deployment failures",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-10-12T13:35:07Z",
-      "resolved_at": "2026-10-12T20:11:12Z",
-      "duration_minutes": 396,
-      "url": "https://stspg.io/cfrfjg8fqxfr",
-      "affected_components": [
-        "Builds",
-        "Git Integrations"
-      ]
-    },
-    {
       "id": "groq::01M4Q2YY67TVYM451RE835DJAK",
       "provider": "Groq",
       "provider_slug": "groq",
@@ -3578,26 +3389,6 @@
       "duration_minutes": 365,
       "url": "https://groqstatus.com",
       "affected_components": []
-    },
-    {
-      "id": "vercel::bpzq72pgngc7",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Delays in Drains, Observability, and Workflow in Washington (iad1)",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-10-10T00:15:49Z",
-      "resolved_at": "2026-10-10T01:37:00Z",
-      "duration_minutes": 81,
-      "url": "https://stspg.io/mz4bqspyxvy7",
-      "affected_components": [
-        "Drains",
-        "Logs",
-        "Observability",
-        "Queues",
-        "Workflow"
-      ]
     },
     {
       "id": "perplexity::01M4HD3DNF1K94CR5D51C37RRN",
@@ -3688,22 +3479,6 @@
       ]
     },
     {
-      "id": "vercel::1dp8c0nfchtg",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Vercel Auth login failures for pages with Deployment Protection enabled",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-10-06T16:10:59Z",
-      "resolved_at": "2026-10-06T16:26:49Z",
-      "duration_minutes": 15,
-      "url": "https://stspg.io/l76txmwrzdcp",
-      "affected_components": [
-        "Routing Middleware"
-      ]
-    },
-    {
       "id": "anthropic::ch27pb90bn85",
       "provider": "Anthropic",
       "provider_slug": "anthropic",
@@ -3720,22 +3495,6 @@
         "Claude API (api.anthropic.com)",
         "Claude Code",
         "Claude Cowork"
-      ]
-    },
-    {
-      "id": "vercel::xr8lx0kncx0g",
-      "provider": "Vercel",
-      "provider_slug": "vercel",
-      "category": "dev_infra",
-      "title": "Elevated Sandbox error rates in Paris (cdg1)",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-10-06T09:12:06Z",
-      "resolved_at": "2026-10-06T09:36:55Z",
-      "duration_minutes": 24,
-      "url": "https://stspg.io/sgzd0v141vpk",
-      "affected_components": [
-        "Sandbox"
       ]
     },
     {
@@ -3773,26 +3532,6 @@
         "Claude Console (platform.claude.com)",
         "Claude API (api.anthropic.com)"
       ]
-    },
-    {
-      "id": "anthropic::4xvtc2gnq73l",
-      "provider": "Anthropic",
-      "provider_slug": "anthropic",
-      "category": "ai_api",
-      "title": "Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-09-29T14:21:37Z",
-      "resolved_at": "2026-09-29T16:27:21Z",
-      "duration_minutes": 125,
-      "url": "https://stspg.io/br61xzj05pp5",
-      "affected_components": [
-        "claude.ai",
-        "Claude Console (platform.claude.com)",
-        "Claude API (api.anthropic.com)",
-        "Claude Code",
-        "Claude Cowork"
-      ]
     }
   ],
   "daily_counts_30d": [
@@ -3814,8 +3553,8 @@
       "date": "2026-12-01",
       "critical_major": 1,
       "minor": 5,
-      "other": 2,
-      "total": 8
+      "other": 1,
+      "total": 7
     },
     {
       "date": "2026-12-02",
@@ -3834,9 +3573,9 @@
     {
       "date": "2026-12-04",
       "critical_major": 1,
-      "minor": 4,
+      "minor": 2,
       "other": 3,
-      "total": 8
+      "total": 6
     },
     {
       "date": "2026-12-05",
@@ -3910,17 +3649,17 @@
     },
     {
       "date": "2026-12-15",
-      "critical_major": 1,
+      "critical_major": 0,
       "minor": 5,
       "other": 0,
-      "total": 6
+      "total": 5
     },
     {
       "date": "2026-12-16",
       "critical_major": 0,
       "minor": 4,
-      "other": 1,
-      "total": 5
+      "other": 0,
+      "total": 4
     },
     {
       "date": "2026-12-17",
@@ -3945,17 +3684,17 @@
     },
     {
       "date": "2026-12-20",
-      "critical_major": 2,
+      "critical_major": 1,
       "minor": 0,
       "other": 0,
-      "total": 2
+      "total": 1
     },
     {
       "date": "2026-12-21",
       "critical_major": 0,
-      "minor": 4,
+      "minor": 3,
       "other": 0,
-      "total": 4
+      "total": 3
     },
     {
       "date": "2026-12-22",
@@ -4002,9 +3741,9 @@
     {
       "date": "2026-12-28",
       "critical_major": 0,
-      "minor": 0,
+      "minor": 2,
       "other": 0,
-      "total": 0
+      "total": 2
     }
   ]
 }
