@@ -4,7 +4,7 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-28T19:14:46Z</lastBuildDate>
+    <lastBuildDate>2026-12-29T03:03:14Z</lastBuildDate>
     <item>
       <title>[MINOR] Cloudflare: Network Route Leak</title>
       <link>https://www.cloudflarestatus.com/incidents/kxgowb1vekx6</link>
@@ -126,6 +126,18 @@
       <description>Status: resolved | Created: 2026-12-21T14:27:17Z | Duration: 234 min.</description>
     </item>
     <item>
+      <title>[MINOR] Vercel: Elevated latency and errors in the Blob API in Washington (iad1)</title>
+      <link>https://stspg.io/dgfx36qnw3x5</link>
+      <guid isPermaLink="false">vercel::zg1kbyd1497s</guid>
+      <description>Status: resolved | Created: 2026-12-21T13:38:05Z | Duration: 14 min.</description>
+    </item>
+    <item>
+      <title>[MAJOR] Vercel: Elevated CDN request and function errors</title>
+      <link>https://stspg.io/hpyv3rdptmv5</link>
+      <guid isPermaLink="false">vercel::lvsvjh9pl9wm</guid>
+      <description>Status: resolved | Created: 2026-12-20T20:19:12Z | Duration: 190 min.</description>
+    </item>
+    <item>
       <title>[MAJOR] OpenAI: Elevated errors and latency across several APIs</title>
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01MA8FJX2WRMQ34T4AB3ATABZZ</guid>
@@ -172,18 +184,6 @@
       <link>https://stspg.io/k6r9sjm5jcsg</link>
       <guid isPermaLink="false">anthropic::2bh29nlrjdcv</guid>
       <description>Status: resolved | Created: 2026-12-18T15:27:46Z | Duration: 31 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Incorrect geo location for some Cloudflare WARP users</title>
-      <link>https://www.cloudflarestatus.com/incidents/qknwl1v68721</link>
-      <guid isPermaLink="false">cloudflare::qknwl1v68721</guid>
-      <description>Status: investigating | Created: 2026-12-18T07:25:49Z | Duration: 1440 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Increased latency and packet loss in Mumbai and New Delhi.</title>
-      <link>https://www.cloudflarestatus.com/incidents/2m7q8p369qhi</link>
-      <guid isPermaLink="false">cloudflare::2m7q8p369qhi</guid>
-      <description>Status: resolved | Created: 2026-12-18T06:34:29Z | Duration: 20 min.</description>
     </item>
   </channel>
 </rss>

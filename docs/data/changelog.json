@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-12-29",
+    "updated_at": "2026-12-29T03:03:14Z",
+    "is_baseline": false,
+    "status_changes": [],
+    "new_incidents": [
+      {
+        "id": "vercel::1dp8c0nfchtg",
+        "provider": "Vercel",
+        "title": "Vercel Auth login failures for pages with Deployment Protection enabled",
+        "impact": "major"
+      },
+      {
+        "id": "vercel::4lgcbsr7l8xn",
+        "provider": "Vercel",
+        "title": "Delays in Logs and Observability data",
+        "impact": "minor"
+      },
+      {
+        "id": "vercel::5m8qxy05bly7",
+        "provider": "Vercel",
+        "title": "Elevated Sandbox and Blob request latency and errors",
+        "impact": "minor"
+      },
+      {
+        "id": "vercel::bpzq72pgngc7",
+        "provider": "Vercel",
+        "title": "Delays in Drains, Observability, and Workflow in Washington (iad1)",
+        "impact": "major"
+      },
+      {
+        "id": "vercel::c83fx5n8008f",
+        "provider": "Vercel",
+        "title": "Delays in observability data",
+        "impact": "major"
+      },
+      {
+        "id": "vercel::k7gbhq72cbbr",
+        "provider": "Vercel",
+        "title": "Errors sending notifications",
+        "impact": "major"
+      },
+      {
+        "id": "vercel::l0msz49j1f81",
+        "provider": "Vercel",
+        "title": "Errors when starting Sandboxes from private Container Registry images",
+        "impact": "major"
+      },
+      {
+        "id": "vercel::lvsvjh9pl9wm",
+        "provider": "Vercel",
+        "title": "Elevated CDN request and function errors",
+        "impact": "major"
+      },
+      {
+        "id": "vercel::qmwv4z7cdkq8",
+        "provider": "Vercel",
+        "title": "Elevated errors purchasing .app, .dev and .com domains",
+        "impact": "none"
+      },
+      {
+        "id": "vercel::sps6n39gm4sg",
+        "provider": "Vercel",
+        "title": "Increased build and deployment failures",
+        "impact": "major"
+      },
+      {
+        "id": "vercel::w661l7k3kf4p",
+        "provider": "Vercel",
+        "title": "Build delays and degraded Vercel Dashboard performance",
+        "impact": "minor"
+      },
+      {
+        "id": "vercel::wgsf23nz6xl1",
+        "provider": "Vercel",
+        "title": "Increased Latency and Errors In Singapore (sin1) Region",
+        "impact": "none"
+      },
+      {
+        "id": "vercel::xr8lx0kncx0g",
+        "provider": "Vercel",
+        "title": "Elevated Sandbox error rates in Paris (cdg1)",
+        "impact": "minor"
+      },
+      {
+        "id": "vercel::zg1kbyd1497s",
+        "provider": "Vercel",
+        "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
+        "impact": "minor"
+      }
+    ],
+    "resolved_incidents": [],
+    "stats": {
+      "status_changes_count": 0,
+      "new_incidents_count": 14,
+      "resolved_incidents_count": 0
+    }
+  },
+  {
     "date": "2026-12-28",
     "updated_at": "2026-12-28T19:14:46Z",
     "is_baseline": false,
