@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-29T12:48:58Z",
+    "updated_at": "2026-12-29T21:20:38Z",
     "date": "2026-12-29",
     "total_providers": 12,
     "providers_ok": 12,
@@ -9,7 +9,7 @@
     "outage_count": 0,
     "unknown_count": 0,
     "active_incidents_count": 1,
-    "incidents_30d_total": 118,
+    "incidents_30d_total": 119,
     "avg_uptime_30d_pct": 99.379,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
@@ -222,7 +222,7 @@
       "components_total": 59,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 5,
+      "incidents_30d": 6,
       "major_incidents_30d": 2,
       "incident_minutes_30d": 335,
       "downtime_minutes_30d": 162,
@@ -232,7 +232,8 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-29"
       ]
     },
     {
@@ -276,7 +277,7 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 481,
-      "components_degraded": 58,
+      "components_degraded": 61,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
@@ -343,6 +344,20 @@
     }
   ],
   "incidents": [
+    {
+      "id": "vercel::h6hy3ccgzzr8",
+      "provider": "Vercel",
+      "provider_slug": "vercel",
+      "category": "dev_infra",
+      "title": "Partial delivery failures for external drains",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-29T17:49:21Z",
+      "resolved_at": "2026-12-29T17:49:21Z",
+      "duration_minutes": 0,
+      "url": "https://stspg.io/9ks1lyfkjtk8",
+      "affected_components": []
+    },
     {
       "id": "cloudflare::kxgowb1vekx6",
       "provider": "Cloudflare",
@@ -3984,8 +3999,8 @@
       "date": "2026-12-29",
       "critical_major": 0,
       "minor": 0,
-      "other": 0,
-      "total": 0
+      "other": 1,
+      "total": 1
     }
   ]
 }

@@ -4,7 +4,13 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-29T12:48:58Z</lastBuildDate>
+    <lastBuildDate>2026-12-29T21:20:38Z</lastBuildDate>
+    <item>
+      <title>[NONE] Vercel: Partial delivery failures for external drains</title>
+      <link>https://stspg.io/9ks1lyfkjtk8</link>
+      <guid isPermaLink="false">vercel::h6hy3ccgzzr8</guid>
+      <description>Status: resolved | Created: 2026-12-29T17:49:21Z | Duration: 0 min.</description>
+    </item>
     <item>
       <title>[MINOR] Cloudflare: Network Route Leak</title>
       <link>https://www.cloudflarestatus.com/incidents/kxgowb1vekx6</link>
@@ -178,12 +184,6 @@
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01MA4ZBEKATQ731FN6HPE08YQ9</guid>
       <description>Status: resolved | Created: 2026-12-18T16:21:52Z | Duration: 127 min.</description>
-    </item>
-    <item>
-      <title>[MAJOR] Anthropic: Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2</title>
-      <link>https://stspg.io/k6r9sjm5jcsg</link>
-      <guid isPermaLink="false">anthropic::2bh29nlrjdcv</guid>
-      <description>Status: resolved | Created: 2026-12-18T15:27:46Z | Duration: 31 min.</description>
     </item>
   </channel>
 </rss>

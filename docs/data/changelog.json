@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-29",
-    "updated_at": "2026-12-29T12:48:58Z",
+    "updated_at": "2026-12-29T21:20:38Z",
     "is_baseline": false,
     "status_changes": [],
     "new_incidents": [
@@ -34,6 +34,12 @@
         "provider": "Vercel",
         "title": "Delays in observability data",
         "impact": "major"
+      },
+      {
+        "id": "vercel::h6hy3ccgzzr8",
+        "provider": "Vercel",
+        "title": "Partial delivery failures for external drains",
+        "impact": "none"
       },
       {
         "id": "vercel::k7gbhq72cbbr",
@@ -93,7 +99,7 @@
     "resolved_incidents": [],
     "stats": {
       "status_changes_count": 0,
-      "new_incidents_count": 14,
+      "new_incidents_count": 15,
       "resolved_incidents_count": 0
     }
   },

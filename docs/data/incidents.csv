@@ -1,4 +1,5 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
+vercel::h6hy3ccgzzr8,Vercel,vercel,dev_infra,Partial delivery failures for external drains,none,resolved,2026-12-29T17:49:21Z,2026-12-29T17:49:21Z,0,,https://stspg.io/9ks1lyfkjtk8
 cloudflare::kxgowb1vekx6,Cloudflare,cloudflare,dev_infra,Network Route Leak,minor,resolved,2026-12-28T18:25:50Z,2026-12-28T18:10:00Z,1,R2,https://www.cloudflarestatus.com/incidents/kxgowb1vekx6
 cloudflare::4m4ump8uy66q,Cloudflare,cloudflare,dev_infra,AI Search Billing,minor,resolved,2026-12-28T15:27:09Z,2026-12-28T15:35:37Z,8,AI Search|Billing,https://www.cloudflarestatus.com/incidents/4m4ump8uy66q
 cloudflare::v17wnpxzsg3p,Cloudflare,cloudflare,dev_infra,Dashboard unavailable for some users,none,resolved,2026-12-27T21:22:27Z,2026-12-27T22:35:28Z,0,,https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p
