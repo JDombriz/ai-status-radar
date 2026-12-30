@@ -1,22 +1,40 @@
 [
   {
     "date": "2026-12-30",
-    "updated_at": "2026-12-30T02:47:46Z",
+    "updated_at": "2026-12-30T11:59:51Z",
     "is_baseline": false,
     "status_changes": [],
     "new_incidents": [
+      {
+        "id": "cloudflare::0cff0oosv7m5",
+        "provider": "Cloudflare",
+        "title": "Network Interconnect issues in Phoenix",
+        "impact": "minor"
+      },
       {
         "id": "cloudflare::0f4y1p51axmn",
         "provider": "Cloudflare",
         "title": "Errors on some R2 custom domains",
         "impact": "minor"
+      },
+      {
+        "id": "supabase::01MB2EZDZW7588ZHAX5BG3XRW3",
+        "provider": "Supabase",
+        "title": "Project availability issues in sa-east-1",
+        "impact": "none"
       }
     ],
-    "resolved_incidents": [],
+    "resolved_incidents": [
+      {
+        "id": "cloudflare::0f4y1p51axmn",
+        "provider": "Cloudflare",
+        "title": "Errors on some R2 custom domains"
+      }
+    ],
     "stats": {
       "status_changes_count": 0,
-      "new_incidents_count": 1,
-      "resolved_incidents_count": 0
+      "new_incidents_count": 3,
+      "resolved_incidents_count": 1
     }
   },
   {
