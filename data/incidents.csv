@@ -1,5 +1,6 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
-cloudflare::0cff0oosv7m5,Cloudflare,cloudflare,dev_infra,Network Interconnect issues in Phoenix,minor,identified,2026-12-30T08:49:56Z,,189,"Phoenix, United States - (PHX)",https://www.cloudflarestatus.com/incidents/0cff0oosv7m5
+github::2cybvqg9d47d,GitHub,github,dev_infra,Delays in Actions runner group updates,minor,resolved,2026-12-30T12:13:09Z,2026-12-30T16:21:37Z,248,Actions,https://stspg.io/hzv1n1cjyqfg
+cloudflare::0cff0oosv7m5,Cloudflare,cloudflare,dev_infra,Network Interconnect issues in Phoenix,minor,resolved,2026-12-30T08:49:56Z,2026-12-30T14:07:14Z,317,"Phoenix, United States - (PHX)",https://www.cloudflarestatus.com/incidents/0cff0oosv7m5
 supabase::01MB2EZDZW7588ZHAX5BG3XRW3,Supabase,supabase,dev_infra,Project availability issues in sa-east-1,none,resolved,2026-12-30T03:12:54Z,2026-12-30T05:32:33Z,0,,https://status.supabase.com
 cloudflare::0f4y1p51axmn,Cloudflare,cloudflare,dev_infra,Errors on some R2 custom domains,minor,resolved,2026-12-30T01:35:05Z,2026-12-30T02:56:39Z,81,R2,https://www.cloudflarestatus.com/incidents/0f4y1p51axmn
 vercel::h6hy3ccgzzr8,Vercel,vercel,dev_infra,Partial delivery failures for external drains,none,resolved,2026-12-29T17:49:21Z,2026-12-29T17:49:21Z,0,,https://stspg.io/9ks1lyfkjtk8
@@ -186,7 +187,6 @@ github::13b6lyl8d7bz,GitHub,github,dev_infra,Incident with Git Operations,minor,
 github::rxlj89wpk7px,GitHub,github,dev_infra,"Incident with API, Git, and Copilot requests",minor,resolved,2026-11-03T13:25:19Z,2026-11-03T13:56:18Z,30,API Requests|Issues|Copilot,https://stspg.io/h1xqhrcn5gqn
 github::db4x8hh362t8,GitHub,github,dev_infra,Elevated errors on GPT-5.4 Nano,minor,resolved,2026-11-02T17:46:23Z,2026-11-02T18:24:23Z,38,Copilot AI Model Providers,https://stspg.io/ns6pj9qy9glb
 github::lyyfm7j4pkgl,GitHub,github,dev_infra,Incident with Dependabot,minor,resolved,2026-10-30T20:59:14Z,2026-10-30T23:29:06Z,149,,https://stspg.io/5bh6qnzn76tk
-github::pwxsjgnvrk6b,GitHub,github,dev_infra,"Incident with Actions, Pages, and Webhooks",major,resolved,2026-10-30T17:50:54Z,2026-10-30T19:23:40Z,92,Webhooks|Actions|Pages,https://stspg.io/5cd2m4n59spv
 anthropic::phg1y2yh07n2,Anthropic,anthropic,ai_api,Elevated errors affecting the Google Calendar connector,minor,resolved,2026-10-28T16:19:09Z,2026-10-28T20:05:18Z,226,claude.ai|Claude Code|Claude Cowork,https://stspg.io/75qq31h8672d
 anthropic::9ftx658xtd5z,Anthropic,anthropic,ai_api,Elevated errors affecting the Gmail connector,minor,resolved,2026-10-28T03:59:32Z,2026-10-28T05:48:13Z,108,claude.ai|Claude Code|Claude Cowork,https://stspg.io/j86c100s8tqm
 anthropic::lqhknfdjrcst,Anthropic,anthropic,ai_api,Elevated errors for Claude Sonnet 5.5,major,resolved,2026-10-27T15:09:08Z,2026-10-27T15:50:17Z,41,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/39x7qh3sd7bd
@@ -215,4 +215,3 @@ vercel::1dp8c0nfchtg,Vercel,vercel,dev_infra,Vercel Auth login failures for page
 anthropic::ch27pb90bn85,Anthropic,anthropic,ai_api,Elevated errors for Claude Opus 5.5,major,resolved,2026-10-06T12:24:32Z,2026-10-06T12:43:02Z,18,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/bzc81gbv1b99
 vercel::xr8lx0kncx0g,Vercel,vercel,dev_infra,Elevated Sandbox error rates in Paris (cdg1),minor,resolved,2026-10-06T09:12:06Z,2026-10-06T09:36:55Z,24,Sandbox,https://stspg.io/sgzd0v141vpk
 anthropic::bhphxz3vr58g,Anthropic,anthropic,ai_api,Elevated errors for Claude Mythos 5.1 and Claude Fable 5.1,major,resolved,2026-10-05T13:05:44Z,2026-10-05T13:21:37Z,15,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/wdqhxt8xt574
-anthropic::k0h22tsvnydg,Anthropic,anthropic,ai_api,Delayed credits on the Claude Platform,minor,resolved,2026-10-01T16:20:40Z,2026-10-01T22:36:22Z,375,Claude Console (platform.claude.com)|Claude API (api.anthropic.com),https://stspg.io/jg26d0skzh27

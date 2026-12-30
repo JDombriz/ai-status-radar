@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-30T11:59:51Z",
+    "updated_at": "2026-12-30T19:44:08Z",
     "date": "2026-12-30",
     "total_providers": 12,
     "providers_ok": 12,
@@ -8,9 +8,9 @@
     "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 2,
-    "incidents_30d_total": 120,
-    "avg_uptime_30d_pct": 99.375,
+    "active_incidents_count": 1,
+    "incidents_30d_total": 121,
+    "avg_uptime_30d_pct": 99.368,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
@@ -278,13 +278,13 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 481,
-      "components_degraded": 61,
-      "active_incidents_count": 2,
+      "components_degraded": 60,
+      "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
-      "incident_minutes_30d": 7304,
-      "downtime_minutes_30d": 730,
-      "uptime_30d_pct": 98.309,
+      "incident_minutes_30d": 7431,
+      "downtime_minutes_30d": 743,
+      "uptime_30d_pct": 98.28,
       "incident_days_30d": [
         "2026-12-05",
         "2026-12-06",
@@ -324,11 +324,11 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 17,
+      "incidents_30d": 18,
       "major_incidents_30d": 6,
-      "incident_minutes_30d": 965,
-      "downtime_minutes_30d": 464,
-      "uptime_30d_pct": 98.925,
+      "incident_minutes_30d": 1214,
+      "downtime_minutes_30d": 489,
+      "uptime_30d_pct": 98.867,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -340,11 +340,28 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-30"
       ]
     }
   ],
   "incidents": [
+    {
+      "id": "github::2cybvqg9d47d",
+      "provider": "GitHub",
+      "provider_slug": "github",
+      "category": "dev_infra",
+      "title": "Delays in Actions runner group updates",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-30T12:13:09Z",
+      "resolved_at": "2026-12-30T16:21:37Z",
+      "duration_minutes": 248,
+      "url": "https://stspg.io/hzv1n1cjyqfg",
+      "affected_components": [
+        "Actions"
+      ]
+    },
     {
       "id": "cloudflare::0cff0oosv7m5",
       "provider": "Cloudflare",
@@ -352,10 +369,10 @@
       "category": "dev_infra",
       "title": "Network Interconnect issues in Phoenix",
       "impact": "minor",
-      "status": "identified",
+      "status": "resolved",
       "created_at": "2026-12-30T08:49:56Z",
-      "resolved_at": null,
-      "duration_minutes": 189,
+      "resolved_at": "2026-12-30T14:07:14Z",
+      "duration_minutes": 317,
       "url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5",
       "affected_components": [
         "Phoenix, United States - (PHX)"
@@ -3281,24 +3298,6 @@
       "affected_components": []
     },
     {
-      "id": "github::pwxsjgnvrk6b",
-      "provider": "GitHub",
-      "provider_slug": "github",
-      "category": "dev_infra",
-      "title": "Incident with Actions, Pages, and Webhooks",
-      "impact": "major",
-      "status": "resolved",
-      "created_at": "2026-10-30T17:50:54Z",
-      "resolved_at": "2026-10-30T19:23:40Z",
-      "duration_minutes": 92,
-      "url": "https://stspg.io/5cd2m4n59spv",
-      "affected_components": [
-        "Webhooks",
-        "Actions",
-        "Pages"
-      ]
-    },
-    {
       "id": "anthropic::phg1y2yh07n2",
       "provider": "Anthropic",
       "provider_slug": "anthropic",
@@ -3772,23 +3771,6 @@
         "Claude Code",
         "Claude Cowork"
       ]
-    },
-    {
-      "id": "anthropic::k0h22tsvnydg",
-      "provider": "Anthropic",
-      "provider_slug": "anthropic",
-      "category": "ai_api",
-      "title": "Delayed credits on the Claude Platform",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-10-01T16:20:40Z",
-      "resolved_at": "2026-10-01T22:36:22Z",
-      "duration_minutes": 375,
-      "url": "https://stspg.io/jg26d0skzh27",
-      "affected_components": [
-        "Claude Console (platform.claude.com)",
-        "Claude API (api.anthropic.com)"
-      ]
     }
   ],
   "daily_counts_30d": [
@@ -3998,9 +3980,9 @@
     {
       "date": "2026-12-30",
       "critical_major": 0,
-      "minor": 2,
+      "minor": 3,
       "other": 1,
-      "total": 3
+      "total": 4
     }
   ]
 }

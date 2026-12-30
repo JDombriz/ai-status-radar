@@ -4,12 +4,18 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-30T11:59:51Z</lastBuildDate>
+    <lastBuildDate>2026-12-30T19:44:08Z</lastBuildDate>
+    <item>
+      <title>[MINOR] GitHub: Delays in Actions runner group updates</title>
+      <link>https://stspg.io/hzv1n1cjyqfg</link>
+      <guid isPermaLink="false">github::2cybvqg9d47d</guid>
+      <description>Status: resolved | Created: 2026-12-30T12:13:09Z | Duration: 248 min.</description>
+    </item>
     <item>
       <title>[MINOR] Cloudflare: Network Interconnect issues in Phoenix</title>
       <link>https://www.cloudflarestatus.com/incidents/0cff0oosv7m5</link>
       <guid isPermaLink="false">cloudflare::0cff0oosv7m5</guid>
-      <description>Status: identified | Created: 2026-12-30T08:49:56Z | Duration: 189 min.</description>
+      <description>Status: resolved | Created: 2026-12-30T08:49:56Z | Duration: 317 min.</description>
     </item>
     <item>
       <title>[NONE] Supabase: Project availability issues in sa-east-1</title>
@@ -178,12 +184,6 @@
       <link>https://stspg.io/l42xrw8rf59h</link>
       <guid isPermaLink="false">anthropic::km1ylh66ddcx</guid>
       <description>Status: resolved | Created: 2026-12-19T17:55:43Z | Duration: 1440 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: PagerDuty Alert Delivery Delays</title>
-      <link>https://www.cloudflarestatus.com/incidents/t5adk43k0vij</link>
-      <guid isPermaLink="false">cloudflare::t5adk43k0vij</guid>
-      <description>Status: resolved | Created: 2026-12-19T14:46:32Z | Duration: 61 min.</description>
     </item>
   </channel>
 </rss>
