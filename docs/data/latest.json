@@ -1,14 +1,14 @@
 {
   "summary": {
-    "updated_at": "2026-12-29T21:20:38Z",
-    "date": "2026-12-29",
+    "updated_at": "2026-12-30T02:47:46Z",
+    "date": "2026-12-30",
     "total_providers": 12,
     "providers_ok": 12,
     "operational_count": 11,
     "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 1,
+    "active_incidents_count": 2,
     "incidents_30d_total": 119,
     "avg_uptime_30d_pct": 99.379,
     "uptime_methodology": "severity_weighted_merged_30d"
@@ -277,15 +277,14 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 481,
-      "components_degraded": 61,
-      "active_incidents_count": 1,
+      "components_degraded": 60,
+      "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
-      "incident_minutes_30d": 7092,
-      "downtime_minutes_30d": 709,
-      "uptime_30d_pct": 98.358,
+      "incident_minutes_30d": 7105,
+      "downtime_minutes_30d": 710,
+      "uptime_30d_pct": 98.355,
       "incident_days_30d": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
@@ -306,7 +305,8 @@
         "2026-12-24",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-30"
       ]
     },
     {
@@ -344,6 +344,22 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare::0f4y1p51axmn",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Errors on some R2 custom domains",
+      "impact": "minor",
+      "status": "identified",
+      "created_at": "2026-12-30T01:35:05Z",
+      "resolved_at": null,
+      "duration_minutes": 72,
+      "url": "https://www.cloudflarestatus.com/incidents/0f4y1p51axmn",
+      "affected_components": [
+        "R2"
+      ]
+    },
     {
       "id": "vercel::h6hy3ccgzzr8",
       "provider": "Vercel",
@@ -560,8 +576,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
       "affected_components": [
         "Durable Objects",
-        "Artifacts",
         "AI Search",
+        "Artifacts",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1613,8 +1629,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
       "affected_components": [
         "Durable Objects",
-        "Artifacts",
         "AI Search",
+        "Artifacts",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1890,22 +1906,6 @@
       "duration_minutes": 1234,
       "url": "https://status.openai.com",
       "affected_components": []
-    },
-    {
-      "id": "cloudflare::8xps7rlanp4j",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Workers for Platforms deploy errors in Wrangler",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-04T22:39:46Z",
-      "resolved_at": "2026-12-04T23:39:46Z",
-      "duration_minutes": 59,
-      "url": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j",
-      "affected_components": [
-        "Workers"
-      ]
     },
     {
       "id": "openai::01M917EE0Y1DMFPWYC5PNV4KP1",
@@ -3793,13 +3793,6 @@
   ],
   "daily_counts_30d": [
     {
-      "date": "2026-11-30",
-      "critical_major": 0,
-      "minor": 0,
-      "other": 0,
-      "total": 0
-    },
-    {
       "date": "2026-12-01",
       "critical_major": 1,
       "minor": 5,
@@ -3823,9 +3816,9 @@
     {
       "date": "2026-12-04",
       "critical_major": 1,
-      "minor": 2,
+      "minor": 1,
       "other": 3,
-      "total": 6
+      "total": 5
     },
     {
       "date": "2026-12-05",
@@ -4000,6 +3993,13 @@
       "critical_major": 0,
       "minor": 0,
       "other": 1,
+      "total": 1
+    },
+    {
+      "date": "2026-12-30",
+      "critical_major": 0,
+      "minor": 1,
+      "other": 0,
       "total": 1
     }
   ]

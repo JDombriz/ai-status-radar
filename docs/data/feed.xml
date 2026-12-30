@@ -4,7 +4,13 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-29T21:20:38Z</lastBuildDate>
+    <lastBuildDate>2026-12-30T02:47:46Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Cloudflare: Errors on some R2 custom domains</title>
+      <link>https://www.cloudflarestatus.com/incidents/0f4y1p51axmn</link>
+      <guid isPermaLink="false">cloudflare::0f4y1p51axmn</guid>
+      <description>Status: identified | Created: 2026-12-30T01:35:05Z | Duration: 72 min.</description>
+    </item>
     <item>
       <title>[NONE] Vercel: Partial delivery failures for external drains</title>
       <link>https://stspg.io/9ks1lyfkjtk8</link>
@@ -178,12 +184,6 @@
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01MA5BNV2RZZF6BR4WXDGV5ECD</guid>
       <description>Status: resolved | Created: 2026-12-18T19:57:15Z | Duration: 50 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] OpenAI: Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01MA4ZBEKATQ731FN6HPE08YQ9</guid>
-      <description>Status: resolved | Created: 2026-12-18T16:21:52Z | Duration: 127 min.</description>
     </item>
   </channel>
 </rss>
