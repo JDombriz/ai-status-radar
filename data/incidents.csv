@@ -1,6 +1,6 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
-anthropic::69zc2j27fhhf,Anthropic,anthropic,ai_api,Some purchases in the Claude iOS app failed or were delayed,minor,monitoring,2026-12-31T17:31:41Z,,26,claude.ai,https://stspg.io/zl2sv0ql20c3
-supabase::01MB6FFN88X9SABZ0ED7ZQ1CXX,Supabase,supabase,dev_infra,Intermittent Network Issues,major,monitoring,2026-12-31T16:38:43Z,,79,,https://status.supabase.com
+anthropic::69zc2j27fhhf,Anthropic,anthropic,ai_api,Some purchases in the Claude iOS app failed or were delayed,minor,monitoring,2026-12-31T17:31:41Z,,371,claude.ai,https://stspg.io/zl2sv0ql20c3
+supabase::01MB6FFN88X9SABZ0ED7ZQ1CXX,Supabase,supabase,dev_infra,Intermittent Network Issues,major,resolved,2026-12-31T16:38:43Z,2026-12-31T18:38:12Z,119,,https://status.supabase.com
 supabase::01MB50KK795DY6QXNAHZXAZDVP,Supabase,supabase,dev_infra,Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December,none,resolved,2026-12-31T02:59:29Z,2026-12-30T23:46:00Z,0,,https://status.supabase.com
 github::7tc25rmr251l,GitHub,github,dev_infra,Run start delays for Actions runners,minor,resolved,2026-12-30T20:05:27Z,2026-12-31T00:19:06Z,253,Actions,https://stspg.io/8nth7qgx66br
 github::2cybvqg9d47d,GitHub,github,dev_infra,Delays in Actions runner group updates,minor,resolved,2026-12-30T12:13:09Z,2026-12-30T16:21:37Z,248,Actions,https://stspg.io/hzv1n1cjyqfg

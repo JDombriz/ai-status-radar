@@ -4,18 +4,18 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-31T17:58:04Z</lastBuildDate>
+    <lastBuildDate>2026-12-31T23:43:40Z</lastBuildDate>
     <item>
       <title>[MINOR] Anthropic: Some purchases in the Claude iOS app failed or were delayed</title>
       <link>https://stspg.io/zl2sv0ql20c3</link>
       <guid isPermaLink="false">anthropic::69zc2j27fhhf</guid>
-      <description>Status: monitoring | Created: 2026-12-31T17:31:41Z | Duration: 26 min.</description>
+      <description>Status: monitoring | Created: 2026-12-31T17:31:41Z | Duration: 371 min.</description>
     </item>
     <item>
       <title>[MAJOR] Supabase: Intermittent Network Issues</title>
       <link>https://status.supabase.com</link>
       <guid isPermaLink="false">supabase::01MB6FFN88X9SABZ0ED7ZQ1CXX</guid>
-      <description>Status: monitoring | Created: 2026-12-31T16:38:43Z | Duration: 79 min.</description>
+      <description>Status: resolved | Created: 2026-12-31T16:38:43Z | Duration: 119 min.</description>
     </item>
     <item>
       <title>[NONE] Supabase: Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December</title>

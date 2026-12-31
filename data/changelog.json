@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-31",
-    "updated_at": "2026-12-31T17:58:04Z",
+    "updated_at": "2026-12-31T23:43:40Z",
     "is_baseline": false,
     "status_changes": [
       {
@@ -37,11 +37,17 @@
         "impact": "major"
       }
     ],
-    "resolved_incidents": [],
+    "resolved_incidents": [
+      {
+        "id": "supabase::01MB6FFN88X9SABZ0ED7ZQ1CXX",
+        "provider": "Supabase",
+        "title": "Intermittent Network Issues"
+      }
+    ],
     "stats": {
       "status_changes_count": 1,
       "new_incidents_count": 4,
-      "resolved_incidents_count": 0
+      "resolved_incidents_count": 1
     }
   },
   {
