@@ -1,16 +1,16 @@
 {
   "summary": {
-    "updated_at": "2026-12-31T09:36:36Z",
+    "updated_at": "2026-12-31T17:58:04Z",
     "date": "2026-12-31",
     "total_providers": 12,
     "providers_ok": 12,
-    "operational_count": 11,
-    "degraded_count": 1,
+    "operational_count": 10,
+    "degraded_count": 2,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 1,
+    "active_incidents_count": 3,
     "incidents_30d_total": 122,
-    "avg_uptime_30d_pct": 99.363,
+    "avg_uptime_30d_pct": 99.356,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
@@ -28,11 +28,11 @@
       "components_total": 36,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 24,
+      "incidents_30d": 23,
       "major_incidents_30d": 2,
-      "incident_minutes_30d": 6168,
-      "downtime_minutes_30d": 1176,
-      "uptime_30d_pct": 97.279,
+      "incident_minutes_30d": 6134,
+      "downtime_minutes_30d": 1172,
+      "uptime_30d_pct": 97.287,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -59,17 +59,17 @@
       "telemetry_scope": "full_30d",
       "fetch_ok": true,
       "fetch_error": null,
-      "status": "operational",
-      "status_description": "All Systems Operational",
+      "status": "degraded",
+      "status_description": "Partially Degraded Service",
       "status_page_url": "https://status.claude.com",
       "components_total": 9,
-      "components_degraded": 0,
-      "active_incidents_count": 0,
-      "incidents_30d": 7,
+      "components_degraded": 1,
+      "active_incidents_count": 1,
+      "incidents_30d": 8,
       "major_incidents_30d": 3,
-      "incident_minutes_30d": 1792,
-      "downtime_minutes_30d": 249,
-      "uptime_30d_pct": 99.423,
+      "incident_minutes_30d": 1818,
+      "downtime_minutes_30d": 252,
+      "uptime_30d_pct": 99.417,
       "incident_days_30d": [
         "2026-12-02",
         "2026-12-07",
@@ -77,7 +77,8 @@
         "2026-12-11",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-31"
       ]
     },
     {
@@ -249,12 +250,12 @@
       "status_page_url": "https://status.supabase.com",
       "components_total": 189,
       "components_degraded": 0,
-      "active_incidents_count": 0,
-      "incidents_30d": 14,
-      "major_incidents_30d": 2,
-      "incident_minutes_30d": 2065,
-      "downtime_minutes_30d": 458,
-      "uptime_30d_pct": 98.939,
+      "active_incidents_count": 1,
+      "incidents_30d": 15,
+      "major_incidents_30d": 3,
+      "incident_minutes_30d": 2144,
+      "downtime_minutes_30d": 498,
+      "uptime_30d_pct": 98.847,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -279,7 +280,7 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 481,
-      "components_degraded": 59,
+      "components_degraded": 60,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
@@ -325,11 +326,11 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 19,
+      "incidents_30d": 18,
       "major_incidents_30d": 6,
-      "incident_minutes_30d": 1467,
-      "downtime_minutes_30d": 515,
-      "uptime_30d_pct": 98.809,
+      "incident_minutes_30d": 1426,
+      "downtime_minutes_30d": 511,
+      "uptime_30d_pct": 98.818,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -347,6 +348,36 @@
     }
   ],
   "incidents": [
+    {
+      "id": "anthropic::69zc2j27fhhf",
+      "provider": "Anthropic",
+      "provider_slug": "anthropic",
+      "category": "ai_api",
+      "title": "Some purchases in the Claude iOS app failed or were delayed",
+      "impact": "minor",
+      "status": "monitoring",
+      "created_at": "2026-12-31T17:31:41Z",
+      "resolved_at": null,
+      "duration_minutes": 26,
+      "url": "https://stspg.io/zl2sv0ql20c3",
+      "affected_components": [
+        "claude.ai"
+      ]
+    },
+    {
+      "id": "supabase::01MB6FFN88X9SABZ0ED7ZQ1CXX",
+      "provider": "Supabase",
+      "provider_slug": "supabase",
+      "category": "dev_infra",
+      "title": "Intermittent Network Issues",
+      "impact": "major",
+      "status": "monitoring",
+      "created_at": "2026-12-31T16:38:43Z",
+      "resolved_at": null,
+      "duration_minutes": 79,
+      "url": "https://status.supabase.com",
+      "affected_components": []
+    },
     {
       "id": "supabase::01MB50KK795DY6QXNAHZXAZDVP",
       "provider": "Supabase",
@@ -2968,20 +2999,6 @@
       ]
     },
     {
-      "id": "supabase::01M75QY01FTMG52WQ9WPN3EYYV",
-      "provider": "Supabase",
-      "provider_slug": "supabase",
-      "category": "dev_infra",
-      "title": "Project Lifecycle Issues in ap-northeast-1",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-11-11T16:44:20Z",
-      "resolved_at": "2026-11-11T21:32:28Z",
-      "duration_minutes": 288,
-      "url": "https://status.supabase.com",
-      "affected_components": []
-    },
-    {
       "id": "anthropic::pgz8r13pk4sm",
       "provider": "Anthropic",
       "provider_slug": "anthropic",
@@ -3982,10 +3999,10 @@
     },
     {
       "date": "2026-12-31",
-      "critical_major": 0,
-      "minor": 0,
+      "critical_major": 1,
+      "minor": 1,
       "other": 1,
-      "total": 1
+      "total": 3
     }
   ]
 }

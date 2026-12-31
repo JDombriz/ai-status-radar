@@ -1,10 +1,23 @@
 [
   {
     "date": "2026-12-31",
-    "updated_at": "2026-12-31T09:36:36Z",
+    "updated_at": "2026-12-31T17:58:04Z",
     "is_baseline": false,
-    "status_changes": [],
+    "status_changes": [
+      {
+        "slug": "anthropic",
+        "provider": "Anthropic",
+        "old_status": "operational",
+        "new_status": "degraded"
+      }
+    ],
     "new_incidents": [
+      {
+        "id": "anthropic::69zc2j27fhhf",
+        "provider": "Anthropic",
+        "title": "Some purchases in the Claude iOS app failed or were delayed",
+        "impact": "minor"
+      },
       {
         "id": "github::7tc25rmr251l",
         "provider": "GitHub",
@@ -16,12 +29,18 @@
         "provider": "Supabase",
         "title": "Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December",
         "impact": "none"
+      },
+      {
+        "id": "supabase::01MB6FFN88X9SABZ0ED7ZQ1CXX",
+        "provider": "Supabase",
+        "title": "Intermittent Network Issues",
+        "impact": "major"
       }
     ],
     "resolved_incidents": [],
     "stats": {
-      "status_changes_count": 0,
-      "new_incidents_count": 2,
+      "status_changes_count": 1,
+      "new_incidents_count": 4,
       "resolved_incidents_count": 0
     }
   },

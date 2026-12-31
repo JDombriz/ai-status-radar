@@ -4,7 +4,19 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-31T09:36:36Z</lastBuildDate>
+    <lastBuildDate>2026-12-31T17:58:04Z</lastBuildDate>
+    <item>
+      <title>[MINOR] Anthropic: Some purchases in the Claude iOS app failed or were delayed</title>
+      <link>https://stspg.io/zl2sv0ql20c3</link>
+      <guid isPermaLink="false">anthropic::69zc2j27fhhf</guid>
+      <description>Status: monitoring | Created: 2026-12-31T17:31:41Z | Duration: 26 min.</description>
+    </item>
+    <item>
+      <title>[MAJOR] Supabase: Intermittent Network Issues</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01MB6FFN88X9SABZ0ED7ZQ1CXX</guid>
+      <description>Status: monitoring | Created: 2026-12-31T16:38:43Z | Duration: 79 min.</description>
+    </item>
     <item>
       <title>[NONE] Supabase: Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December</title>
       <link>https://status.supabase.com</link>
@@ -172,18 +184,6 @@
       <link>https://stspg.io/dgfx36qnw3x5</link>
       <guid isPermaLink="false">vercel::zg1kbyd1497s</guid>
       <description>Status: resolved | Created: 2026-12-21T13:38:05Z | Duration: 14 min.</description>
-    </item>
-    <item>
-      <title>[MAJOR] Vercel: Elevated CDN request and function errors</title>
-      <link>https://stspg.io/hpyv3rdptmv5</link>
-      <guid isPermaLink="false">vercel::lvsvjh9pl9wm</guid>
-      <description>Status: resolved | Created: 2026-12-20T20:19:12Z | Duration: 190 min.</description>
-    </item>
-    <item>
-      <title>[MAJOR] OpenAI: Elevated errors and latency across several APIs</title>
-      <link>https://status.openai.com</link>
-      <guid isPermaLink="false">openai::01MA8FJX2WRMQ34T4AB3ATABZZ</guid>
-      <description>Status: resolved | Created: 2026-12-20T01:03:17Z | Duration: 162 min.</description>
     </item>
   </channel>
 </rss>
