@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-31T01:08:52Z",
+    "updated_at": "2026-12-31T09:36:36Z",
     "date": "2026-12-31",
     "total_providers": 12,
     "providers_ok": 12,
@@ -28,7 +28,7 @@
       "components_total": 36,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 25,
+      "incidents_30d": 24,
       "major_incidents_30d": 2,
       "incident_minutes_30d": 6168,
       "downtime_minutes_30d": 1176,
@@ -250,7 +250,7 @@
       "components_total": 189,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 13,
+      "incidents_30d": 14,
       "major_incidents_30d": 2,
       "incident_minutes_30d": 2065,
       "downtime_minutes_30d": 458,
@@ -263,7 +263,8 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-27",
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31"
       ]
     },
     {
@@ -346,6 +347,20 @@
     }
   ],
   "incidents": [
+    {
+      "id": "supabase::01MB50KK795DY6QXNAHZXAZDVP",
+      "provider": "Supabase",
+      "provider_slug": "supabase",
+      "category": "dev_infra",
+      "title": "Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December",
+      "impact": "none",
+      "status": "resolved",
+      "created_at": "2026-12-31T02:59:29Z",
+      "resolved_at": "2026-12-30T23:46:00Z",
+      "duration_minutes": 0,
+      "url": "https://status.supabase.com",
+      "affected_components": []
+    },
     {
       "id": "github::7tc25rmr251l",
       "provider": "GitHub",
@@ -3081,20 +3096,6 @@
       "affected_components": []
     },
     {
-      "id": "supabase::01M6XCPARB0V5QQ23RKW273S1F",
-      "provider": "Supabase",
-      "provider_slug": "supabase",
-      "category": "dev_infra",
-      "title": "Interruption in connections to Supavisor in eu-west-2",
-      "impact": "none",
-      "status": "resolved",
-      "created_at": "2026-11-08T10:53:59Z",
-      "resolved_at": "2026-11-08T12:35:48Z",
-      "duration_minutes": 0,
-      "url": "https://status.supabase.com",
-      "affected_components": []
-    },
-    {
       "id": "github::pyynvrm1vskw",
       "provider": "GitHub",
       "provider_slug": "github",
@@ -3983,8 +3984,8 @@
       "date": "2026-12-31",
       "critical_major": 0,
       "minor": 0,
-      "other": 0,
-      "total": 0
+      "other": 1,
+      "total": 1
     }
   ]
 }

@@ -1,4 +1,5 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
+supabase::01MB50KK795DY6QXNAHZXAZDVP,Supabase,supabase,dev_infra,Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December,none,resolved,2026-12-31T02:59:29Z,2026-12-30T23:46:00Z,0,,https://status.supabase.com
 github::7tc25rmr251l,GitHub,github,dev_infra,Run start delays for Actions runners,minor,resolved,2026-12-30T20:05:27Z,2026-12-31T00:19:06Z,253,Actions,https://stspg.io/8nth7qgx66br
 github::2cybvqg9d47d,GitHub,github,dev_infra,Delays in Actions runner group updates,minor,resolved,2026-12-30T12:13:09Z,2026-12-30T16:21:37Z,248,Actions,https://stspg.io/hzv1n1cjyqfg
 cloudflare::0cff0oosv7m5,Cloudflare,cloudflare,dev_infra,Network Interconnect issues in Phoenix,minor,resolved,2026-12-30T08:49:56Z,2026-12-30T14:07:14Z,317,"Phoenix, United States - (PHX)",https://www.cloudflarestatus.com/incidents/0cff0oosv7m5
@@ -174,7 +175,6 @@ github::6jm5k16vyhfg,GitHub,github,dev_infra,Degraded availability for GPT-5.3 C
 github::tp8cghg7tlc4,GitHub,github,dev_infra,Incident with Actions and Checks API,critical,resolved,2026-11-09T18:12:37Z,2026-11-09T18:59:32Z,46,Webhooks|Actions|Pages,https://stspg.io/7yw63xl9ztrv
 github::xxb3l2bm76dr,GitHub,github,dev_infra,Incident with Webhooks and Actions,major,resolved,2026-11-09T10:00:35Z,2026-11-09T11:50:35Z,110,Webhooks|Actions,https://stspg.io/4vdghm7tycm4
 github::c9px7cw2ghrs,GitHub,github,dev_infra,Increased timeouts due to surge in anonymous users,minor,resolved,2026-11-09T05:59:07Z,2026-11-09T09:09:56Z,190,,https://stspg.io/jztczfplj6yb
-supabase::01M6XCPARB0V5QQ23RKW273S1F,Supabase,supabase,dev_infra,Interruption in connections to Supavisor in eu-west-2,none,resolved,2026-11-08T10:53:59Z,2026-11-08T12:35:48Z,0,,https://status.supabase.com
 github::pyynvrm1vskw,GitHub,github,dev_infra,Increase in timeouts for some unauthenticated users,minor,resolved,2026-11-08T10:36:05Z,2026-11-08T12:32:35Z,116,API Requests,https://stspg.io/5yt31mfmyc6p
 anthropic::kw2lxj1th04c,Anthropic,anthropic,ai_api,Degraded performance for Claude Fable 5.1,minor,resolved,2026-11-08T08:28:32Z,2026-11-08T08:54:43Z,26,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/3m3q1nwb142k
 github::pfbmpxxfq1cy,GitHub,github,dev_infra,Degraded performance for multiple GitHub services,minor,resolved,2026-11-05T23:36:06Z,2026-11-06T00:20:49Z,44,Git Operations|Issues|Actions|Pages,https://stspg.io/s5bs6jn41fwh

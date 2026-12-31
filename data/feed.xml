@@ -4,7 +4,13 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-31T01:08:52Z</lastBuildDate>
+    <lastBuildDate>2026-12-31T09:36:36Z</lastBuildDate>
+    <item>
+      <title>[NONE] Supabase: Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December</title>
+      <link>https://status.supabase.com</link>
+      <guid isPermaLink="false">supabase::01MB50KK795DY6QXNAHZXAZDVP</guid>
+      <description>Status: resolved | Created: 2026-12-31T02:59:29Z | Duration: 0 min.</description>
+    </item>
     <item>
       <title>[MINOR] GitHub: Run start delays for Actions runners</title>
       <link>https://stspg.io/8nth7qgx66br</link>
@@ -178,12 +184,6 @@
       <link>https://status.openai.com</link>
       <guid isPermaLink="false">openai::01MA8FJX2WRMQ34T4AB3ATABZZ</guid>
       <description>Status: resolved | Created: 2026-12-20T01:03:17Z | Duration: 162 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Cloudflare: Network Performance Issues in São Paulo, Brazil</title>
-      <link>https://www.cloudflarestatus.com/incidents/1se6byabmz0c</link>
-      <guid isPermaLink="false">cloudflare::1se6byabmz0c</guid>
-      <description>Status: resolved | Created: 2026-12-19T19:35:20Z | Duration: 1218 min.</description>
     </item>
   </channel>
 </rss>

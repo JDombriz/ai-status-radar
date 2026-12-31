@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-31",
-    "updated_at": "2026-12-31T01:08:52Z",
+    "updated_at": "2026-12-31T09:36:36Z",
     "is_baseline": false,
     "status_changes": [],
     "new_incidents": [
@@ -10,12 +10,18 @@
         "provider": "GitHub",
         "title": "Run start delays for Actions runners",
         "impact": "minor"
+      },
+      {
+        "id": "supabase::01MB50KK795DY6QXNAHZXAZDVP",
+        "provider": "Supabase",
+        "title": "Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December",
+        "impact": "none"
       }
     ],
     "resolved_incidents": [],
     "stats": {
       "status_changes_count": 0,
-      "new_incidents_count": 1,
+      "new_incidents_count": 2,
       "resolved_incidents_count": 0
     }
   },
