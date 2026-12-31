@@ -1,4 +1,5 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
+github::7tc25rmr251l,GitHub,github,dev_infra,Run start delays for Actions runners,minor,resolved,2026-12-30T20:05:27Z,2026-12-31T00:19:06Z,253,Actions,https://stspg.io/8nth7qgx66br
 github::2cybvqg9d47d,GitHub,github,dev_infra,Delays in Actions runner group updates,minor,resolved,2026-12-30T12:13:09Z,2026-12-30T16:21:37Z,248,Actions,https://stspg.io/hzv1n1cjyqfg
 cloudflare::0cff0oosv7m5,Cloudflare,cloudflare,dev_infra,Network Interconnect issues in Phoenix,minor,resolved,2026-12-30T08:49:56Z,2026-12-30T14:07:14Z,317,"Phoenix, United States - (PHX)",https://www.cloudflarestatus.com/incidents/0cff0oosv7m5
 supabase::01MB2EZDZW7588ZHAX5BG3XRW3,Supabase,supabase,dev_infra,Project availability issues in sa-east-1,none,resolved,2026-12-30T03:12:54Z,2026-12-30T05:32:33Z,0,,https://status.supabase.com
@@ -186,7 +187,6 @@ github::tc28c0wzrnpz,GitHub,github,dev_infra,Increased task-related errors for C
 github::13b6lyl8d7bz,GitHub,github,dev_infra,Incident with Git Operations,minor,resolved,2026-11-03T20:57:14Z,2026-11-03T22:41:03Z,103,Git Operations,https://stspg.io/n478rfsspcmr
 github::rxlj89wpk7px,GitHub,github,dev_infra,"Incident with API, Git, and Copilot requests",minor,resolved,2026-11-03T13:25:19Z,2026-11-03T13:56:18Z,30,API Requests|Issues|Copilot,https://stspg.io/h1xqhrcn5gqn
 github::db4x8hh362t8,GitHub,github,dev_infra,Elevated errors on GPT-5.4 Nano,minor,resolved,2026-11-02T17:46:23Z,2026-11-02T18:24:23Z,38,Copilot AI Model Providers,https://stspg.io/ns6pj9qy9glb
-github::lyyfm7j4pkgl,GitHub,github,dev_infra,Incident with Dependabot,minor,resolved,2026-10-30T20:59:14Z,2026-10-30T23:29:06Z,149,,https://stspg.io/5bh6qnzn76tk
 anthropic::phg1y2yh07n2,Anthropic,anthropic,ai_api,Elevated errors affecting the Google Calendar connector,minor,resolved,2026-10-28T16:19:09Z,2026-10-28T20:05:18Z,226,claude.ai|Claude Code|Claude Cowork,https://stspg.io/75qq31h8672d
 anthropic::9ftx658xtd5z,Anthropic,anthropic,ai_api,Elevated errors affecting the Gmail connector,minor,resolved,2026-10-28T03:59:32Z,2026-10-28T05:48:13Z,108,claude.ai|Claude Code|Claude Cowork,https://stspg.io/j86c100s8tqm
 anthropic::lqhknfdjrcst,Anthropic,anthropic,ai_api,Elevated errors for Claude Sonnet 5.5,major,resolved,2026-10-27T15:09:08Z,2026-10-27T15:50:17Z,41,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/39x7qh3sd7bd

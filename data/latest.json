@@ -1,7 +1,7 @@
 {
   "summary": {
-    "updated_at": "2026-12-30T19:44:08Z",
-    "date": "2026-12-30",
+    "updated_at": "2026-12-31T01:08:52Z",
+    "date": "2026-12-31",
     "total_providers": 12,
     "providers_ok": 12,
     "operational_count": 11,
@@ -9,8 +9,8 @@
     "outage_count": 0,
     "unknown_count": 0,
     "active_incidents_count": 1,
-    "incidents_30d_total": 121,
-    "avg_uptime_30d_pct": 99.368,
+    "incidents_30d_total": 122,
+    "avg_uptime_30d_pct": 99.363,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
@@ -278,7 +278,7 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 481,
-      "components_degraded": 60,
+      "components_degraded": 59,
       "active_incidents_count": 1,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
@@ -324,11 +324,11 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 18,
+      "incidents_30d": 19,
       "major_incidents_30d": 6,
-      "incident_minutes_30d": 1214,
-      "downtime_minutes_30d": 489,
-      "uptime_30d_pct": 98.867,
+      "incident_minutes_30d": 1467,
+      "downtime_minutes_30d": 515,
+      "uptime_30d_pct": 98.809,
       "incident_days_30d": [
         "2026-12-01",
         "2026-12-02",
@@ -346,6 +346,22 @@
     }
   ],
   "incidents": [
+    {
+      "id": "github::7tc25rmr251l",
+      "provider": "GitHub",
+      "provider_slug": "github",
+      "category": "dev_infra",
+      "title": "Run start delays for Actions runners",
+      "impact": "minor",
+      "status": "resolved",
+      "created_at": "2026-12-30T20:05:27Z",
+      "resolved_at": "2026-12-31T00:19:06Z",
+      "duration_minutes": 253,
+      "url": "https://stspg.io/8nth7qgx66br",
+      "affected_components": [
+        "Actions"
+      ]
+    },
     {
       "id": "github::2cybvqg9d47d",
       "provider": "GitHub",
@@ -3284,20 +3300,6 @@
       ]
     },
     {
-      "id": "github::lyyfm7j4pkgl",
-      "provider": "GitHub",
-      "provider_slug": "github",
-      "category": "dev_infra",
-      "title": "Incident with Dependabot",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-10-30T20:59:14Z",
-      "resolved_at": "2026-10-30T23:29:06Z",
-      "duration_minutes": 149,
-      "url": "https://stspg.io/5bh6qnzn76tk",
-      "affected_components": []
-    },
-    {
       "id": "anthropic::phg1y2yh07n2",
       "provider": "Anthropic",
       "provider_slug": "anthropic",
@@ -3775,13 +3777,6 @@
   ],
   "daily_counts_30d": [
     {
-      "date": "2026-12-01",
-      "critical_major": 1,
-      "minor": 5,
-      "other": 2,
-      "total": 8
-    },
-    {
       "date": "2026-12-02",
       "critical_major": 1,
       "minor": 5,
@@ -3980,9 +3975,16 @@
     {
       "date": "2026-12-30",
       "critical_major": 0,
-      "minor": 3,
+      "minor": 4,
       "other": 1,
-      "total": 4
+      "total": 5
+    },
+    {
+      "date": "2026-12-31",
+      "critical_major": 0,
+      "minor": 0,
+      "other": 0,
+      "total": 0
     }
   ]
 }

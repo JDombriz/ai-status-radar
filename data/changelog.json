@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-31",
+    "updated_at": "2026-12-31T01:08:52Z",
+    "is_baseline": false,
+    "status_changes": [],
+    "new_incidents": [
+      {
+        "id": "github::7tc25rmr251l",
+        "provider": "GitHub",
+        "title": "Run start delays for Actions runners",
+        "impact": "minor"
+      }
+    ],
+    "resolved_incidents": [],
+    "stats": {
+      "status_changes_count": 0,
+      "new_incidents_count": 1,
+      "resolved_incidents_count": 0
+    }
+  },
+  {
     "date": "2026-12-30",
     "updated_at": "2026-12-30T19:44:08Z",
     "is_baseline": false,
