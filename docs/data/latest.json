@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2027-01-01T07:15:42Z",
+    "updated_at": "2027-01-01T16:49:00Z",
     "date": "2027-01-01",
     "total_providers": 12,
     "providers_ok": 12,
@@ -9,8 +9,8 @@
     "outage_count": 0,
     "unknown_count": 0,
     "active_incidents_count": 1,
-    "incidents_30d_total": 116,
-    "avg_uptime_30d_pct": 99.367,
+    "incidents_30d_total": 113,
+    "avg_uptime_30d_pct": 99.425,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
@@ -248,13 +248,12 @@
       "components_total": 189,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 14,
+      "incidents_30d": 13,
       "major_incidents_30d": 3,
-      "incident_minutes_30d": 1682,
-      "downtime_minutes_30d": 468,
-      "uptime_30d_pct": 98.917,
+      "incident_minutes_30d": 1385,
+      "downtime_minutes_30d": 438,
+      "uptime_30d_pct": 98.986,
       "incident_days_30d": [
-        "2026-12-02",
         "2026-12-14",
         "2026-12-17",
         "2026-12-21",
@@ -322,11 +321,11 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 16,
-      "major_incidents_30d": 5,
-      "incident_minutes_30d": 1220,
-      "downtime_minutes_30d": 448,
-      "uptime_30d_pct": 98.964,
+      "incidents_30d": 14,
+      "major_incidents_30d": 4,
+      "incident_minutes_30d": 939,
+      "downtime_minutes_30d": 181,
+      "uptime_30d_pct": 99.582,
       "incident_days_30d": [
         "2026-12-02",
         "2026-12-03",
