@@ -1,6 +1,6 @@
 {
   "summary": {
-    "updated_at": "2027-01-01T16:49:00Z",
+    "updated_at": "2027-01-01T23:51:42Z",
     "date": "2027-01-01",
     "total_providers": 12,
     "providers_ok": 12,
@@ -8,9 +8,9 @@
     "degraded_count": 1,
     "outage_count": 0,
     "unknown_count": 0,
-    "active_incidents_count": 1,
-    "incidents_30d_total": 113,
-    "avg_uptime_30d_pct": 99.425,
+    "active_incidents_count": 2,
+    "incidents_30d_total": 112,
+    "avg_uptime_30d_pct": 99.421,
     "uptime_methodology": "severity_weighted_merged_30d"
   },
   "providers": [
@@ -275,13 +275,13 @@
       "status_description": "Partially Degraded Service",
       "status_page_url": "https://www.cloudflarestatus.com",
       "components_total": 481,
-      "components_degraded": 58,
-      "active_incidents_count": 1,
+      "components_degraded": 59,
+      "active_incidents_count": 2,
       "incidents_30d": 50,
       "major_incidents_30d": 0,
-      "incident_minutes_30d": 7431,
-      "downtime_minutes_30d": 743,
-      "uptime_30d_pct": 98.28,
+      "incident_minutes_30d": 7662,
+      "downtime_minutes_30d": 766,
+      "uptime_30d_pct": 98.226,
       "incident_days_30d": [
         "2026-12-05",
         "2026-12-06",
@@ -304,7 +304,8 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-30"
+        "2026-12-30",
+        "2027-01-01"
       ]
     },
     {
@@ -321,13 +322,12 @@
       "components_total": 12,
       "components_degraded": 0,
       "active_incidents_count": 0,
-      "incidents_30d": 14,
+      "incidents_30d": 13,
       "major_incidents_30d": 4,
-      "incident_minutes_30d": 939,
-      "downtime_minutes_30d": 181,
-      "uptime_30d_pct": 99.582,
+      "incident_minutes_30d": 897,
+      "downtime_minutes_30d": 177,
+      "uptime_30d_pct": 99.591,
       "incident_days_30d": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
@@ -342,6 +342,22 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare::j3evxpmhjttq",
+      "provider": "Cloudflare",
+      "provider_slug": "cloudflare",
+      "category": "dev_infra",
+      "title": "Elevated R2 Latency",
+      "impact": "minor",
+      "status": "monitoring",
+      "created_at": "2027-01-01T17:12:57Z",
+      "resolved_at": null,
+      "duration_minutes": 398,
+      "url": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq",
+      "affected_components": [
+        "R2"
+      ]
+    },
     {
       "id": "openai::01MB7AAGHASVXSPJ2ZP2PPWX8S",
       "provider": "OpenAI",
@@ -694,8 +710,8 @@
       "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
       "affected_components": [
         "Durable Objects",
-        "Artifacts",
         "AI Search",
+        "Artifacts",
         "Containers",
         "D1",
         "Workers Assets"
@@ -1974,24 +1990,6 @@
       "url": "https://www.cloudflarestatus.com/incidents/nkg8k3b47m44",
       "affected_components": [
         "R2"
-      ]
-    },
-    {
-      "id": "cloudflare::u03uuo520xhp",
-      "provider": "Cloudflare",
-      "provider_slug": "cloudflare",
-      "category": "dev_infra",
-      "title": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
-      "impact": "minor",
-      "status": "resolved",
-      "created_at": "2026-12-05T14:08:13Z",
-      "resolved_at": "2026-12-05T16:55:59Z",
-      "duration_minutes": 167,
-      "url": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp",
-      "affected_components": [
-        "Pages",
-        "Workers Builds",
-        "Workflows"
       ]
     },
     {
@@ -3805,9 +3803,9 @@
     {
       "date": "2026-12-05",
       "critical_major": 0,
-      "minor": 3,
+      "minor": 2,
       "other": 0,
-      "total": 3
+      "total": 2
     },
     {
       "date": "2026-12-06",
@@ -3994,9 +3992,9 @@
     {
       "date": "2027-01-01",
       "critical_major": 0,
-      "minor": 1,
+      "minor": 2,
       "other": 0,
-      "total": 1
+      "total": 2
     }
   ]
 }

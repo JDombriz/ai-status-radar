@@ -1,4 +1,5 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
+cloudflare::j3evxpmhjttq,Cloudflare,cloudflare,dev_infra,Elevated R2 Latency,minor,monitoring,2027-01-01T17:12:57Z,,398,R2,https://www.cloudflarestatus.com/incidents/j3evxpmhjttq
 openai::01MB7AAGHASVXSPJ2ZP2PPWX8S,OpenAI,openai,ai_api,Elevated errors with ChatGPT Work and Projects,minor,resolved,2027-01-01T00:27:46Z,2026-12-31T20:09:00Z,1,,https://status.openai.com
 anthropic::69zc2j27fhhf,Anthropic,anthropic,ai_api,Some purchases in the Claude iOS app failed or were delayed,minor,resolved,2026-12-31T17:31:41Z,2027-01-01T03:19:08Z,587,claude.ai,https://stspg.io/zl2sv0ql20c3
 supabase::01MB6FFN88X9SABZ0ED7ZQ1CXX,Supabase,supabase,dev_infra,Intermittent Network Issues,major,resolved,2026-12-31T16:38:43Z,2026-12-31T18:38:12Z,119,,https://status.supabase.com
@@ -21,7 +22,7 @@ cloudflare::pjzreomy4hq0,Cloudflare,cloudflare,dev_infra,"Network Performance Is
 cloudflare::hv3mif375if3,Cloudflare,cloudflare,dev_infra,Elevated errors when creating Workers with static assets,minor,resolved,2026-12-24T02:15:52Z,2026-12-24T02:36:33Z,20,Workers,https://www.cloudflarestatus.com/incidents/hv3mif375if3
 cloudflare::k05f87xs977v,Cloudflare,cloudflare,dev_infra,AI Gateway TypeSafe Jev models returning 503 errors,none,resolved,2026-12-23T18:45:59Z,2026-12-23T18:08:00Z,0,,https://www.cloudflarestatus.com/incidents/k05f87xs977v
 cloudflare::hbkppuwxmyjw,Cloudflare,cloudflare,dev_infra,"Increased latency and cache purge delays in London, UK",minor,resolved,2026-12-23T03:12:47Z,2026-12-23T07:30:10Z,257,"CDN/Cache|CDN Cache Purge|London, United Kingdom - (LHR)",https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw
-cloudflare::h3h17rt2ph5g,Cloudflare,cloudflare,dev_infra,Durable Objects and Downstream Service Errors in Western North America,minor,resolved,2026-12-23T02:02:42Z,2026-12-23T02:43:37Z,40,Durable Objects|Artifacts|AI Search|Containers|D1|Workers Assets,https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g
+cloudflare::h3h17rt2ph5g,Cloudflare,cloudflare,dev_infra,Durable Objects and Downstream Service Errors in Western North America,minor,resolved,2026-12-23T02:02:42Z,2026-12-23T02:43:37Z,40,Durable Objects|AI Search|Artifacts|Containers|D1|Workers Assets,https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g
 supabase::01MAFX82HQ07TBWW25NMMNW6B4,Supabase,supabase,dev_infra,Errors while connecting to projects in eu-west-1 on 21 December,minor,resolved,2026-12-22T22:16:43Z,2026-12-21T04:30:00Z,1,,https://status.supabase.com
 cloudflare::ajr2y78eq34b,Cloudflare,cloudflare,dev_infra,Cloudflare Email Sending Setup Issues,minor,resolved,2026-12-22T21:01:56Z,2026-12-22T22:06:56Z,65,Email Sending,https://www.cloudflarestatus.com/incidents/ajr2y78eq34b
 github::m2td10j57zfm,GitHub,github,dev_infra,Missing Code Scanning/Quality runs on some PRs,critical,resolved,2026-12-22T16:30:56Z,2026-12-22T16:43:37Z,12,,https://stspg.io/zcn5640kpqlf
@@ -104,7 +105,6 @@ cloudflare::o8s8o1hjhjmi,Cloudflare,cloudflare,dev_infra,Elevated R2 errors in T
 openai::01M94FTRJS73YW2AP7XEB4WSES,OpenAI,openai,ai_api,Delayed sign-in verification in ChatGPT,minor,resolved,2026-12-06T01:34:55Z,2026-12-06T02:58:59Z,84,,https://status.openai.com
 openai::01M944191D1M1Z7RX5S060K8Y5,OpenAI,openai,ai_api,Elevated errors in ChatGPT conversations,minor,resolved,2026-12-05T22:08:45Z,2026-12-06T01:29:11Z,200,,https://status.openai.com
 cloudflare::nkg8k3b47m44,Cloudflare,cloudflare,dev_infra,Elevated R2 errors for buckets in Western North America,minor,resolved,2026-12-05T21:28:34Z,2026-12-05T22:13:57Z,45,R2,https://www.cloudflarestatus.com/incidents/nkg8k3b47m44
-cloudflare::u03uuo520xhp,Cloudflare,cloudflare,dev_infra,"Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",minor,resolved,2026-12-05T14:08:13Z,2026-12-05T16:55:59Z,167,Pages|Workers Builds|Workflows,https://www.cloudflarestatus.com/incidents/u03uuo520xhp
 openai::01M91KSA0G2CSC3N9HSRBXSWJC,OpenAI,openai,ai_api,Elevated error rates in the Agents API,major,resolved,2026-12-04T22:46:18Z,2026-12-05T19:20:24Z,1234,,https://status.openai.com
 openai::01M917EE0Y1DMFPWYC5PNV4KP1,OpenAI,openai,ai_api,Intermittent errors starting and resuming Codex Cloud tasks,none,resolved,2026-12-04T19:10:39Z,2026-12-07T17:38:05Z,0,,https://status.openai.com
 perplexity::01M915PACNW98P5015NZ4NTQHE,Perplexity,perplexity,ai_api,Third-party Computer connectors unavailable,none,resolved,2026-12-04T18:40:00Z,2026-12-15T02:59:01Z,0,,https://status.perplexity.com
