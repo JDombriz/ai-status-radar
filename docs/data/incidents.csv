@@ -1,5 +1,6 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
-anthropic::69zc2j27fhhf,Anthropic,anthropic,ai_api,Some purchases in the Claude iOS app failed or were delayed,minor,monitoring,2026-12-31T17:31:41Z,,371,claude.ai,https://stspg.io/zl2sv0ql20c3
+openai::01MB7AAGHASVXSPJ2ZP2PPWX8S,OpenAI,openai,ai_api,Elevated errors with ChatGPT Work and Projects,minor,resolved,2027-01-01T00:27:46Z,2026-12-31T20:09:00Z,1,,https://status.openai.com
+anthropic::69zc2j27fhhf,Anthropic,anthropic,ai_api,Some purchases in the Claude iOS app failed or were delayed,minor,resolved,2026-12-31T17:31:41Z,2027-01-01T03:19:08Z,587,claude.ai,https://stspg.io/zl2sv0ql20c3
 supabase::01MB6FFN88X9SABZ0ED7ZQ1CXX,Supabase,supabase,dev_infra,Intermittent Network Issues,major,resolved,2026-12-31T16:38:43Z,2026-12-31T18:38:12Z,119,,https://status.supabase.com
 supabase::01MB50KK795DY6QXNAHZXAZDVP,Supabase,supabase,dev_infra,Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December,none,resolved,2026-12-31T02:59:29Z,2026-12-30T23:46:00Z,0,,https://status.supabase.com
 github::7tc25rmr251l,GitHub,github,dev_infra,Run start delays for Actions runners,minor,resolved,2026-12-30T20:05:27Z,2026-12-31T00:19:06Z,253,Actions,https://stspg.io/8nth7qgx66br
@@ -123,7 +124,6 @@ supabase::01M8SDGTEFNA0KGTD36RK1MDB7,Supabase,supabase,dev_infra,Auth Service No
 openai::01M8SCPQM8AA90GBT7FDYV7M0Q,OpenAI,openai,ai_api,Degraded performance with Dots and Chat,minor,resolved,2026-12-01T18:08:38Z,2026-12-01T19:03:57Z,55,,https://status.openai.com
 github::q0dkk20h8d4g,GitHub,github,dev_infra,Temporary degradation of Copilot Connectors (Preview),minor,resolved,2026-12-01T16:18:02Z,2026-12-01T16:59:04Z,41,,https://stspg.io/g5s9k33j80fq
 openai::01M8S0Z6V5Y4DN225ZCHTWNE3Z,OpenAI,openai,ai_api,Elevated errors with ChatGPT conversations and Codex thread creation and resumption,minor,resolved,2026-12-01T14:43:33Z,2026-12-01T15:18:04Z,34,,https://status.openai.com
-openai::01M8R1HB3Z8JBC95KCZCD4DBJA,OpenAI,openai,ai_api,Errors viewing API usage,none,resolved,2026-12-01T05:34:13Z,2026-12-01T06:20:11Z,0,,https://status.openai.com
 github::0fj57jwq889s,GitHub,github,dev_infra,Incident with Actions,minor,resolved,2026-11-29T03:22:08Z,2026-11-29T03:48:17Z,26,Actions,https://stspg.io/16fzv2z31r0q
 anthropic::0x1yvzkfmmxj,Anthropic,anthropic,ai_api,Degraded performance for Claude Fable 5.2,major,resolved,2026-11-27T10:34:01Z,2026-11-27T10:49:33Z,15,claude.ai|Claude API (api.anthropic.com)|Claude Code|Claude Cowork,https://stspg.io/n4l14k7m49zw
 supabase::01M8CAPAKR35CS7HFN1FZH01AY,Supabase,supabase,dev_infra,"Delays and Errors in Project Creation, Upgrades and Management API",none,resolved,2026-11-26T16:23:20Z,2026-11-26T18:49:08Z,0,,https://status.supabase.com

@@ -1,5 +1,38 @@
 [
   {
+    "date": "2027-01-01",
+    "updated_at": "2027-01-01T07:15:42Z",
+    "is_baseline": false,
+    "status_changes": [
+      {
+        "slug": "anthropic",
+        "provider": "Anthropic",
+        "old_status": "degraded",
+        "new_status": "operational"
+      }
+    ],
+    "new_incidents": [
+      {
+        "id": "openai::01MB7AAGHASVXSPJ2ZP2PPWX8S",
+        "provider": "OpenAI",
+        "title": "Elevated errors with ChatGPT Work and Projects",
+        "impact": "minor"
+      }
+    ],
+    "resolved_incidents": [
+      {
+        "id": "anthropic::69zc2j27fhhf",
+        "provider": "Anthropic",
+        "title": "Some purchases in the Claude iOS app failed or were delayed"
+      }
+    ],
+    "stats": {
+      "status_changes_count": 1,
+      "new_incidents_count": 1,
+      "resolved_incidents_count": 1
+    }
+  },
+  {
     "date": "2026-12-31",
     "updated_at": "2026-12-31T23:43:40Z",
     "is_baseline": false,

@@ -4,12 +4,18 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2026-12-31T23:43:40Z</lastBuildDate>
+    <lastBuildDate>2027-01-01T07:15:42Z</lastBuildDate>
+    <item>
+      <title>[MINOR] OpenAI: Elevated errors with ChatGPT Work and Projects</title>
+      <link>https://status.openai.com</link>
+      <guid isPermaLink="false">openai::01MB7AAGHASVXSPJ2ZP2PPWX8S</guid>
+      <description>Status: resolved | Created: 2027-01-01T00:27:46Z | Duration: 1 min.</description>
+    </item>
     <item>
       <title>[MINOR] Anthropic: Some purchases in the Claude iOS app failed or were delayed</title>
       <link>https://stspg.io/zl2sv0ql20c3</link>
       <guid isPermaLink="false">anthropic::69zc2j27fhhf</guid>
-      <description>Status: monitoring | Created: 2026-12-31T17:31:41Z | Duration: 371 min.</description>
+      <description>Status: resolved | Created: 2026-12-31T17:31:41Z | Duration: 587 min.</description>
     </item>
     <item>
       <title>[MAJOR] Supabase: Intermittent Network Issues</title>
@@ -178,12 +184,6 @@
       <link>https://www.cloudflarestatus.com/incidents/afbqfnpw4xve</link>
       <guid isPermaLink="false">cloudflare::afbqfnpw4xve</guid>
       <description>Status: resolved | Created: 2026-12-21T14:27:17Z | Duration: 234 min.</description>
-    </item>
-    <item>
-      <title>[MINOR] Vercel: Elevated latency and errors in the Blob API in Washington (iad1)</title>
-      <link>https://stspg.io/dgfx36qnw3x5</link>
-      <guid isPermaLink="false">vercel::zg1kbyd1497s</guid>
-      <description>Status: resolved | Created: 2026-12-21T13:38:05Z | Duration: 14 min.</description>
     </item>
   </channel>
 </rss>
