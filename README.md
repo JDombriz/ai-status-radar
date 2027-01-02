@@ -13,15 +13,15 @@ Automated status tracker, 30-day uptime estimator, and multi-provider fallback p
 
 ---
 
-## Key Features
+## Key Features (v3 Suite Standard)
 
 - **Zero-Dependency Python ETL (`src/`):** Pure Python 3.10+ standard library with adapters for Statuspage v2 JSON, Google Cloud `incidents.json`, and RSS/Atom feeds. Calculates 30-day estimated uptime, daily incident activity, idempotent same-day changelog merging, and exports JSON, CSV, RSS 2.0 (`feed.xml`), and offline `bootstrap.js`.
 - **Fallback & Redundancy Planner (`docs/planner.js`):** 100% client-side calculator for combined availability `1 - (1 - U1)*(1 - U2)` and 30-day simultaneous incident overlap, with Markdown export and shareable URLs.
-- **Bilingual `EN | ES` + MP206 Dark/Light Theme:** Modular JS without bundlers (`i18n.js`, `charts.js`, `planner.js`, `app.js`) and cross-links to [LLM Pricing Radar](https://jdombriz.github.io/llm-pricing-radar/), [AI Deprecation Radar](https://jdombriz.github.io/ai-deprecation-radar/), [AI News Radar](https://jdombriz.github.io/ai-news-radar/), and [AI Atlas](https://jdombriz.github.io/ai-atlas/).
+- **v3 Editorial UX & PWA Bundle:** Collapsible secondary filter bar, right slide-over detail drawer with `←`/`→` stepping, `★` Watchlist + personal notes (`asr-watchlist-v1` / `asr-notes-v1`) with Markdown export, bilingual `EN | ES`, MP206 Dark/Light theme, `suite-pulse.js`, and installable PWA assets (`logo.svg`, `icon-192.png`, `icon-512.png`, `og-card.png`, `manifest.webmanifest`).
 
 ## Open Data & RSS Endpoints
 
-Synced every **2 hours** via GitHub Actions:
+Configured to sync every **2 hours** via GitHub Actions (`cron: "23 */2 * * *"`):
 
 | Dataset | Format | Live URL |
 |:--|:--|:--|
@@ -31,14 +31,28 @@ Synced every **2 hours** via GitHub Actions:
 | Historical uptime snapshots | JSON | [`history.json`](https://jdombriz.github.io/ai-status-radar/data/history.json) |
 | Live incident feed | RSS 2.0 | [`feed.xml`](https://jdombriz.github.io/ai-status-radar/data/feed.xml) |
 
+### Scheduling & Manual Sync Note
+
+Under GitHub Actions' public `schedule` runner queue load, `cron: "23 */2 * * *"` does not guarantee strict 2-hour intervals and can stretch to **~7–9 hours** between automatic runs even when the workflow is completely healthy.
+
+To sync immediately, run from **Actions → Run workflow** or:
+
+```bash
+gh workflow run update-status.yml --repo JDombriz/ai-status-radar --ref main
+```
+
 ## Local Verification
 
 ```bash
 python3 -m py_compile src/*.py tests/*.py
 python3 -m unittest discover -s tests -v
 python3 -m src.pipeline
-node --check docs/i18n.js && node --check docs/charts.js && node --check docs/planner.js && node --check docs/app.js && node --check docs/data/bootstrap.js
+node --check docs/i18n.js docs/charts.js docs/planner.js docs/suite-pulse.js docs/app.js docs/data/bootstrap.js
 ```
+
+## AI Radar Ecosystem
+
+Part of the open AI Radar ecosystem by JDombriz: [AI Radar Hub](https://jdombriz.github.io/) · [AI & WIRED News Radar](https://jdombriz.github.io/ai-news-radar/) · [LLM Pricing Radar](https://jdombriz.github.io/llm-pricing-radar/) · [AI Deprecation Radar](https://jdombriz.github.io/ai-deprecation-radar/) · [AI Atlas](https://jdombriz.github.io/ai-atlas/).
 
 ## License
 
