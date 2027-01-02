@@ -1,5 +1,5 @@
 id,provider,provider_slug,category,title,impact,status,created_at,resolved_at,duration_minutes,affected_components,url
-cloudflare::j3evxpmhjttq,Cloudflare,cloudflare,dev_infra,Elevated R2 Latency,minor,monitoring,2027-01-01T17:12:57Z,,398,R2,https://www.cloudflarestatus.com/incidents/j3evxpmhjttq
+cloudflare::j3evxpmhjttq,Cloudflare,cloudflare,dev_infra,Elevated R2 Latency,minor,resolved,2027-01-01T17:12:57Z,2027-01-02T00:01:28Z,408,R2,https://www.cloudflarestatus.com/incidents/j3evxpmhjttq
 openai::01MB7AAGHASVXSPJ2ZP2PPWX8S,OpenAI,openai,ai_api,Elevated errors with ChatGPT Work and Projects,minor,resolved,2027-01-01T00:27:46Z,2026-12-31T20:09:00Z,1,,https://status.openai.com
 anthropic::69zc2j27fhhf,Anthropic,anthropic,ai_api,Some purchases in the Claude iOS app failed or were delayed,minor,resolved,2026-12-31T17:31:41Z,2027-01-01T03:19:08Z,587,claude.ai,https://stspg.io/zl2sv0ql20c3
 supabase::01MB6FFN88X9SABZ0ED7ZQ1CXX,Supabase,supabase,dev_infra,Intermittent Network Issues,major,resolved,2026-12-31T16:38:43Z,2026-12-31T18:38:12Z,119,,https://status.supabase.com

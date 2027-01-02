@@ -4,12 +4,12 @@
     <title>AI Cloud Status &amp; Uptime Radar</title>
     <link>https://jdombriz.github.io/ai-status-radar/</link>
     <description>Live status and recent incidents across AI APIs, Cloud AI, and Dev Infra.</description>
-    <lastBuildDate>2027-01-01T23:51:42Z</lastBuildDate>
+    <lastBuildDate>2027-01-02T06:47:22Z</lastBuildDate>
     <item>
       <title>[MINOR] Cloudflare: Elevated R2 Latency</title>
       <link>https://www.cloudflarestatus.com/incidents/j3evxpmhjttq</link>
       <guid isPermaLink="false">cloudflare::j3evxpmhjttq</guid>
-      <description>Status: monitoring | Created: 2027-01-01T17:12:57Z | Duration: 398 min.</description>
+      <description>Status: resolved | Created: 2027-01-01T17:12:57Z | Duration: 408 min.</description>
     </item>
     <item>
       <title>[MINOR] OpenAI: Elevated errors with ChatGPT Work and Projects</title>

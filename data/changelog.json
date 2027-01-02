@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027-01-02",
+    "updated_at": "2027-01-02T06:47:22Z",
+    "is_baseline": false,
+    "status_changes": [],
+    "new_incidents": [],
+    "resolved_incidents": [
+      {
+        "id": "cloudflare::j3evxpmhjttq",
+        "provider": "Cloudflare",
+        "title": "Elevated R2 Latency"
+      }
+    ],
+    "stats": {
+      "status_changes_count": 0,
+      "new_incidents_count": 0,
+      "resolved_incidents_count": 1
+    }
+  },
+  {
     "date": "2027-01-01",
     "updated_at": "2027-01-01T23:51:42Z",
     "is_baseline": false,
